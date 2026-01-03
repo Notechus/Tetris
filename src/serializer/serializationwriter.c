@@ -6,21 +6,18 @@
  * @brief this is serialization writer functionality
  */
 
-int writeByte(byte buffer[], int size, int pointer, byte value)
-{
+int writeByte(byte buffer[], int size, int pointer, byte value) {
     buffer[pointer++] = value;
     return pointer;
 }
 
-int writeShort(byte buffer[], int size, int pointer, Short value)
-{
+int writeShort(byte buffer[], int size, int pointer, Short value) {
     buffer[pointer++] = (byte) ((value >> 8) & 0xff);
     buffer[pointer++] = (byte) ((value >> 0) & 0xff);
     return pointer;
 }
 
-int writeInt(byte buffer[], int size, int pointer, Int value)
-{
+int writeInt(byte buffer[], int size, int pointer, Int value) {
     buffer[pointer++] = (byte) ((value >> 24) & 0xff);
     buffer[pointer++] = (byte) ((value >> 16) & 0xff);
     buffer[pointer++] = (byte) ((value >> 8) & 0xff);
@@ -28,8 +25,7 @@ int writeInt(byte buffer[], int size, int pointer, Int value)
     return pointer;
 }
 
-int writeLong(byte buffer[], int size, int pointer, Long value)
-{
+int writeLong(byte buffer[], int size, int pointer, Long value) {
     buffer[pointer++] = (byte) ((value >> 56) & 0xff);
     buffer[pointer++] = (byte) ((value >> 48) & 0xff);
     buffer[pointer++] = (byte) ((value >> 40) & 0xff);
@@ -41,8 +37,7 @@ int writeLong(byte buffer[], int size, int pointer, Long value)
     return pointer;
 }
 
-int writeFloat(byte buffer[], int size, int pointer, float value)
-{
+int writeFloat(byte buffer[], int size, int pointer, float value) {
     // IEEE754 single precision
     float_bits f;
     f.number = value;
@@ -52,8 +47,7 @@ int writeFloat(byte buffer[], int size, int pointer, float value)
     return pointer;
 }
 
-int writeDouble(byte buffer[], int size, int pointer, double value)
-{
+int writeDouble(byte buffer[], int size, int pointer, double value) {
     // IEEE754 double precision
     double_bits d;
     d.number = value;
@@ -63,8 +57,7 @@ int writeDouble(byte buffer[], int size, int pointer, double value)
     return pointer;
 }
 
-int writeChar(byte buffer[], int size, int pointer, char value)
-{
+int writeChar(byte buffer[], int size, int pointer, char value) {
     // this is only for API's sake...to have separate functionality
     // because byte is really unsigned char
     buffer[pointer++] = (byte) ((value >> 8) & 0xff);
@@ -72,55 +65,47 @@ int writeChar(byte buffer[], int size, int pointer, char value)
     return pointer;
 }
 
-int writeString(byte buffer[], int size, int pointer, String s)
-{
+int writeString(byte buffer[], int size, int pointer, String s) {
     // size before string: (short)03 SBB
     pointer = writeShort(buffer, size, pointer, s.size);
     int i = 0;
-    while (i < s.size)
-    {
+    while (i < s.size) {
         pointer = writeChar(buffer, size, pointer, s.text[i]);
         i++;
     }
     return pointer;
 }
 
-int writePos(byte buffer[], int size, int pointer, pos p)
-{
+int writePos(byte buffer[], int size, int pointer, pos p) {
     pointer = writeInt(buffer, size, pointer, p.x);
     pointer = writeInt(buffer, size, pointer, p.y);
     return pointer;
 }
 
-int writeBlock(byte buffer[], int size, int pointer, Block b)
-{
+int writeBlock(byte buffer[], int size, int pointer, Block b) {
     pointer = writeShort(buffer, size, pointer, b.type);
     pointer = writePos(buffer, size, pointer, b.origin);
-    for (int i = 0; i < 4; i++)
-    {
+    for (int i = 0; i < 4; i++) {
         pointer = writePos(buffer, size, pointer, b.blocks[i]);
     }
     return pointer;
 }
 
-int writeDate(byte buffer[], int size, int pointer, Date d)
-{
+int writeDate(byte buffer[], int size, int pointer, Date d) {
     pointer = writeInt(buffer, size, pointer, d.day);
     pointer = writeInt(buffer, size, pointer, d.month);
     pointer = writeInt(buffer, size, pointer, d.year);
     return pointer;
 }
 
-int writeTime(byte buffer[], int size, int pointer, Time t)
-{
+int writeTime(byte buffer[], int size, int pointer, Time t) {
     pointer = writeInt(buffer, size, pointer, t.hour);
     pointer = writeInt(buffer, size, pointer, t.min);
     pointer = writeInt(buffer, size, pointer, t.sec);
     return pointer;
 }
 
-int writeSave(byte buffer[], int size, int pointer, SavedGame s)
-{
+int writeSave(byte buffer[], int size, int pointer, SavedGame s) {
     // we will check size later
     //header
     pointer = writeShort(buffer, size, pointer, VERSION);
@@ -130,10 +115,8 @@ int writeSave(byte buffer[], int size, int pointer, SavedGame s)
     pointer = writeDate(buffer, size, pointer, s.date);
     pointer = writeTime(buffer, size, pointer, s.time);
     pointer = writeLong(buffer, size, pointer, s.points);
-    for (int i = 0; i < 10; i++)
-    {
-        for (int j = 0; j < 20; j++)
-        {
+    for (int i = 0; i < 10; i++) {
+        for (int j = 0; j < 20; j++) {
             pointer = writeByte(buffer, size, pointer, s.board[i][j]);
         }
     }

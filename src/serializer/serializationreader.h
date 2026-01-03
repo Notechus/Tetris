@@ -68,6 +68,6 @@ Block readBlock(byte buffer[], int size, int pointer);
 /**
  * Reads saved game struct from byte buffer to array
  */
-SavedGame readSavedGame(byte buffer[], int size, int pointer, int *modified, char* filepath);
+SavedGame readSavedGame(byte buffer[], int size, int pointer, int *modified, char *filepath);
 
-#endif 
+#endif

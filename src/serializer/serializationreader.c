@@ -6,33 +6,27 @@
  * @brief this is serialization reader functionality
  */
 
-byte readByte(byte buffer[], int size, int pointer)
-{
+byte readByte(byte buffer[], int size, int pointer) {
     return buffer[pointer];
 }
 
-Short readShort(byte buffer[], int size, int pointer)
-{
+Short readShort(byte buffer[], int size, int pointer) {
     return (Short) (buffer[pointer] << 8 | buffer[pointer + 1]);
-
 }
 
-Int readInt(byte buffer[], int size, int pointer)
-{
+Int readInt(byte buffer[], int size, int pointer) {
     return (Int) (buffer[pointer] << 24 | buffer[pointer + 1] << 16) |
            (buffer[pointer + 2] << 8 | buffer[pointer + 3]);
 }
 
-Long readLong(byte buffer[], int size, int pointer)
-{
+Long readLong(byte buffer[], int size, int pointer) {
     return (Long) (buffer[pointer] << 56 | buffer[pointer + 1] << 48 | buffer[pointer + 2] << 40 |
                    buffer[pointer + 3] << 32) |
            (buffer[pointer + 4] << 24 | buffer[pointer + 5] << 16 | buffer[pointer + 6] << 8 |
             buffer[pointer + 7]);
 }
 
-float readFloat(byte buffer[], int size, int pointer)
-{
+float readFloat(byte buffer[], int size, int pointer) {
     // 1bit, 8bit, 23bit
     float_bits f;
     Int se = readInt(buffer, size, pointer);
@@ -43,8 +37,7 @@ float readFloat(byte buffer[], int size, int pointer)
     return f.number;
 }
 
-double readDouble(byte buffer[], int size, int pointer)
-{
+double readDouble(byte buffer[], int size, int pointer) {
     // 1bit, 11bit, 52bit
     double_bits d;
     Long se = readLong(buffer, size, pointer);
@@ -55,20 +48,17 @@ double readDouble(byte buffer[], int size, int pointer)
     return d.number;
 }
 
-char readChar(byte buffer[], int size, int pointer)
-{
+char readChar(byte buffer[], int size, int pointer) {
     char value = (buffer[pointer] << 8 | buffer[pointer + 1]);
     return value;
 }
 
-String readString(byte buffer[], int size, int pointer)
-{
+String readString(byte buffer[], int size, int pointer) {
     String res;
     res.size = readShort(buffer, size, pointer);
     res.text = (char *) calloc(res.size + 1, sizeof(char));
     int tmp = pointer + 2;
-    for (int i = 0; i < res.size; i++)
-    {
+    for (int i = 0; i < res.size; i++) {
         res.text[i] = readChar(buffer, size, tmp);
         tmp += 2;
     }
@@ -76,8 +66,7 @@ String readString(byte buffer[], int size, int pointer)
     return res;
 }
 
-Date readDate(byte buffer[], int size, int pointer)
-{
+Date readDate(byte buffer[], int size, int pointer) {
     Date d;
     d.day = readInt(buffer, size, pointer);
     d.month = readInt(buffer, size, pointer + 4);
@@ -85,8 +74,7 @@ Date readDate(byte buffer[], int size, int pointer)
     return d;
 }
 
-Time readTime(byte buffer[], int size, int pointer)
-{
+Time readTime(byte buffer[], int size, int pointer) {
     Time t;
     t.hour = readInt(buffer, size, pointer);
     t.min = readInt(buffer, size, pointer + 4);
@@ -94,30 +82,26 @@ Time readTime(byte buffer[], int size, int pointer)
     return t;
 }
 
-pos readPos(byte buffer[], int size, int pointer)
-{
+pos readPos(byte buffer[], int size, int pointer) {
     pos p;
     p.x = readInt(buffer, size, pointer);
     p.y = readInt(buffer, size, pointer + 4);
     return p;
 }
 
-Block readBlock(byte buffer[], int size, int pointer)
-{
+Block readBlock(byte buffer[], int size, int pointer) {
     Block b;
     b.type = readShort(buffer, size, pointer);
     b.origin = readPos(buffer, size, pointer + 2);
     int tmp = pointer + 10;
-    for (int i = 0; i < 4; i++)
-    {
+    for (int i = 0; i < 4; i++) {
         b.blocks[i] = readPos(buffer, size, tmp);
         tmp += 8;
     }
     return b;
 }
 
-SavedGame readSavedGame(byte buffer[], int size, int pointer, int *modified, char *filepath)
-{
+SavedGame readSavedGame(byte buffer[], int size, int pointer, int *modified, char *filepath) {
     SavedGame s;
     Short versionH;
     char header[2], footer[2];
@@ -125,8 +109,7 @@ SavedGame readSavedGame(byte buffer[], int size, int pointer, int *modified, cha
     versionH = readShort(buffer, size, pointer);
     header[0] = readChar(buffer, size, pointer + 2);
     header[1] = readChar(buffer, size, pointer + 4);
-    if (versionH != VERSION || (header[0] != 'S' && header[1] != 'G'))
-    {
+    if (versionH != VERSION || (header[0] != 'S' && header[1] != 'G')) {
         printf("Error loading saved game: wrong header\n");
         *modified = 1;
         return s;
@@ -147,13 +130,11 @@ SavedGame readSavedGame(byte buffer[], int size, int pointer, int *modified, cha
     attrTime.hour = timeinfo->tm_hour;
     attrTime.min = timeinfo->tm_min;
     attrTime.sec = timeinfo->tm_sec;
-    if (compareDate(d, attrDate) == -1)
-    {
+    if (compareDate(d, attrDate) == -1) {
         *modified = 1;
         return s;
     }
-    if (compareTime(t, attrTime) == -1)
-    {
+    if (compareTime(t, attrTime) == -1) {
         *modified = 1;
         return s;
     }
@@ -162,10 +143,8 @@ SavedGame readSavedGame(byte buffer[], int size, int pointer, int *modified, cha
     Long points = readLong(buffer, size, pointer + 30);
     byte board[10][20];
     int tmp = pointer + 38;
-    for (int i = 0; i < 10; i++)
-    {
-        for (int j = 0; j < 20; j++)
-        {
+    for (int i = 0; i < 10; i++) {
+        for (int j = 0; j < 20; j++) {
             board[i][j] = readByte(buffer, size, tmp);
             tmp++;
         }
@@ -175,8 +154,7 @@ SavedGame readSavedGame(byte buffer[], int size, int pointer, int *modified, cha
     // check footer
     footer[0] = readChar(buffer, size, tmp + 84);
     footer[1] = readChar(buffer, size, tmp + 86);
-    if (footer[0] != 'S' && footer[1] != 'G')
-    {
+    if (footer[0] != 'S' && footer[1] != 'G') {
         printf("Error loading saved game: wrong footer\n");
         *modified = 1;
         return s;
@@ -184,10 +162,8 @@ SavedGame readSavedGame(byte buffer[], int size, int pointer, int *modified, cha
     s.date = d;
     s.time = t;
     s.points = points;
-    for (int i = 0; i < 10; i++)
-    {
-        for (int j = 0; j < 20; j++)
-        {
+    for (int i = 0; i < 10; i++) {
+        for (int j = 0; j < 20; j++) {
             s.board[i][j] = board[i][j];
         }
     }

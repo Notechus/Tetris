@@ -48,38 +48,35 @@ typedef uint64_t ULong;
 /**
  * Structure which allows us to get mantissa,exponent and sign from float bits
  */
-typedef union
-{
+typedef union {
     // jailbreak: works
     float number;
-    struct
-    {
-        unsigned int mantisa : 23;
-        unsigned int exponent : 8;
-        unsigned int sign : 1;
+
+    struct {
+        unsigned int mantisa: 23;
+        unsigned int exponent: 8;
+        unsigned int sign: 1;
     } float_parts;
 } float_bits;
 
 /*
  * Structure which allows us to get mantissa,exponent and sign from double bits
  */
-typedef union
-{
+typedef union {
     // jailbreak: works
     double number;
-    struct
-    {
-        unsigned long long mantisa : 52; // musi być long long jeśli na danej maszynie long jest 32 bitowy
-        unsigned long long exponent : 11;
-        unsigned long long sign : 1;
+
+    struct {
+        unsigned long long mantisa: 52; // musi być long long jeśli na danej maszynie long jest 32 bitowy
+        unsigned long long exponent: 11;
+        unsigned long long sign: 1;
     } double_parts;
 } double_bits;
 
 /**
  * C-style string with added length variable
  */
-typedef struct
-{
+typedef struct {
     Short size;
     char *text;
 } String;
@@ -87,8 +84,7 @@ typedef struct
 /**
  * Contains pointer to opened file and file size
  */
-typedef struct
-{
+typedef struct {
     FILE *opened_file;
     uint32_t byte_count;
 } File;
@@ -96,8 +92,7 @@ typedef struct
 /**
  * Cartesian point structure
  */
-typedef struct
-{
+typedef struct {
     // (x,y)
     float x;
     float y;
@@ -106,8 +101,7 @@ typedef struct
 /**
  * Same as up but int
  */
-typedef struct
-{
+typedef struct {
     Int x;
     Int y;
 } pos;
@@ -115,8 +109,7 @@ typedef struct
 /**
  * Date structure
  */
-typedef struct
-{
+typedef struct {
     Int day;
     Int month;
     Int year;
@@ -125,8 +118,7 @@ typedef struct
 /**
  * Time structure
  */
-typedef struct
-{
+typedef struct {
     Int hour;
     Int min;
     Int sec;
@@ -135,24 +127,21 @@ typedef struct
 /**
  * Enumeration containing all available figures type
  */
-typedef enum
-{
+typedef enum {
     IFigureE = 1, JFigureE, LFigureE, OFigureE, TFigureE, SFigureE, ZFigureE
 } FigureType;
 
 /**
  * Enumeration containing all available game states
  */
-typedef enum
-{
+typedef enum {
     PLAY, PAUSE, LOSS, NONE
 } State;
 
 /**
  * Structure containing data of given block(tetrimono)
  */
-typedef struct
-{
+typedef struct {
     FigureType type; // treat it as a short 2b
     pos blocks[4]; // 4 * 8b
     pos origin; // 8b
@@ -161,8 +150,7 @@ typedef struct
 /**
  * Structure containing data of 1 highscore
  */
-typedef struct
-{
+typedef struct {
     char name[20];
     Long points;
 } HighscoreItem;
@@ -170,8 +158,7 @@ typedef struct
 /**
  * Saved Game data - necessary to validate and load game from file
  */
-typedef struct
-{
+typedef struct {
     Date date; //12b
     Time time; //12b
     Long points; //8b

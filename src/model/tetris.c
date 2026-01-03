@@ -5,23 +5,19 @@
  * @brief this is tetris model
  */
 
-int randInRange(int min, int max)
-{
+int randInRange(int min, int max) {
     return rand() % (max - min + 1) + min;
 }
 
-void spawnBlock()
-{
-    for (int i = 0; i < 4; i++)
-    {
+void spawnBlock() {
+    for (int i = 0; i < 4; i++) {
         int xpos = currentBlock.blocks[i].x;
         int ypos = currentBlock.blocks[i].y;
         board[xpos][ypos] = currentBlock.type;
     }
 }
 
-void initColors()
-{
+void initColors() {
     IfigureColor.alpha = 1.0;
     IfigureColor.red = 0.39;
     IfigureColor.green = 0.89;
@@ -63,12 +59,9 @@ void initColors()
     blankColor.blue = 0.925490;
 }
 
-void initBoard()
-{
-    for (int x = 0; x < BOARD_WIDTH; x++)
-    {
-        for (int y = 0; y < BOARD_HEIGHT; y++)
-        {
+void initBoard() {
+    for (int x = 0; x < BOARD_WIDTH; x++) {
+        for (int y = 0; y < BOARD_HEIGHT; y++) {
             board[x][y] = EMPTY;
         }
     }
@@ -78,8 +71,7 @@ void initBoard()
     gameState = PLAY;
 
     currentBlock = generateNext();
-    do
-    {
+    do {
         nextBlock = generateNext();
     } while (currentBlock.type == nextBlock.type);
     drawBoardN();
@@ -87,10 +79,8 @@ void initBoard()
     drawNextBlock();
 }
 
-GdkRGBA getPixColor(int x)
-{
-    switch (x)
-    {
+GdkRGBA getPixColor(int x) {
+    switch (x) {
         case EMPTY:
             return blankColor;
         case ICOLOR:
@@ -110,40 +100,32 @@ GdkRGBA getPixColor(int x)
     }
 }
 
-State getState()
-{
+State getState() {
     return gameState;
 }
 
-void setState(State s)
-{
+void setState(State s) {
     gameState = s;
 }
 
-Long getPlayerPoints()
-{
+Long getPlayerPoints() {
     return playerPoints;
 }
 
-Block getCurrentBlock()
-{
+Block getCurrentBlock() {
     return currentBlock;
 }
 
-Block getNextBlock()
-{
+Block getNextBlock() {
     return nextBlock;
 }
 
-int saveGame(byte buffer[], Int bufferSize)
-{
+int saveGame(byte buffer[], Int bufferSize) {
     SavedGame s;
     // points and board
     s.points = playerPoints;
-    for (int i = 0; i < BOARD_WIDTH; i++)
-    {
-        for (int j = 0; j < BOARD_HEIGHT; j++)
-        {
+    for (int i = 0; i < BOARD_WIDTH; i++) {
+        for (int j = 0; j < BOARD_HEIGHT; j++) {
             s.board[i][j] = board[i][j];
         }
     }
@@ -166,13 +148,10 @@ int saveGame(byte buffer[], Int bufferSize)
     return 1;
 }
 
-int loadGame(SavedGame s)
-{
+int loadGame(SavedGame s) {
     initBoard();
-    for (int i = 0; i < BOARD_WIDTH; i++)
-    {
-        for (int j = 0; j < BOARD_HEIGHT; j++)
-        {
+    for (int i = 0; i < BOARD_WIDTH; i++) {
+        for (int j = 0; j < BOARD_HEIGHT; j++) {
             board[i][j] = s.board[i][j];
         }
     }
@@ -185,31 +164,24 @@ int loadGame(SavedGame s)
     return 1;
 }
 
-void moveDownARow(int row)
-{
+void moveDownARow(int row) {
     for (int x = 0; x < BOARD_WIDTH; x++)
-        for (int y = row - 1; y > 0; y--)
-        {
+        for (int y = row - 1; y > 0; y--) {
             board[x][y + 1] = board[x][y];
         }
 }
 
-int isNotEmpty(int x)
-{
-    for (int i = 0; i < BOARD_WIDTH; i++)
-    {
+int isNotEmpty(int x) {
+    for (int i = 0; i < BOARD_WIDTH; i++) {
         if (board[i][x] == EMPTY) return 0;
     }
     return 1;
 }
 
-int checkForClear()
-{
+int checkForClear() {
     int found = 0;
-    for (int i = BOARD_HEIGHT - 1; i > 0; i--)
-    {
-        if (isNotEmpty(i))
-        {
+    for (int i = BOARD_HEIGHT - 1; i > 0; i--) {
+        if (isNotEmpty(i)) {
             found = i;
             break;
         }
@@ -217,8 +189,7 @@ int checkForClear()
     return found;
 }
 
-int updateBottom()
-{
+int updateBottom() {
     if (!checkForClear()) return 0;
     int i = 0;
     int check = 0;
@@ -242,47 +213,38 @@ int updateBottom()
     return 1;
 }
 
-void drawBoardN()
-{
-    for (int x = 0; x < BOARD_WIDTH; x++)
-    {
-        for (int y = 0; y < BOARD_HEIGHT; y++)
-        {
+void drawBoardN() {
+    for (int x = 0; x < BOARD_WIDTH; x++) {
+        for (int y = 0; y < BOARD_HEIGHT; y++) {
             GdkRGBA color = getPixColor(board[x][y]);
             gtk_color_chooser_set_rgba(GTK_COLOR_CHOOSER(boardButtons[x][y]), &color);
         }
     }
 }
 
-void drawCurrentBlock()
-{
+void drawCurrentBlock() {
     GdkRGBA color = getPixColor(currentBlock.type);
-    for (int i = 0; i < 4; i++)
-    {
+    for (int i = 0; i < 4; i++) {
         int xpos = currentBlock.blocks[i].x;
         int ypos = currentBlock.blocks[i].y;
         gtk_color_chooser_set_rgba(GTK_COLOR_CHOOSER(boardButtons[xpos][ypos]), &color);
     }
 }
 
-void drawNextBlock()
-{
+void drawNextBlock() {
     int xshift = nextBlock.origin.x;
     int yshift = nextBlock.origin.y;
     GdkRGBA color = getPixColor(nextBlock.type);
     clearNextCube(blankColor);
-    for (int i = 0; i < 4; i++)
-    {
+    for (int i = 0; i < 4; i++) {
         int xpos = nextBlock.blocks[i].x - xshift + 1;
         int ypos = nextBlock.blocks[i].y - yshift + 1;
         gtk_color_chooser_set_rgba(GTK_COLOR_CHOOSER(cubeButtons[xpos][ypos]), &color);
     }
 }
 
-void eraseCurrentBlock()
-{
-    for (int i = 0; i < 4; i++)
-    {
+void eraseCurrentBlock() {
+    for (int i = 0; i < 4; i++) {
         int xpos = currentBlock.blocks[i].x;
         int ypos = currentBlock.blocks[i].y;
         gtk_color_chooser_set_rgba(GTK_COLOR_CHOOSER(boardButtons[xpos][ypos]), &blankColor);
@@ -290,12 +252,9 @@ void eraseCurrentBlock()
 }
 
 // check loss, then move along
-int updateBoard()
-{
-    for (int i = 0; i < BOARD_WIDTH; i++)
-    {
-        if (board[i][0] != EMPTY)
-        {
+int updateBoard() {
+    for (int i = 0; i < BOARD_WIDTH; i++) {
+        if (board[i][0] != EMPTY) {
             gameState = LOSS;
             return -1;
         } // -1 loss
@@ -304,12 +263,10 @@ int updateBoard()
     return updateBottom();
 }
 
-Block generateNext()
-{
+Block generateNext() {
     Block b;
     int x = randInRange(0, 6);
-    switch (x)
-    {
+    switch (x) {
         case 0:
             b.type = IFigureE;
             b.blocks[0].x = 5;
@@ -405,52 +362,41 @@ Block generateNext()
     return b;
 }
 
-int isInside(int x, int y)
-{
-    for (int i = 0; i < 4; i++)
-    {
+int isInside(int x, int y) {
+    for (int i = 0; i < 4; i++) {
         if (currentBlock.blocks[i].x == x && currentBlock.blocks[i].y == y) return 1;
     }
     return 0;
 }
 
-int validatePosition(int x, int y)
-{
-    for (int i = 0; i < 4; i++)
-    {
+int validatePosition(int x, int y) {
+    for (int i = 0; i < 4; i++) {
         int xpos = currentBlock.blocks[i].x + x;
         int ypos = currentBlock.blocks[i].y + y;
         if (xpos < 0 || xpos >= BOARD_WIDTH) return 0;
-        if (!isInside(xpos, ypos))
-        {
+        if (!isInside(xpos, ypos)) {
             if (board[xpos][ypos] != EMPTY) return 0;
         }
     }
     return 1;
 }
 
-int validateBottom()
-{
-    for (int i = 0; i < 4; i++)
-    {
+int validateBottom() {
+    for (int i = 0; i < 4; i++) {
         int xpos = currentBlock.blocks[i].x;
         int ypos = currentBlock.blocks[i].y + 1;
         if (ypos >= BOARD_HEIGHT) return 0;
-        if (!isInside(xpos, ypos))
-        {
+        if (!isInside(xpos, ypos)) {
             if (board[xpos][ypos] != EMPTY) return 0;
         }
     }
     return 1;
 }
 
-int moveBlock(int x, int y)
-{
+int moveBlock(int x, int y) {
     pos newPos[4];
-    if (validatePosition(x, y))
-    {
-        for (int i = 3; i >= 0; i--)
-        {
+    if (validatePosition(x, y)) {
+        for (int i = 3; i >= 0; i--) {
             newPos[i].x = currentBlock.blocks[i].x + x;
             newPos[i].y = currentBlock.blocks[i].y + y;
         }
@@ -463,10 +409,8 @@ int moveBlock(int x, int y)
     return 1;
 }
 
-int canRotate()
-{
-    for (int i = 3; i >= 0; i--)
-    {
+int canRotate() {
+    for (int i = 3; i >= 0; i--) {
         int xprev = currentBlock.blocks[i].x;
         int yprev = currentBlock.blocks[i].y;
         int tmpX = xprev - currentBlock.origin.x;
@@ -484,13 +428,11 @@ int canRotate()
     return 1;
 }
 
-int rotateBlock()
-{
+int rotateBlock() {
     if (currentBlock.type == OFigureE) return 0; // nie musimy, gdy mamy kwadrat
     if (!canRotate()) return 0;
     pos newPos[4];
-    for (int i = 3; i >= 0; i--)
-    {
+    for (int i = 3; i >= 0; i--) {
         int xprev = currentBlock.blocks[i].x;
         int yprev = currentBlock.blocks[i].y;
         // translation to the origin
@@ -509,10 +451,8 @@ int rotateBlock()
     return 1;
 }
 
-void moveDown()
-{
-    if (!validateBottom())
-    {
+void moveDown() {
+    if (!validateBottom()) {
         spawnBlock();
         updateBoard();
         currentBlock = nextBlock;
@@ -520,23 +460,18 @@ void moveDown()
         drawBoardN();
         drawCurrentBlock();
         drawNextBlock();
-    } else
-    {
+    } else {
         moveBlock(0, 1);
     }
     onPoints();
 }
 
-int gameLoop()
-{
-    if (gameState != LOSS && gameState != PAUSE)
-    {
+int gameLoop() {
+    if (gameState != LOSS && gameState != PAUSE) {
         timer = g_timeout_add(gameSpeeds[currentLevel], (GSourceFunc) gameLoop, NULL); // time in millis
         moveDown();
-    } else
-    {
-        if (gameState == LOSS)
-        {
+    } else {
+        if (gameState == LOSS) {
             onLoss();
         }
     }

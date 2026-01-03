@@ -145,7 +145,7 @@ void run();
 // static void initMenu();
 
 /**
- * Initialise game board gui
+ * Initialize game board gui
  */
 // static void initBoardGUI();
 
