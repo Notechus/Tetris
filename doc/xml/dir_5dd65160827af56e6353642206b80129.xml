@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="dir_5dd65160827af56e6353642206b80129" kind="dir">
+    <compoundname>src/model</compoundname>
+    <innerfile refid="tetris_8c">tetris.c</innerfile>
+    <innerfile refid="tetris_8h">tetris.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/model/"/>
+  </compounddef>
+</doxygen>

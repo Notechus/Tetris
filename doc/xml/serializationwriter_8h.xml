@@ -1,0 +1,516 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="serializationwriter_8h" kind="file" language="C++">
+    <compoundname>serializationwriter.h</compoundname>
+    <includes refid="types_8h" local="yes">../type/types.h</includes>
+    <includes local="no">string.h</includes>
+    <includedby refid="serializer_8h" local="yes">src/serializer/serializer.h</includedby>
+    <includedby refid="serializationwriter_8c" local="yes">src/serializer/serializationwriter.c</includedby>
+    <incdepgraph>
+      <node id="174">
+        <label>../type/types.h</label>
+        <link refid="types_8h"/>
+        <childnode refid="175" relation="include">
+        </childnode>
+        <childnode refid="176" relation="include">
+        </childnode>
+      </node>
+      <node id="173">
+        <label>src/serializer/serializationwriter.h</label>
+        <link refid="serializationwriter.h"/>
+        <childnode refid="174" relation="include">
+        </childnode>
+        <childnode refid="177" relation="include">
+        </childnode>
+      </node>
+      <node id="177">
+        <label>string.h</label>
+      </node>
+      <node id="176">
+        <label>stdio.h</label>
+      </node>
+      <node id="175">
+        <label>inttypes.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="179">
+        <label>src/serializer/serializer.h</label>
+        <link refid="serializer_8h"/>
+        <childnode refid="180" relation="include">
+        </childnode>
+      </node>
+      <node id="180">
+        <label>src/notche.h</label>
+        <link refid="notche_8h_source"/>
+        <childnode refid="181" relation="include">
+        </childnode>
+        <childnode refid="183" relation="include">
+        </childnode>
+        <childnode refid="185" relation="include">
+        </childnode>
+      </node>
+      <node id="184">
+        <label>src/serializer/serializationreader.c</label>
+        <link refid="serializationreader_8c"/>
+      </node>
+      <node id="183">
+        <label>src/serializer/serializationreader.h</label>
+        <link refid="serializationreader_8h"/>
+        <childnode refid="179" relation="include">
+        </childnode>
+        <childnode refid="184" relation="include">
+        </childnode>
+      </node>
+      <node id="182">
+        <label>src/gui/gui.c</label>
+        <link refid="gui_8c"/>
+      </node>
+      <node id="181">
+        <label>src/gui/gui.h</label>
+        <link refid="gui_8h"/>
+        <childnode refid="182" relation="include">
+        </childnode>
+        <childnode refid="180" relation="include">
+        </childnode>
+      </node>
+      <node id="187">
+        <label>src/serializer/serializationwriter.c</label>
+        <link refid="serializationwriter_8c"/>
+      </node>
+      <node id="178">
+        <label>src/serializer/serializationwriter.h</label>
+        <link refid="serializationwriter.h"/>
+        <childnode refid="179" relation="include">
+        </childnode>
+        <childnode refid="187" relation="include">
+        </childnode>
+      </node>
+      <node id="186">
+        <label>src/model/tetris.c</label>
+        <link refid="tetris_8c"/>
+      </node>
+      <node id="185">
+        <label>src/model/tetris.h</label>
+        <link refid="tetris_8h"/>
+        <childnode refid="186" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+      <sectiondef kind="define">
+      <memberdef kind="define" id="serializationwriter_8h_1a1c6d5de492ac61ad29aec7aa9a436bbf" prot="public" static="no">
+        <name>VERSION</name>
+        <initializer>0x0001</initializer>
+        <briefdescription>
+<para><ref refid="structFile" kindref="compound">File</ref> format version. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationwriter.h" line="12" column="9" bodyfile="src/serializer/serializationwriter.h" bodystart="12" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="func">
+      <memberdef kind="function" id="serializationwriter_8h_1a517339e5a788fecdfd8e6c18e5e6cb26" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int writeByte</definition>
+        <argsstring>(byte buffer[], int size, int pointer, byte value)</argsstring>
+        <name>writeByte</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Writes byte value into buffer array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationwriter.h" line="17" column="1" bodyfile="src/serializer/serializationwriter.c" bodystart="6" bodyend="10"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationwriter_8h_1a9c7c88b9e2534aaed06f03ca134882e1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int writeShort</definition>
+        <argsstring>(byte buffer[], int size, int pointer, Short value)</argsstring>
+        <name>writeShort</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <param>
+          <type>Short</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Writes Short value into buffer array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationwriter.h" line="22" column="1" bodyfile="src/serializer/serializationwriter.c" bodystart="12" bodyend="17"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationwriter_8h_1a127928c4779a55698bfc5fd7cec99c16" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int writeInt</definition>
+        <argsstring>(byte buffer[], int size, int pointer, Int value)</argsstring>
+        <name>writeInt</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <param>
+          <type><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref></type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Writes Int value into buffer array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationwriter.h" line="27" column="1" bodyfile="src/serializer/serializationwriter.c" bodystart="19" bodyend="26"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationwriter_8h_1ad9cec0a07d738895e43cdf6c8f75e41e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int writeLong</definition>
+        <argsstring>(byte buffer[], int size, int pointer, Long value)</argsstring>
+        <name>writeLong</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <param>
+          <type><ref refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" kindref="member">Long</ref></type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Writes Long value into buffer array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationwriter.h" line="32" column="1" bodyfile="src/serializer/serializationwriter.c" bodystart="28" bodyend="39"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationwriter_8h_1acbf368235e3bf90e3fd02872e48e7871" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int writeFloat</definition>
+        <argsstring>(byte buffer[], int size, int pointer, float value)</argsstring>
+        <name>writeFloat</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Writes float value into buffer array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationwriter.h" line="37" column="1" bodyfile="src/serializer/serializationwriter.c" bodystart="41" bodyend="50"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationwriter_8h_1aafee3b1eb91e89f5e298952dae3dde92" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int writeDouble</definition>
+        <argsstring>(byte buffer[], int size, int pointer, double value)</argsstring>
+        <name>writeDouble</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Writes double value into buffer array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationwriter.h" line="42" column="1" bodyfile="src/serializer/serializationwriter.c" bodystart="52" bodyend="61"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationwriter_8h_1a3a32cded17cb7d22065ebb3c83561f5c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int writeChar</definition>
+        <argsstring>(byte buffer[], int size, int pointer, char value)</argsstring>
+        <name>writeChar</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <param>
+          <type>char</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Writes char value into buffer array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationwriter.h" line="47" column="1" bodyfile="src/serializer/serializationwriter.c" bodystart="63" bodyend="70"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationwriter_8h_1a712d084b4344121c6b9c2162c6aa9613" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int writeString</definition>
+        <argsstring>(byte buffer[], int size, int pointer, String s)</argsstring>
+        <name>writeString</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <param>
+          <type><ref refid="structString" kindref="compound">String</ref></type>
+          <declname>s</declname>
+        </param>
+        <briefdescription>
+<para>Writes <ref refid="structString" kindref="compound">String</ref> into buffer array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationwriter.h" line="52" column="1" bodyfile="src/serializer/serializationwriter.c" bodystart="72" bodyend="83"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationwriter_8h_1a428985efac6086ec63c67d13731c4792" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int writeBlock</definition>
+        <argsstring>(byte buffer[], int size, int pointer, Block b)</argsstring>
+        <name>writeBlock</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <param>
+          <type><ref refid="structBlock" kindref="compound">Block</ref></type>
+          <declname>b</declname>
+        </param>
+        <briefdescription>
+<para>Writes <ref refid="structBlock" kindref="compound">Block</ref> into buffer array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationwriter.h" line="57" column="1" bodyfile="src/serializer/serializationwriter.c" bodystart="92" bodyend="101"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationwriter_8h_1a3c3797a35627e960eb9181c4f6092a69" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int writeDate</definition>
+        <argsstring>(byte buffer[], int size, int pointer, Date d)</argsstring>
+        <name>writeDate</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <param>
+          <type><ref refid="structDate" kindref="compound">Date</ref></type>
+          <declname>d</declname>
+        </param>
+        <briefdescription>
+<para>Writes <ref refid="structDate" kindref="compound">Date</ref> into buffer array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationwriter.h" line="62" column="1" bodyfile="src/serializer/serializationwriter.c" bodystart="103" bodyend="109"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationwriter_8h_1a7c69327bb7a9b4c4e973cc453b430d67" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int writeTime</definition>
+        <argsstring>(byte buffer[], int size, int pointer, Time t)</argsstring>
+        <name>writeTime</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <param>
+          <type><ref refid="structTime" kindref="compound">Time</ref></type>
+          <declname>t</declname>
+        </param>
+        <briefdescription>
+<para>Writes <ref refid="structTime" kindref="compound">Time</ref> into buffer array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationwriter.h" line="67" column="1" bodyfile="src/serializer/serializationwriter.c" bodystart="111" bodyend="117"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationwriter_8h_1a6b512eb1f2c24ce96e58bd5bd9fe1e5f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int writeSave</definition>
+        <argsstring>(byte buffer[], int size, int pointer, SavedGame s)</argsstring>
+        <name>writeSave</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <param>
+          <type><ref refid="structSavedGame" kindref="compound">SavedGame</ref></type>
+          <declname>s</declname>
+        </param>
+        <briefdescription>
+<para>Writes <ref refid="structSavedGame" kindref="compound">SavedGame</ref> into buffer array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationwriter.h" line="72" column="1" bodyfile="src/serializer/serializationwriter.c" bodystart="119" bodyend="143"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>SW_H_INCLUDED</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SW_H_INCLUDED</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../type/types.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;string.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="serializationwriter_8h_1a1c6d5de492ac61ad29aec7aa9a436bbf" refkind="member"><highlight class="preprocessor">#define<sp/>VERSION<sp/>0x0001</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="serializationwriter_8h_1a517339e5a788fecdfd8e6c18e5e6cb26" kindref="member">writeByte</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer,<sp/><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>value);</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="serializationwriter_8h_1a9c7c88b9e2534aaed06f03ca134882e1" kindref="member">writeShort</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer,<sp/>Short<sp/>value);</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="serializationwriter_8h_1a127928c4779a55698bfc5fd7cec99c16" kindref="member">writeInt</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer,<sp/><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref><sp/>value);</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="serializationwriter_8h_1ad9cec0a07d738895e43cdf6c8f75e41e" kindref="member">writeLong</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer,<sp/><ref refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" kindref="member">Long</ref><sp/>value);</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="serializationwriter_8h_1acbf368235e3bf90e3fd02872e48e7871" kindref="member">writeFloat</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>value);</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="serializationwriter_8h_1aafee3b1eb91e89f5e298952dae3dde92" kindref="member">writeDouble</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer,<sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>value);</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="serializationwriter_8h_1a3a32cded17cb7d22065ebb3c83561f5c" kindref="member">writeChar</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>value);</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="serializationwriter_8h_1a712d084b4344121c6b9c2162c6aa9613" kindref="member">writeString</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer,<sp/><ref refid="structString" kindref="compound">String</ref><sp/>s);</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="serializationwriter_8h_1a428985efac6086ec63c67d13731c4792" kindref="member">writeBlock</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer,<sp/><ref refid="structBlock" kindref="compound">Block</ref><sp/>b);</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="serializationwriter_8h_1a3c3797a35627e960eb9181c4f6092a69" kindref="member">writeDate</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer,<sp/><ref refid="structDate" kindref="compound">Date</ref><sp/>d);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="serializationwriter_8h_1a7c69327bb7a9b4c4e973cc453b430d67" kindref="member">writeTime</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer,<sp/><ref refid="structTime" kindref="compound">Time</ref><sp/>t);</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="serializationwriter_8h_1a6b512eb1f2c24ce96e58bd5bd9fe1e5f" kindref="member">writeSave</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer,<sp/><ref refid="structSavedGame" kindref="compound">SavedGame</ref><sp/>s);</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/>//<sp/>SW_H_INCLUDED</highlight></codeline>
+    </programlisting>
+    <location file="src/serializer/serializationwriter.h"/>
+  </compounddef>
+</doxygen>

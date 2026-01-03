@@ -1,0 +1,396 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="filereader_8h" kind="file" language="C++">
+    <compoundname>filereader.h</compoundname>
+    <includes refid="types_8h" local="yes">../type/types.h</includes>
+    <includes local="no">string.h</includes>
+    <includes local="no">stdlib.h</includes>
+    <includes local="no">stdio.h</includes>
+    <includedby refid="filereader_8c" local="yes">src/file/filereader.c</includedby>
+    <includedby refid="notche_8h" local="yes">src/notche.h</includedby>
+    <incdepgraph>
+      <node id="9">
+        <label>../type/types.h</label>
+        <link refid="types_8h"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>stdlib.h</label>
+      </node>
+      <node id="12">
+        <label>string.h</label>
+      </node>
+      <node id="11">
+        <label>stdio.h</label>
+      </node>
+      <node id="10">
+        <label>inttypes.h</label>
+      </node>
+      <node id="8">
+        <label>src/file/filereader.h</label>
+        <link refid="filereader.h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="20">
+        <label>src/serializer/serializer.h</label>
+        <link refid="serializer_8h"/>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>src/notche.h</label>
+        <link refid="notche_8h_source"/>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>src/serializer/serializationreader.c</label>
+        <link refid="serializationreader_8c"/>
+      </node>
+      <node id="19">
+        <label>src/serializer/serializationreader.h</label>
+        <link refid="serializationreader_8h"/>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>src/gui/gui.c</label>
+        <link refid="gui_8c"/>
+      </node>
+      <node id="17">
+        <label>src/gui/gui.h</label>
+        <link refid="gui_8h"/>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>src/model/tetris.c</label>
+        <link refid="tetris_8c"/>
+      </node>
+      <node id="22">
+        <label>src/model/tetris.h</label>
+        <link refid="tetris_8h"/>
+        <childnode refid="23" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>src/file/filereader.c</label>
+        <link refid="filereader_8c"/>
+      </node>
+      <node id="14">
+        <label>src/file/filereader.h</label>
+        <link refid="filereader.h"/>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+      <sectiondef kind="define">
+      <memberdef kind="define" id="filereader_8h_1a33174959bad92a505492f9b68838a793" prot="public" static="no">
+        <name>MAX_HIGHSCORE</name>
+        <initializer>10</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/file/filereader.h" line="11" column="9" bodyfile="src/file/filereader.h" bodystart="11" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="func">
+      <memberdef kind="function" id="filereader_8h_1a214af996972bc4a0bcae3bfa798d29a5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structFile" kindref="compound">File</ref></type>
+        <definition>File openFile</definition>
+        <argsstring>(const char *name)</argsstring>
+        <name>openFile</name>
+        <param>
+          <type>const char *</type>
+          <declname>name</declname>
+        </param>
+        <briefdescription>
+<para>Opens binary file with given name and returns reference. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/file/filereader.h" line="16" column="1" bodyfile="src/file/filereader.c" bodystart="5" bodyend="19"/>
+      </memberdef>
+      <memberdef kind="function" id="filereader_8h_1ab7d2ea5927ef9680257d2a41b4fd2750" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structFile" kindref="compound">File</ref></type>
+        <definition>File openTextFile</definition>
+        <argsstring>(const char *name)</argsstring>
+        <name>openTextFile</name>
+        <param>
+          <type>const char *</type>
+          <declname>name</declname>
+        </param>
+        <briefdescription>
+<para>Opens text file with given name and returns reference. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/file/filereader.h" line="21" column="1" bodyfile="src/file/filereader.c" bodystart="21" bodyend="34"/>
+      </memberdef>
+      <memberdef kind="function" id="filereader_8h_1a620a7c7f2014015d78076fe99e3bf467" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structFile" kindref="compound">File</ref></type>
+        <definition>File createTextFile</definition>
+        <argsstring>(const char *name)</argsstring>
+        <name>createTextFile</name>
+        <param>
+          <type>const char *</type>
+          <declname>name</declname>
+        </param>
+        <briefdescription>
+<para>Creates text file with given name. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/file/filereader.h" line="26" column="1" bodyfile="src/file/filereader.c" bodystart="36" bodyend="47"/>
+      </memberdef>
+      <memberdef kind="function" id="filereader_8h_1a44c223f791f46aa74d0f7e9ef3e57fa9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structFile" kindref="compound">File</ref></type>
+        <definition>File createFile</definition>
+        <argsstring>(const char *name)</argsstring>
+        <name>createFile</name>
+        <param>
+          <type>const char *</type>
+          <declname>name</declname>
+        </param>
+        <briefdescription>
+<para>Creates binary file with given name. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/file/filereader.h" line="31" column="1" bodyfile="src/file/filereader.c" bodystart="49" bodyend="60"/>
+      </memberdef>
+      <memberdef kind="function" id="filereader_8h_1a8c8e9a9663a1d6f90b8466539a42b326" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void writeToFile</definition>
+        <argsstring>(File f, byte buffer[], int size)</argsstring>
+        <name>writeToFile</name>
+        <param>
+          <type><ref refid="structFile" kindref="compound">File</ref></type>
+          <declname>f</declname>
+        </param>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+<para>Writes buffer data to the specified file. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/file/filereader.h" line="36" column="1" bodyfile="src/file/filereader.c" bodystart="62" bodyend="72"/>
+      </memberdef>
+      <memberdef kind="function" id="filereader_8h_1aef1fd1eb121feb05453801d3f80e76ab" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void readFromFile</definition>
+        <argsstring>(File f, byte buffer[], int size)</argsstring>
+        <name>readFromFile</name>
+        <param>
+          <type><ref refid="structFile" kindref="compound">File</ref></type>
+          <declname>f</declname>
+        </param>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+<para>Reads data from the specified file to the buffer. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/file/filereader.h" line="41" column="1" bodyfile="src/file/filereader.c" bodystart="74" bodyend="86"/>
+      </memberdef>
+      <memberdef kind="function" id="filereader_8h_1a3ae22eaa5127b097bd189ac8d5450839" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref></type>
+        <definition>Int readTextFile</definition>
+        <argsstring>(File f, HighscoreItem buffer[], int bufferSize)</argsstring>
+        <name>readTextFile</name>
+        <param>
+          <type><ref refid="structFile" kindref="compound">File</ref></type>
+          <declname>f</declname>
+        </param>
+        <param>
+          <type><ref refid="structHighscoreItem" kindref="compound">HighscoreItem</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>bufferSize</declname>
+        </param>
+        <briefdescription>
+<para>Reads data from text file and returns char*[]. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/file/filereader.h" line="46" column="1" bodyfile="src/file/filereader.c" bodystart="88" bodyend="101"/>
+      </memberdef>
+      <memberdef kind="function" id="filereader_8h_1a4b5bfed5a2b4b960fef192376f4652a5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void writeTextFile</definition>
+        <argsstring>(File f, HighscoreItem buffer[], int bufferSize)</argsstring>
+        <name>writeTextFile</name>
+        <param>
+          <type><ref refid="structFile" kindref="compound">File</ref></type>
+          <declname>f</declname>
+        </param>
+        <param>
+          <type><ref refid="structHighscoreItem" kindref="compound">HighscoreItem</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>bufferSize</declname>
+        </param>
+        <briefdescription>
+<para>Writes data to text file. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/file/filereader.h" line="51" column="1" bodyfile="src/file/filereader.c" bodystart="103" bodyend="109"/>
+      </memberdef>
+      <memberdef kind="function" id="filereader_8h_1a75bbec7ce2b443ff6a4c6eb289589d22" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int compareTime</definition>
+        <argsstring>(Time t1, Time t2)</argsstring>
+        <name>compareTime</name>
+        <param>
+          <type><ref refid="structTime" kindref="compound">Time</ref></type>
+          <declname>t1</declname>
+        </param>
+        <param>
+          <type><ref refid="structTime" kindref="compound">Time</ref></type>
+          <declname>t2</declname>
+        </param>
+        <briefdescription>
+<para>Compares t1 and t2, returns 1 if t1&gt;t2, -1 if t1&lt;t2, 0 otherwise. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/file/filereader.h" line="56" column="1" bodyfile="src/file/filereader.c" bodystart="112" bodyend="124"/>
+      </memberdef>
+      <memberdef kind="function" id="filereader_8h_1a117465cd65fbc51342df7bc749826e39" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int compareDate</definition>
+        <argsstring>(Date d1, Date d2)</argsstring>
+        <name>compareDate</name>
+        <param>
+          <type><ref refid="structDate" kindref="compound">Date</ref></type>
+          <declname>d1</declname>
+        </param>
+        <param>
+          <type><ref refid="structDate" kindref="compound">Date</ref></type>
+          <declname>d2</declname>
+        </param>
+        <briefdescription>
+<para>Compares d1 and d2, returns 1 if d1&gt;d2, -1 if d1&lt;d2, 0 otherwise. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/file/filereader.h" line="61" column="1" bodyfile="src/file/filereader.c" bodystart="126" bodyend="138"/>
+      </memberdef>
+      <memberdef kind="function" id="filereader_8h_1a8412fc1aff24d965d0b1ea4e646c2ccd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void closeFile</definition>
+        <argsstring>(File f)</argsstring>
+        <name>closeFile</name>
+        <param>
+          <type><ref refid="structFile" kindref="compound">File</ref></type>
+          <declname>f</declname>
+        </param>
+        <briefdescription>
+<para>Closes opened file. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/file/filereader.h" line="66" column="1" bodyfile="src/file/filereader.c" bodystart="140" bodyend="144"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>FR_H_INCLUDED</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>FR_H_INCLUDED</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../type/types.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;string.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdlib.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdio.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="preprocessor">#define<sp/>MAX_HIGHSCORE<sp/>10</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><ref refid="structFile" kindref="compound">File</ref><sp/><ref refid="filereader_8h_1a214af996972bc4a0bcae3bfa798d29a5" kindref="member">openFile</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*name);</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><ref refid="structFile" kindref="compound">File</ref><sp/><ref refid="filereader_8h_1ab7d2ea5927ef9680257d2a41b4fd2750" kindref="member">openTextFile</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*name);</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><ref refid="structFile" kindref="compound">File</ref><sp/><ref refid="filereader_8h_1a620a7c7f2014015d78076fe99e3bf467" kindref="member">createTextFile</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*name);</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><ref refid="structFile" kindref="compound">File</ref><sp/><ref refid="filereader_8h_1a44c223f791f46aa74d0f7e9ef3e57fa9" kindref="member">createFile</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*name);</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="filereader_8h_1a8c8e9a9663a1d6f90b8466539a42b326" kindref="member">writeToFile</ref>(<ref refid="structFile" kindref="compound">File</ref><sp/>f,<sp/><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size);</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="filereader_8h_1aef1fd1eb121feb05453801d3f80e76ab" kindref="member">readFromFile</ref>(<ref refid="structFile" kindref="compound">File</ref><sp/>f,<sp/><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size);</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref><sp/><ref refid="filereader_8h_1a3ae22eaa5127b097bd189ac8d5450839" kindref="member">readTextFile</ref>(<ref refid="structFile" kindref="compound">File</ref><sp/>f,<sp/><ref refid="structHighscoreItem" kindref="compound">HighscoreItem</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>bufferSize);</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="filereader_8h_1a4b5bfed5a2b4b960fef192376f4652a5" kindref="member">writeTextFile</ref>(<ref refid="structFile" kindref="compound">File</ref><sp/>f,<sp/><ref refid="structHighscoreItem" kindref="compound">HighscoreItem</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>bufferSize);</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="filereader_8h_1a75bbec7ce2b443ff6a4c6eb289589d22" kindref="member">compareTime</ref>(<ref refid="structTime" kindref="compound">Time</ref><sp/>t1,<sp/><ref refid="structTime" kindref="compound">Time</ref><sp/>t2);</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="filereader_8h_1a117465cd65fbc51342df7bc749826e39" kindref="member">compareDate</ref>(<ref refid="structDate" kindref="compound">Date</ref><sp/>d1,<sp/><ref refid="structDate" kindref="compound">Date</ref><sp/>d2);</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="filereader_8h_1a8412fc1aff24d965d0b1ea4e646c2ccd" kindref="member">closeFile</ref>(<ref refid="structFile" kindref="compound">File</ref><sp/>f);</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="src/file/filereader.h"/>
+  </compounddef>
+</doxygen>

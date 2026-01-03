@@ -1,0 +1,525 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="serializationreader_8h" kind="file" language="C++">
+    <compoundname>serializationreader.h</compoundname>
+    <includes refid="notche_8h" local="yes">../notche.h</includes>
+    <includes local="no">stdlib.h</includes>
+    <includes local="no">sys/stat.h</includes>
+    <includedby refid="serializer_8h" local="yes">src/serializer/serializer.h</includedby>
+    <includedby refid="serializationreader_8c" local="yes">src/serializer/serializationreader.c</includedby>
+    <incdepgraph>
+      <node id="157">
+        <label>sys/stat.h</label>
+      </node>
+      <node id="153">
+        <label>serializer/serializer.h</label>
+        <link refid="serializer_8h"/>
+        <childnode refid="145" relation="include">
+        </childnode>
+        <childnode refid="154" relation="include">
+        </childnode>
+      </node>
+      <node id="146">
+        <label>../notche.h</label>
+        <link refid="notche_8h_source"/>
+        <childnode refid="147" relation="include">
+        </childnode>
+        <childnode refid="153" relation="include">
+        </childnode>
+        <childnode refid="148" relation="include">
+        </childnode>
+        <childnode refid="155" relation="include">
+        </childnode>
+      </node>
+      <node id="148">
+        <label>../type/types.h</label>
+        <link refid="types_8h"/>
+        <childnode refid="149" relation="include">
+        </childnode>
+        <childnode refid="150" relation="include">
+        </childnode>
+      </node>
+      <node id="152">
+        <label>stdlib.h</label>
+      </node>
+      <node id="145">
+        <label>src/serializer/serializationreader.h</label>
+        <link refid="serializationreader.h"/>
+        <childnode refid="146" relation="include">
+        </childnode>
+        <childnode refid="152" relation="include">
+        </childnode>
+        <childnode refid="157" relation="include">
+        </childnode>
+      </node>
+      <node id="155">
+        <label>gui/gui.h</label>
+        <link refid="gui_8h"/>
+        <childnode refid="156" relation="include">
+        </childnode>
+        <childnode refid="146" relation="include">
+        </childnode>
+      </node>
+      <node id="154">
+        <label>serializationwriter.h</label>
+        <link refid="serializationwriter_8h"/>
+        <childnode refid="148" relation="include">
+        </childnode>
+        <childnode refid="151" relation="include">
+        </childnode>
+      </node>
+      <node id="156">
+        <label>gtk/gtk.h</label>
+      </node>
+      <node id="151">
+        <label>string.h</label>
+      </node>
+      <node id="150">
+        <label>stdio.h</label>
+      </node>
+      <node id="149">
+        <label>inttypes.h</label>
+      </node>
+      <node id="147">
+        <label>file/filereader.h</label>
+        <link refid="filereader_8h"/>
+        <childnode refid="148" relation="include">
+        </childnode>
+        <childnode refid="151" relation="include">
+        </childnode>
+        <childnode refid="152" relation="include">
+        </childnode>
+        <childnode refid="150" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="159">
+        <label>src/serializer/serializer.h</label>
+        <link refid="serializer_8h"/>
+        <childnode refid="160" relation="include">
+        </childnode>
+      </node>
+      <node id="160">
+        <label>src/notche.h</label>
+        <link refid="notche_8h_source"/>
+        <childnode refid="161" relation="include">
+        </childnode>
+        <childnode refid="158" relation="include">
+        </childnode>
+        <childnode refid="163" relation="include">
+        </childnode>
+      </node>
+      <node id="165">
+        <label>src/serializer/serializationreader.c</label>
+        <link refid="serializationreader_8c"/>
+      </node>
+      <node id="158">
+        <label>src/serializer/serializationreader.h</label>
+        <link refid="serializationreader.h"/>
+        <childnode refid="159" relation="include">
+        </childnode>
+        <childnode refid="165" relation="include">
+        </childnode>
+      </node>
+      <node id="162">
+        <label>src/gui/gui.c</label>
+        <link refid="gui_8c"/>
+      </node>
+      <node id="161">
+        <label>src/gui/gui.h</label>
+        <link refid="gui_8h"/>
+        <childnode refid="162" relation="include">
+        </childnode>
+        <childnode refid="160" relation="include">
+        </childnode>
+      </node>
+      <node id="164">
+        <label>src/model/tetris.c</label>
+        <link refid="tetris_8c"/>
+      </node>
+      <node id="163">
+        <label>src/model/tetris.h</label>
+        <link refid="tetris_8h"/>
+        <childnode refid="164" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+      <sectiondef kind="define">
+      <memberdef kind="define" id="serializationreader_8h_1a1c6d5de492ac61ad29aec7aa9a436bbf" prot="public" static="no">
+        <name>VERSION</name>
+        <initializer>0x0001</initializer>
+        <briefdescription>
+<para><ref refid="structFile" kindref="compound">File</ref> format version. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.h" line="13" column="9" bodyfile="src/serializer/serializationreader.h" bodystart="13" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="func">
+      <memberdef kind="function" id="serializationreader_8h_1a52de02166504602ef6223fa14fecc58c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+        <definition>byte readByte</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readByte</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads byte from byte buffer to array, at given pointer. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.h" line="18" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="6" bodyend="9"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8h_1aab87ff0f9e87372f2cc8bd1281d1a9a2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>Short</type>
+        <definition>Short readShort</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readShort</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads short from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.h" line="23" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="11" bodyend="15"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8h_1a6da2371ad6f6d46e03a9c284ce4ec5f3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref></type>
+        <definition>Int readInt</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readInt</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads int from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.h" line="28" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="17" bodyend="21"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8h_1ad778cb1725ac2f7c6b8721a20f073a1e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" kindref="member">Long</ref></type>
+        <definition>Long readLong</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readLong</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads long from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.h" line="33" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="23" bodyend="29"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8h_1a08fbd97968608b3313f585bd882018c9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float readFloat</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readFloat</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads float from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.h" line="38" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="31" bodyend="41"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8h_1a8370a43cb6977e636b0646fe07ed8cd4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double readDouble</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readDouble</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads double from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.h" line="43" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="43" bodyend="53"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8h_1a837369cb601ecd4f546fa544f09547d4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>char</type>
+        <definition>char readChar</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readChar</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads char from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.h" line="48" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="55" bodyend="59"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8h_1a0d3d978b013d92f05bcc5a055fa81734" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structString" kindref="compound">String</ref></type>
+        <definition>String readString</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readString</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads <ref refid="structString" kindref="compound">String</ref> from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.h" line="53" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="61" bodyend="74"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8h_1a6405ed147e46b4949448e5944dc6f3f6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structDate" kindref="compound">Date</ref></type>
+        <definition>Date readDate</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readDate</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads date from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.h" line="58" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="76" bodyend="83"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8h_1adbc7c5ac2384c63b2bcd24685c05fb1d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structTime" kindref="compound">Time</ref></type>
+        <definition>Time readTime</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readTime</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads time struct from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.h" line="63" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="85" bodyend="92"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8h_1af2c3c8fe29ec6128093697ee4cbcf3a9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structBlock" kindref="compound">Block</ref></type>
+        <definition>Block readBlock</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readBlock</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads block struct from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.h" line="68" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="102" bodyend="114"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8h_1ae2c765827f2e8da16bc46472d6066797" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structSavedGame" kindref="compound">SavedGame</ref></type>
+        <definition>SavedGame readSavedGame</definition>
+        <argsstring>(byte buffer[], int size, int pointer, int *modified, char *filepath)</argsstring>
+        <name>readSavedGame</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <param>
+          <type>int *</type>
+          <declname>modified</declname>
+        </param>
+        <param>
+          <type>char *</type>
+          <declname>filepath</declname>
+        </param>
+        <briefdescription>
+<para>Reads saved game struct from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.h" line="73" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="116" bodyend="192"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>SR_H_INCLUDED</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SR_H_INCLUDED</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../notche.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdlib.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;sys/stat.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13" refid="serializationreader_8h_1a1c6d5de492ac61ad29aec7aa9a436bbf" refkind="member"><highlight class="preprocessor">#define<sp/>VERSION<sp/>0x0001</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/><ref refid="serializationreader_8h_1a52de02166504602ef6223fa14fecc58c" kindref="member">readByte</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer);</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal">Short<sp/><ref refid="serializationreader_8h_1aab87ff0f9e87372f2cc8bd1281d1a9a2" kindref="member">readShort</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer);</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref><sp/><ref refid="serializationreader_8h_1a6da2371ad6f6d46e03a9c284ce4ec5f3" kindref="member">readInt</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer);</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><ref refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" kindref="member">Long</ref><sp/><ref refid="serializationreader_8h_1ad778cb1725ac2f7c6b8721a20f073a1e" kindref="member">readLong</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer);</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="serializationreader_8h_1a08fbd97968608b3313f585bd882018c9" kindref="member">readFloat</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer);</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="serializationreader_8h_1a8370a43cb6977e636b0646fe07ed8cd4" kindref="member">readDouble</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer);</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><ref refid="serializationreader_8h_1a837369cb601ecd4f546fa544f09547d4" kindref="member">readChar</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer);</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><ref refid="structString" kindref="compound">String</ref><sp/><ref refid="serializationreader_8h_1a0d3d978b013d92f05bcc5a055fa81734" kindref="member">readString</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer);</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><ref refid="structDate" kindref="compound">Date</ref><sp/><ref refid="serializationreader_8h_1a6405ed147e46b4949448e5944dc6f3f6" kindref="member">readDate</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer);</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><ref refid="structTime" kindref="compound">Time</ref><sp/><ref refid="serializationreader_8h_1adbc7c5ac2384c63b2bcd24685c05fb1d" kindref="member">readTime</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><ref refid="structBlock" kindref="compound">Block</ref><sp/><ref refid="serializationreader_8h_1af2c3c8fe29ec6128093697ee4cbcf3a9" kindref="member">readBlock</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer);</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><ref refid="structSavedGame" kindref="compound">SavedGame</ref><sp/><ref refid="serializationreader_8h_1ae2c765827f2e8da16bc46472d6066797" kindref="member">readSavedGame</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>*modified,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>filepath);</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight></codeline>
+    </programlisting>
+    <location file="src/serializer/serializationreader.h"/>
+  </compounddef>
+</doxygen>

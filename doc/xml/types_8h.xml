@@ -1,0 +1,453 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="types_8h" kind="file" language="C++">
+    <compoundname>types.h</compoundname>
+    <includes local="no">inttypes.h</includes>
+    <includes local="no">stdio.h</includes>
+    <includedby refid="filereader_8h" local="yes">src/file/filereader.h</includedby>
+    <includedby refid="serializationwriter_8h" local="yes">src/serializer/serializationwriter.h</includedby>
+    <includedby refid="notche_8h" local="yes">src/notche.h</includedby>
+    <includedby refid="serializationreader_8c" local="yes">src/serializer/serializationreader.c</includedby>
+    <includedby refid="serializationwriter_8c" local="yes">src/serializer/serializationwriter.c</includedby>
+    <incdepgraph>
+      <node id="209">
+        <label>src/type/types.h</label>
+        <link refid="types.h"/>
+        <childnode refid="210" relation="include">
+        </childnode>
+        <childnode refid="211" relation="include">
+        </childnode>
+      </node>
+      <node id="211">
+        <label>stdio.h</label>
+      </node>
+      <node id="210">
+        <label>inttypes.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="219">
+        <label>src/serializer/serializer.h</label>
+        <link refid="serializer_8h"/>
+        <childnode refid="215" relation="include">
+        </childnode>
+      </node>
+      <node id="215">
+        <label>src/notche.h</label>
+        <link refid="notche_8h_source"/>
+        <childnode refid="216" relation="include">
+        </childnode>
+        <childnode refid="218" relation="include">
+        </childnode>
+        <childnode refid="221" relation="include">
+        </childnode>
+      </node>
+      <node id="212">
+        <label>src/type/types.h</label>
+        <link refid="types.h"/>
+        <childnode refid="213" relation="include">
+        </childnode>
+        <childnode refid="223" relation="include">
+        </childnode>
+        <childnode refid="215" relation="include">
+        </childnode>
+        <childnode refid="220" relation="include">
+        </childnode>
+        <childnode refid="224" relation="include">
+        </childnode>
+      </node>
+      <node id="220">
+        <label>src/serializer/serializationreader.c</label>
+        <link refid="serializationreader_8c"/>
+      </node>
+      <node id="218">
+        <label>src/serializer/serializationreader.h</label>
+        <link refid="serializationreader_8h"/>
+        <childnode refid="219" relation="include">
+        </childnode>
+        <childnode refid="220" relation="include">
+        </childnode>
+      </node>
+      <node id="217">
+        <label>src/gui/gui.c</label>
+        <link refid="gui_8c"/>
+      </node>
+      <node id="216">
+        <label>src/gui/gui.h</label>
+        <link refid="gui_8h"/>
+        <childnode refid="217" relation="include">
+        </childnode>
+        <childnode refid="215" relation="include">
+        </childnode>
+      </node>
+      <node id="224">
+        <label>src/serializer/serializationwriter.c</label>
+        <link refid="serializationwriter_8c"/>
+      </node>
+      <node id="223">
+        <label>src/serializer/serializationwriter.h</label>
+        <link refid="serializationwriter_8h"/>
+        <childnode refid="219" relation="include">
+        </childnode>
+        <childnode refid="224" relation="include">
+        </childnode>
+      </node>
+      <node id="222">
+        <label>src/model/tetris.c</label>
+        <link refid="tetris_8c"/>
+      </node>
+      <node id="221">
+        <label>src/model/tetris.h</label>
+        <link refid="tetris_8h"/>
+        <childnode refid="222" relation="include">
+        </childnode>
+      </node>
+      <node id="214">
+        <label>src/file/filereader.c</label>
+        <link refid="filereader_8c"/>
+      </node>
+      <node id="213">
+        <label>src/file/filereader.h</label>
+        <link refid="filereader_8h"/>
+        <childnode refid="214" relation="include">
+        </childnode>
+        <childnode refid="215" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="unionfloat__bits" prot="public">float_bits</innerclass>
+    <innerclass refid="uniondouble__bits" prot="public">double_bits</innerclass>
+    <innerclass refid="structString" prot="public">String</innerclass>
+    <innerclass refid="structFile" prot="public">File</innerclass>
+    <innerclass refid="structPoint" prot="public">Point</innerclass>
+    <innerclass refid="structpos" prot="public">pos</innerclass>
+    <innerclass refid="structDate" prot="public">Date</innerclass>
+    <innerclass refid="structTime" prot="public">Time</innerclass>
+    <innerclass refid="structBlock" prot="public">Block</innerclass>
+    <innerclass refid="structHighscoreItem" prot="public">HighscoreItem</innerclass>
+    <innerclass refid="structSavedGame" prot="public">SavedGame</innerclass>
+      <sectiondef kind="enum">
+      <memberdef kind="enum" id="types_8h_1af9f9ce852c38e0821e1222e17a4dc68f" prot="public" static="no">
+        <name>FigureType</name>
+        <enumvalue id="types_8h_1af9f9ce852c38e0821e1222e17a4dc68fa689cc535161abbe148ef19df8cfe7ebb" prot="public">
+          <name>IFigureE</name>
+          <initializer>= 1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="types_8h_1af9f9ce852c38e0821e1222e17a4dc68faf892b96f907a109293b00638f2eaa44a" prot="public">
+          <name>JFigureE</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="types_8h_1af9f9ce852c38e0821e1222e17a4dc68fa3b62c340efe0f62806a57e60feb08ba5" prot="public">
+          <name>LFigureE</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="types_8h_1af9f9ce852c38e0821e1222e17a4dc68fabc83a4db8ad46eea7141b9aa73e95c10" prot="public">
+          <name>OFigureE</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="types_8h_1af9f9ce852c38e0821e1222e17a4dc68fa109a6bcf60025de848bb9ec6fce1e34f" prot="public">
+          <name>TFigureE</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="types_8h_1af9f9ce852c38e0821e1222e17a4dc68fa9f7b4745b28d4fa43dc5fa4b8400bbf3" prot="public">
+          <name>SFigureE</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="types_8h_1af9f9ce852c38e0821e1222e17a4dc68faf197b2b2277e1461831bd65150c4b0c3" prot="public">
+          <name>ZFigureE</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Enumeration containing all available figures type. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="141" column="1" bodyfile="src/type/types.h" bodystart="140" bodyend="143"/>
+      </memberdef>
+      <memberdef kind="enum" id="types_8h_1a5d74787dedbc4e11c1ab15bf487e61f8" prot="public" static="no">
+        <name>State</name>
+        <enumvalue id="types_8h_1a5d74787dedbc4e11c1ab15bf487e61f8a0352906d1ea1dfcd663c918f3a86755b" prot="public">
+          <name>PLAY</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="types_8h_1a5d74787dedbc4e11c1ab15bf487e61f8a56b36d0d0bb01b339cf1041adc08e262" prot="public">
+          <name>PAUSE</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="types_8h_1a5d74787dedbc4e11c1ab15bf487e61f8a5300ace057d3da135a1917854e61f83f" prot="public">
+          <name>LOSS</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="types_8h_1a5d74787dedbc4e11c1ab15bf487e61f8ac157bdf0b85a40d2619cbc8bc1ae5fe2" prot="public">
+          <name>NONE</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Enumeration containing all available game states. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="149" column="1" bodyfile="src/type/types.h" bodystart="148" bodyend="151"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="types_8h_1ab8ef12fab634c171394422d0ee8baf94" prot="public" static="no">
+        <type>uint8_t</type>
+        <definition>typedef uint8_t byte</definition>
+        <argsstring></argsstring>
+        <name>byte</name>
+        <briefdescription>
+<para>This file contains definitions of every type used in program. </para>        </briefdescription>
+        <detaileddescription>
+<para>byte type as 8-bit unsigned integer </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="18" column="1" bodyfile="src/type/types.h" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="types_8h_1a675fb2d2cfca20533cd959ec08ed9c7b" prot="public" static="no">
+        <type>int16_t</type>
+        <definition>typedef int16_t Short</definition>
+        <argsstring></argsstring>
+        <name>Short</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="23" column="1" bodyfile="src/type/types.h" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="types_8h_1aac54f2ce6d21874872d23e0972ba7820" prot="public" static="no">
+        <type>int32_t</type>
+        <definition>typedef int32_t Int</definition>
+        <argsstring></argsstring>
+        <name>Int</name>
+        <briefdescription>
+<para>Int type as 32-bit signed integer. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="28" column="1" bodyfile="src/type/types.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="types_8h_1a57ba1b89723b1138a6c560e57422acd5" prot="public" static="no">
+        <type>int64_t</type>
+        <definition>typedef int64_t Long</definition>
+        <argsstring></argsstring>
+        <name>Long</name>
+        <briefdescription>
+<para>Long type as 64-bit signed integer. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="33" column="1" bodyfile="src/type/types.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="types_8h_1ae5207d95e62674a9314b505238ef1847" prot="public" static="no">
+        <type>uint16_t</type>
+        <definition>typedef uint16_t UShort</definition>
+        <argsstring></argsstring>
+        <name>UShort</name>
+        <briefdescription>
+<para>UShort type as 16-bit unsigned integer. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="38" column="1" bodyfile="src/type/types.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="types_8h_1a11c112f01a7ad8f767fd48bc916463a3" prot="public" static="no">
+        <type>uint32_t</type>
+        <definition>typedef uint32_t UInt</definition>
+        <argsstring></argsstring>
+        <name>UInt</name>
+        <briefdescription>
+<para>UInt type as 32-bit unsigned integer. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="43" column="1" bodyfile="src/type/types.h" bodystart="43" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="types_8h_1ad0d80066f97c13dc3cbebba457865448" prot="public" static="no">
+        <type>uint64_t</type>
+        <definition>typedef uint64_t ULong</definition>
+        <argsstring></argsstring>
+        <name>ULong</name>
+        <briefdescription>
+<para>ULong type as 64-bit unsigned integer. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="48" column="1" bodyfile="src/type/types.h" bodystart="48" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>TYPE_H_INCLUDED</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TYPE_H_INCLUDED</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;inttypes.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdio.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="18" refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" refkind="member"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>uint8_t<sp/><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref>;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="21"><highlight class="comment"><sp/>*<sp/>Short<sp/>type<sp/>as<sp/>16-bit<sp/>signed<sp/>integer</highlight></codeline>
+<codeline lineno="22"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>int16_t<sp/>Short;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" refkind="member"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>int32_t<sp/><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref>;</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" refkind="member"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>int64_t<sp/><ref refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" kindref="member">Long</ref>;</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="types_8h_1ae5207d95e62674a9314b505238ef1847" refkind="member"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>uint16_t<sp/><ref refid="types_8h_1ae5207d95e62674a9314b505238ef1847" kindref="member">UShort</ref>;</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="types_8h_1a11c112f01a7ad8f767fd48bc916463a3" refkind="member"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>uint32_t<sp/><ref refid="types_8h_1a11c112f01a7ad8f767fd48bc916463a3" kindref="member">UInt</ref>;</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="types_8h_1ad0d80066f97c13dc3cbebba457865448" refkind="member"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>uint64_t<sp/><ref refid="types_8h_1ad0d80066f97c13dc3cbebba457865448" kindref="member">ULong</ref>;</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53" refid="unionfloat__bits" refkind="compound"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">union</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>jailbreak:<sp/>works</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>number;</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>mantisa<sp/>:<sp/>23;</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>exponent<sp/>:<sp/>8;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>sign<sp/>:<sp/>1;</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/>float_parts;</highlight></codeline>
+<codeline lineno="63"><highlight class="normal">}<sp/><ref refid="unionfloat__bits" kindref="compound">float_bits</ref>;</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="66"><highlight class="comment"><sp/>*<sp/>Structure<sp/>which<sp/>allows<sp/>us<sp/>to<sp/>get<sp/>mantissa,exponent<sp/>and<sp/>sign<sp/>from<sp/>double<sp/>bits</highlight></codeline>
+<codeline lineno="67"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="uniondouble__bits" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">union</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>jailbreak:<sp/>works</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>number;</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/>mantisa<sp/>:<sp/>52;<sp/></highlight><highlight class="comment">//<sp/>musi<sp/>być<sp/>long<sp/>long<sp/>jeśli<sp/>na<sp/>danej<sp/>maszynie<sp/>long<sp/>jest<sp/>32<sp/>bitowy</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/>exponent<sp/>:<sp/>11;</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/>sign<sp/>:<sp/>1;</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/>double_parts;</highlight></codeline>
+<codeline lineno="78"><highlight class="normal">}<sp/><ref refid="uniondouble__bits" kindref="compound">double_bits</ref>;</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight></codeline>
+<codeline lineno="83" refid="structString" refkind="compound"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/>Short<sp/>size;</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*text;</highlight></codeline>
+<codeline lineno="87"><highlight class="normal">}<sp/><ref refid="structString" kindref="compound">String</ref>;</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="structFile" refkind="compound"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/>FILE<sp/>*opened_file;</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>byte_count;</highlight></codeline>
+<codeline lineno="96"><highlight class="normal">}<sp/><ref refid="structFile" kindref="compound">File</ref>;</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight></codeline>
+<codeline lineno="101" refid="structPoint" refkind="compound"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>(x,y)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1" kindref="member">x</ref>;</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>y;</highlight></codeline>
+<codeline lineno="106"><highlight class="normal">}<sp/><ref refid="structPoint" kindref="compound">Point</ref>;</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111" refid="structpos" refkind="compound"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref><sp/><ref refid="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1" kindref="member">x</ref>;</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref><sp/>y;</highlight></codeline>
+<codeline lineno="115"><highlight class="normal">}<sp/><ref refid="structpos" kindref="compound">pos</ref>;</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="120" refid="structDate" refkind="compound"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref><sp/>day;</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref><sp/>month;</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref><sp/>year;</highlight></codeline>
+<codeline lineno="125"><highlight class="normal">}<sp/><ref refid="structDate" kindref="compound">Date</ref>;</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="130" refid="structTime" refkind="compound"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref><sp/>hour;</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref><sp/>min;</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref><sp/>sec;</highlight></codeline>
+<codeline lineno="135"><highlight class="normal">}<sp/><ref refid="structTime" kindref="compound">Time</ref>;</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight></codeline>
+<codeline lineno="140" refid="types_8h_1af9f9ce852c38e0821e1222e17a4dc68f" refkind="member"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/>IFigureE<sp/>=<sp/>1,<sp/>JFigureE,<sp/>LFigureE,<sp/>OFigureE,<sp/>TFigureE,<sp/>SFigureE,<sp/>ZFigureE</highlight></codeline>
+<codeline lineno="143"><highlight class="normal">}<sp/><ref refid="types_8h_1af9f9ce852c38e0821e1222e17a4dc68f" kindref="member">FigureType</ref>;</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight></codeline>
+<codeline lineno="148" refid="types_8h_1a5d74787dedbc4e11c1ab15bf487e61f8" refkind="member"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="149"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/>PLAY,<sp/>PAUSE,<sp/>LOSS,<sp/>NONE</highlight></codeline>
+<codeline lineno="151"><highlight class="normal">}<sp/><ref refid="types_8h_1a5d74787dedbc4e11c1ab15bf487e61f8" kindref="member">State</ref>;</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"></highlight></codeline>
+<codeline lineno="156" refid="structBlock" refkind="compound"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="types_8h_1af9f9ce852c38e0821e1222e17a4dc68f" kindref="member">FigureType</ref><sp/>type;<sp/></highlight><highlight class="comment">//<sp/>treat<sp/>it<sp/>as<sp/>a<sp/>short<sp/>2b</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structpos" kindref="compound">pos</ref><sp/>blocks[4];<sp/></highlight><highlight class="comment">//<sp/>4<sp/>*<sp/>8b</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structpos" kindref="compound">pos</ref><sp/>origin;<sp/></highlight><highlight class="comment">//<sp/>8b</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="161"><highlight class="normal">}<sp/><ref refid="structBlock" kindref="compound">Block</ref>;</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"></highlight></codeline>
+<codeline lineno="166" refid="structHighscoreItem" refkind="compound"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>name[20];</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" kindref="member">Long</ref><sp/>points;</highlight></codeline>
+<codeline lineno="170"><highlight class="normal">}<sp/><ref refid="structHighscoreItem" kindref="compound">HighscoreItem</ref>;</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"></highlight></codeline>
+<codeline lineno="175" refid="structSavedGame" refkind="compound"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="176"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structDate" kindref="compound">Date</ref><sp/>date;<sp/></highlight><highlight class="comment">//12b</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structTime" kindref="compound">Time</ref><sp/>time;<sp/></highlight><highlight class="comment">//12b</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" kindref="member">Long</ref><sp/>points;<sp/></highlight><highlight class="comment">//8b</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="180"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/><ref refid="tetris_8h_1ad71bdcb6985892927822653f496764a5" kindref="member">board</ref>[10][20];<sp/></highlight><highlight class="comment">//20<sp/>*<sp/>10<sp/>*<sp/>1b</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structBlock" kindref="compound">Block</ref><sp/><ref refid="tetris_8h_1aa4fc486172e3d8183005045ec38420ce" kindref="member">currentBlock</ref>;<sp/></highlight><highlight class="comment">//<sp/>42b</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structBlock" kindref="compound">Block</ref><sp/><ref refid="tetris_8h_1a19873bdb46fc3b9ecce61278088ba215" kindref="member">nextBlock</ref>;<sp/></highlight><highlight class="comment">//42b</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="183"><highlight class="normal">}<sp/><ref refid="structSavedGame" kindref="compound">SavedGame</ref>;</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"></highlight></codeline>
+<codeline lineno="185"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="src/type/types.h"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,952 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="tetris_8h" kind="file" language="C++">
+    <compoundname>tetris.h</compoundname>
+    <includes refid="notche_8h" local="yes">../notche.h</includes>
+    <includes local="no">string.h</includes>
+    <includes local="no">time.h</includes>
+    <includes local="no">gtk/gtk.h</includes>
+    <includedby refid="tetris_8c" local="yes">src/model/tetris.c</includedby>
+    <incdepgraph>
+      <node id="102">
+        <label>sys/stat.h</label>
+      </node>
+      <node id="100">
+        <label>serializer/serializer.h</label>
+        <link refid="serializer_8h"/>
+        <childnode refid="101" relation="include">
+        </childnode>
+        <childnode refid="103" relation="include">
+        </childnode>
+      </node>
+      <node id="93">
+        <label>../notche.h</label>
+        <link refid="notche_8h_source"/>
+        <childnode refid="94" relation="include">
+        </childnode>
+        <childnode refid="100" relation="include">
+        </childnode>
+        <childnode refid="95" relation="include">
+        </childnode>
+        <childnode refid="104" relation="include">
+        </childnode>
+      </node>
+      <node id="95">
+        <label>../type/types.h</label>
+        <link refid="types_8h"/>
+        <childnode refid="96" relation="include">
+        </childnode>
+        <childnode refid="97" relation="include">
+        </childnode>
+      </node>
+      <node id="99">
+        <label>stdlib.h</label>
+      </node>
+      <node id="101">
+        <label>serializationreader.h</label>
+        <link refid="serializationreader_8h"/>
+        <childnode refid="93" relation="include">
+        </childnode>
+        <childnode refid="99" relation="include">
+        </childnode>
+        <childnode refid="102" relation="include">
+        </childnode>
+      </node>
+      <node id="104">
+        <label>gui/gui.h</label>
+        <link refid="gui_8h"/>
+        <childnode refid="105" relation="include">
+        </childnode>
+        <childnode refid="93" relation="include">
+        </childnode>
+      </node>
+      <node id="103">
+        <label>serializationwriter.h</label>
+        <link refid="serializationwriter_8h"/>
+        <childnode refid="95" relation="include">
+        </childnode>
+        <childnode refid="98" relation="include">
+        </childnode>
+      </node>
+      <node id="105">
+        <label>gtk/gtk.h</label>
+      </node>
+      <node id="92">
+        <label>src/model/tetris.h</label>
+        <link refid="tetris.h"/>
+        <childnode refid="93" relation="include">
+        </childnode>
+        <childnode refid="98" relation="include">
+        </childnode>
+        <childnode refid="106" relation="include">
+        </childnode>
+        <childnode refid="105" relation="include">
+        </childnode>
+      </node>
+      <node id="98">
+        <label>string.h</label>
+      </node>
+      <node id="106">
+        <label>time.h</label>
+      </node>
+      <node id="97">
+        <label>stdio.h</label>
+      </node>
+      <node id="96">
+        <label>inttypes.h</label>
+      </node>
+      <node id="94">
+        <label>file/filereader.h</label>
+        <link refid="filereader_8h"/>
+        <childnode refid="95" relation="include">
+        </childnode>
+        <childnode refid="98" relation="include">
+        </childnode>
+        <childnode refid="99" relation="include">
+        </childnode>
+        <childnode refid="97" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="108">
+        <label>src/model/tetris.c</label>
+        <link refid="tetris_8c"/>
+      </node>
+      <node id="107">
+        <label>src/model/tetris.h</label>
+        <link refid="tetris.h"/>
+        <childnode refid="108" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+      <sectiondef kind="define">
+      <memberdef kind="define" id="tetris_8h_1a41d28a632f28ed8554e5b9c0a564bba3" prot="public" static="no">
+        <name>TETRIS_H_INCLUDED</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="3" column="9" bodyfile="src/model/tetris.h" bodystart="3" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="tetris_8h_1a1cd139e8d1f7ae83f54c8d477313d8ea" prot="public" static="no">
+        <name>BOARD_WIDTH</name>
+        <initializer>10</initializer>
+        <briefdescription>
+<para>Board width constant. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="15" column="9" bodyfile="src/model/tetris.h" bodystart="15" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="tetris_8h_1a94ed08e31d2f3a38d35f0cb89c762f04" prot="public" static="no">
+        <name>BOARD_HEIGHT</name>
+        <initializer>20</initializer>
+        <briefdescription>
+<para>Board height constant. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="20" column="9" bodyfile="src/model/tetris.h" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="tetris_8h_1a150739ee522f62443fd68c6d8f94b0b9" prot="public" static="no">
+        <name>POINTS_FOR_LINE</name>
+        <initializer>500</initializer>
+        <briefdescription>
+<para>Points given for cleared line. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="25" column="9" bodyfile="src/model/tetris.h" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="tetris_8h_1a2f9348309e17425567faa0c2795255c3" prot="public" static="no">
+        <name>BONUS_POINTS</name>
+        <initializer>1500</initializer>
+        <briefdescription>
+<para>Bonus points for clearing every 10 lines. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="30" column="9" bodyfile="src/model/tetris.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="tetris_8h_1aeab1aec6a533c4a44f5697d0b7079188" prot="public" static="no">
+        <name>LEVEL_COUNT</name>
+        <initializer>20</initializer>
+        <briefdescription>
+<para>Maximum level. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="35" column="9" bodyfile="src/model/tetris.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="enum">
+      <memberdef kind="enum" id="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1" prot="public" static="no">
+        <name>x</name>
+        <enumvalue id="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1a2f0d18fc0d0fa4a6cd92dc328501874d" prot="public">
+          <name>EMPTY</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1abe24db6adb3493d9d5b6b97a7194ec83" prot="public">
+          <name>ICOLOR</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1a5d5c118566bfcff7cecc3bdc9a70d8bb" prot="public">
+          <name>JCOLOR</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1a880104cbf0b667758b90a58b737d2cd5" prot="public">
+          <name>LCOLOR</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1a61d3adfd12257b4d053e0620721bd3d6" prot="public">
+          <name>OCOLOR</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1a488833a7828c5c916569e9ec8b24e8f7" prot="public">
+          <name>TCOLOR</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1adeeaf5131f92907b1cbabd338fbab259" prot="public">
+          <name>SCOLOR</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1a283144ebd6cb8c44b96c9adc0032f005" prot="public">
+          <name>ZCOLOR</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Enumeration of blocks colors - is 1-1 with FigureType enumeration. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="41" column="1" bodyfile="src/model/tetris.h" bodystart="40" bodyend="43"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="var">
+      <memberdef kind="variable" id="tetris_8h_1a5b7f6bd82860f8d734419c9789adaf31" prot="public" static="yes" mutable="no">
+        <type>GdkRGBA</type>
+        <definition>GdkRGBA IfigureColor</definition>
+        <argsstring></argsstring>
+        <name>IfigureColor</name>
+        <briefdescription>
+<para>Blocks colors. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="48" column="1" bodyfile="src/model/tetris.h" bodystart="48" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="tetris_8h_1a60eb6af813ce8cacf13c0f9dcd293b69" prot="public" static="yes" mutable="no">
+        <type>GdkRGBA</type>
+        <definition>GdkRGBA JfigureColor</definition>
+        <argsstring></argsstring>
+        <name>JfigureColor</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="49" column="1" bodyfile="src/model/tetris.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="tetris_8h_1a704dccfc4aea11b5d79945ede00ea473" prot="public" static="yes" mutable="no">
+        <type>GdkRGBA</type>
+        <definition>GdkRGBA LfigureColor</definition>
+        <argsstring></argsstring>
+        <name>LfigureColor</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="50" column="1" bodyfile="src/model/tetris.h" bodystart="50" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="tetris_8h_1a16ef0393eb5a0daf9269cb026517faa8" prot="public" static="yes" mutable="no">
+        <type>GdkRGBA</type>
+        <definition>GdkRGBA TfigureColor</definition>
+        <argsstring></argsstring>
+        <name>TfigureColor</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="51" column="1" bodyfile="src/model/tetris.h" bodystart="51" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="tetris_8h_1ad06942c31970303db0600df6b7fce45e" prot="public" static="yes" mutable="no">
+        <type>GdkRGBA</type>
+        <definition>GdkRGBA OfigureColor</definition>
+        <argsstring></argsstring>
+        <name>OfigureColor</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="52" column="1" bodyfile="src/model/tetris.h" bodystart="52" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="tetris_8h_1a5df3216ebc6c2c88a6d9ace5d82f1fb4" prot="public" static="yes" mutable="no">
+        <type>GdkRGBA</type>
+        <definition>GdkRGBA ZfigureColor</definition>
+        <argsstring></argsstring>
+        <name>ZfigureColor</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="53" column="1" bodyfile="src/model/tetris.h" bodystart="53" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="tetris_8h_1a0bf162c86d63ce5cb3e8ef2755f5cf45" prot="public" static="yes" mutable="no">
+        <type>GdkRGBA</type>
+        <definition>GdkRGBA SfigureColor</definition>
+        <argsstring></argsstring>
+        <name>SfigureColor</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="54" column="1" bodyfile="src/model/tetris.h" bodystart="54" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="tetris_8h_1abbc9b94aea6be24e044ca89898c6cc81" prot="public" static="yes" mutable="no">
+        <type>GdkRGBA</type>
+        <definition>GdkRGBA blankColor</definition>
+        <argsstring></argsstring>
+        <name>blankColor</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="55" column="1" bodyfile="src/model/tetris.h" bodystart="55" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="tetris_8h_1ad71bdcb6985892927822653f496764a5" prot="public" static="yes" mutable="no">
+        <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+        <definition>byte board[BOARD_WIDTH][BOARD_HEIGHT]</definition>
+        <argsstring>[BOARD_WIDTH][BOARD_HEIGHT]</argsstring>
+        <name>board</name>
+        <briefdescription>
+<para>Game variables. </para>        </briefdescription>
+        <detaileddescription>
+<para>Game state board, contains values 0-7 </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="64" column="1" bodyfile="src/model/tetris.h" bodystart="64" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="tetris_8h_1af6c751d23bc78dcac27faaa5b44c0a45" prot="public" static="yes" mutable="no">
+        <type><ref refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" kindref="member">Long</ref></type>
+        <definition>Long playerPoints</definition>
+        <argsstring></argsstring>
+        <name>playerPoints</name>
+        <initializer>= 0</initializer>
+        <briefdescription>
+<para>Player points. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="69" column="1" bodyfile="src/model/tetris.h" bodystart="69" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="tetris_8h_1a0de26b72f4bd6b3ef3d1e0a36eb3323a" prot="public" static="yes" mutable="no">
+        <type>Short</type>
+        <definition>Short clearedLineCount</definition>
+        <argsstring></argsstring>
+        <name>clearedLineCount</name>
+        <initializer>= 0</initializer>
+        <briefdescription>
+<para>Counts cleared lines. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="74" column="1" bodyfile="src/model/tetris.h" bodystart="74" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="tetris_8h_1a7ab8a967b935304866633b4ce8a711a2" prot="public" static="yes" mutable="no">
+        <type><ref refid="types_8h_1a5d74787dedbc4e11c1ab15bf487e61f8" kindref="member">State</ref></type>
+        <definition>State gameState</definition>
+        <argsstring></argsstring>
+        <name>gameState</name>
+        <initializer>= NONE</initializer>
+        <briefdescription>
+<para>Holds game state. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="79" column="1" bodyfile="src/model/tetris.h" bodystart="79" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="tetris_8h_1aac745801f72bdf3a370487d72417e184" prot="public" static="no" mutable="no">
+        <type>gint64</type>
+        <definition>gint64 timer</definition>
+        <argsstring></argsstring>
+        <name>timer</name>
+        <briefdescription>
+<para>Timer for game loop. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="84" column="1" bodyfile="src/model/tetris.h" bodystart="84" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="tetris_8h_1a04fd9113543ec724eb788dc79a73a395" prot="public" static="yes" mutable="no">
+        <type>unsigned</type>
+        <definition>unsigned gameSpeeds[]</definition>
+        <argsstring>[]</argsstring>
+        <name>gameSpeeds</name>
+        <initializer>= {1000, 886, 785, 695, 616, 546, 483, 428, 379, 336, 298,
+                                264, 234, 207, 183, 162, 144, 127, 113, 100}</initializer>
+        <briefdescription>
+<para>Predefined game speeds for levels. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="89" column="1" bodyfile="src/model/tetris.h" bodystart="89" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="tetris_8h_1a7ff7b3572008fdc1fc47c7e845f47b83" prot="public" static="yes" mutable="no">
+        <type>int</type>
+        <definition>int currentLevel</definition>
+        <argsstring></argsstring>
+        <name>currentLevel</name>
+        <initializer>= 0</initializer>
+        <briefdescription>
+<para>Current level. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="95" column="1" bodyfile="src/model/tetris.h" bodystart="95" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="tetris_8h_1aa4fc486172e3d8183005045ec38420ce" prot="public" static="yes" mutable="no">
+        <type><ref refid="structBlock" kindref="compound">Block</ref></type>
+        <definition>Block currentBlock</definition>
+        <argsstring></argsstring>
+        <name>currentBlock</name>
+        <briefdescription>
+<para>Holds information about current block. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="100" column="1" bodyfile="src/model/tetris.h" bodystart="100" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="tetris_8h_1a19873bdb46fc3b9ecce61278088ba215" prot="public" static="yes" mutable="no">
+        <type><ref refid="structBlock" kindref="compound">Block</ref></type>
+        <definition>Block nextBlock</definition>
+        <argsstring></argsstring>
+        <name>nextBlock</name>
+        <briefdescription>
+<para>Holds information about next block. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="105" column="1" bodyfile="src/model/tetris.h" bodystart="105" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="func">
+      <memberdef kind="function" id="tetris_8h_1acf15165e08940e0b050e6c739de8d349" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void initBoard</definition>
+        <argsstring>()</argsstring>
+        <name>initBoard</name>
+        <briefdescription>
+<para>Initialise game board and game state. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="110" column="1" bodyfile="src/model/tetris.c" bodystart="63" bodyend="85"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1a340bab918bc83959c1c890ad3edccc78" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+        <definition>byte getField</definition>
+        <argsstring>(int x, int y)</argsstring>
+        <name>getField</name>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <briefdescription>
+<para>Returns value of the specified field. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="115" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1a253e4084dac069265a8ddf2b22e8e496" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int randInRange</definition>
+        <argsstring>(int min, int max)</argsstring>
+        <name>randInRange</name>
+        <param>
+          <type>int</type>
+          <declname>min</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>max</declname>
+        </param>
+        <briefdescription>
+<para>Returns random number in range (min,max) </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="120" column="1" bodyfile="src/model/tetris.c" bodystart="5" bodyend="8"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1ab61ab40fbf6a0a04ab1d21caa0a5c181" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void setField</definition>
+        <argsstring>(int x, int y, byte f)</argsstring>
+        <name>setField</name>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>f</declname>
+        </param>
+        <briefdescription>
+<para>Sets value of the specified field. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="125" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1a152dc616de78994a45ef436f72a5ced6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="types_8h_1a5d74787dedbc4e11c1ab15bf487e61f8" kindref="member">State</ref></type>
+        <definition>State getState</definition>
+        <argsstring>()</argsstring>
+        <name>getState</name>
+        <briefdescription>
+<para>Returns game state. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="130" column="1" bodyfile="src/model/tetris.c" bodystart="110" bodyend="113"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1aacfa1f31a0db92ef443007827e45e6a3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void setState</definition>
+        <argsstring>(State s)</argsstring>
+        <name>setState</name>
+        <param>
+          <type><ref refid="types_8h_1a5d74787dedbc4e11c1ab15bf487e61f8" kindref="member">State</ref></type>
+          <declname>s</declname>
+        </param>
+        <briefdescription>
+<para>Sets game state to s. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="135" column="1" bodyfile="src/model/tetris.c" bodystart="115" bodyend="118"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1aa573b7f128c3b0634795505b4ee8cfe8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" kindref="member">Long</ref></type>
+        <definition>Long getPlayerPoints</definition>
+        <argsstring>()</argsstring>
+        <name>getPlayerPoints</name>
+        <briefdescription>
+<para>Returns player points value. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="140" column="1" bodyfile="src/model/tetris.c" bodystart="120" bodyend="123"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1a5d48a988faf9a47aa93bf033b388c997" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structBlock" kindref="compound">Block</ref></type>
+        <definition>Block getCurrentBlock</definition>
+        <argsstring>()</argsstring>
+        <name>getCurrentBlock</name>
+        <briefdescription>
+<para>Returns current block. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="145" column="1" bodyfile="src/model/tetris.c" bodystart="125" bodyend="128"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1a79a79db1369e93edfe09ab26bffcd91e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structBlock" kindref="compound">Block</ref></type>
+        <definition>Block getNextBlock</definition>
+        <argsstring>()</argsstring>
+        <name>getNextBlock</name>
+        <briefdescription>
+<para>Returns next block. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="150" column="1" bodyfile="src/model/tetris.c" bodystart="130" bodyend="133"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1a66c7477717ba251438227cb80c9e42f7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int saveGame</definition>
+        <argsstring>(byte buffer[], Int bufferSize)</argsstring>
+        <name>saveGame</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref></type>
+          <declname>bufferSize</declname>
+        </param>
+        <briefdescription>
+<para>Saves current game to the given buffer. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="155" column="1" bodyfile="src/model/tetris.c" bodystart="135" bodyend="164"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1a5c5810539a53919d65e4d1558fd5e9e3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int loadGame</definition>
+        <argsstring>(SavedGame s)</argsstring>
+        <name>loadGame</name>
+        <param>
+          <type><ref refid="structSavedGame" kindref="compound">SavedGame</ref></type>
+          <declname>s</declname>
+        </param>
+        <briefdescription>
+<para>Loads game from saved game. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="160" column="1" bodyfile="src/model/tetris.c" bodystart="166" bodyend="183"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1a6cd280f004ea7011687b81c44196d4af" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int moveBlock</definition>
+        <argsstring>(int x, int y)</argsstring>
+        <name>moveBlock</name>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <briefdescription>
+<para>Moves current block by (x, y) </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="165" column="1" bodyfile="src/model/tetris.c" bodystart="445" bodyend="462"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1a6a53493b838fa8f260277f2c0817afe1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int rotateBlock</definition>
+        <argsstring>()</argsstring>
+        <name>rotateBlock</name>
+        <briefdescription>
+<para>Rotates current block. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="170" column="1" bodyfile="src/model/tetris.c" bodystart="483" bodyend="506"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1affe8542db8012966464db5d2a4801074" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structBlock" kindref="compound">Block</ref></type>
+        <definition>Block generateNext</definition>
+        <argsstring>()</argsstring>
+        <name>generateNext</name>
+        <briefdescription>
+<para>Generates next blocks nad returns it. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="175" column="1" bodyfile="src/model/tetris.c" bodystart="304" bodyend="404"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1aa71a173090ff5f03819d73de8c56525e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int validatePosition</definition>
+        <argsstring>(int x, int y)</argsstring>
+        <name>validatePosition</name>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <briefdescription>
+<para>Validates current block position. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="180" column="1" bodyfile="src/model/tetris.c" bodystart="415" bodyend="428"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1a07f4335a36f12ba3db49dd51b94be01f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int validateBottom</definition>
+        <argsstring>()</argsstring>
+        <name>validateBottom</name>
+        <briefdescription>
+<para>Validates y-axis (whether block can move down) </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="185" column="1" bodyfile="src/model/tetris.c" bodystart="430" bodyend="443"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1a5d5c83036440965814d74a92aa99d270" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void drawBoardN</definition>
+        <argsstring>()</argsstring>
+        <name>drawBoardN</name>
+        <briefdescription>
+<para>Redraws whole board. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="190" column="1" bodyfile="src/model/tetris.c" bodystart="242" bodyend="252"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1a7eeed9023d47dc3a506d3a62b4c31493" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void drawCurrentBlock</definition>
+        <argsstring>()</argsstring>
+        <name>drawCurrentBlock</name>
+        <briefdescription>
+<para>Draws current block. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="195" column="1" bodyfile="src/model/tetris.c" bodystart="254" bodyend="263"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1ac834eb9d61668a7748814487da70bea5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void drawNextBlock</definition>
+        <argsstring>()</argsstring>
+        <name>drawNextBlock</name>
+        <briefdescription>
+<para>Draws next block. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="200" column="1" bodyfile="src/model/tetris.c" bodystart="265" bodyend="277"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1aaf852a7c203337ecf292d20208ca5c02" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void eraseCurrentBlock</definition>
+        <argsstring>()</argsstring>
+        <name>eraseCurrentBlock</name>
+        <briefdescription>
+<para>Erases current block positions in array of buttons. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="205" column="1" bodyfile="src/model/tetris.c" bodystart="279" bodyend="287"/>
+      </memberdef>
+      <memberdef kind="function" id="tetris_8h_1ae3fcb6ab83836a82d8ab58a853667cba" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int gameLoop</definition>
+        <argsstring>()</argsstring>
+        <name>gameLoop</name>
+        <briefdescription>
+<para>Runs main game loop. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/model/tetris.h" line="210" column="1" bodyfile="src/model/tetris.c" bodystart="526" bodyend="540"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>TETRIS_H_INCLUDED</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TETRIS_H_INCLUDED</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../notche.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;string.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;time.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;gtk/gtk.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15" refid="tetris_8h_1a1cd139e8d1f7ae83f54c8d477313d8ea" refkind="member"><highlight class="preprocessor">#define<sp/>BOARD_WIDTH<sp/>10</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20" refid="tetris_8h_1a94ed08e31d2f3a38d35f0cb89c762f04" refkind="member"><highlight class="preprocessor">#define<sp/>BOARD_HEIGHT<sp/>20</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="tetris_8h_1a150739ee522f62443fd68c6d8f94b0b9" refkind="member"><highlight class="preprocessor">#define<sp/>POINTS_FOR_LINE<sp/>500</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30" refid="tetris_8h_1a2f9348309e17425567faa0c2795255c3" refkind="member"><highlight class="preprocessor">#define<sp/>BONUS_POINTS<sp/>1500</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="tetris_8h_1aeab1aec6a533c4a44f5697d0b7079188" refkind="member"><highlight class="preprocessor">#define<sp/>LEVEL_COUNT<sp/>20</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1" refkind="member"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/>EMPTY<sp/>=<sp/>0,<sp/>ICOLOR,<sp/>JCOLOR,<sp/>LCOLOR,<sp/>OCOLOR,<sp/>TCOLOR,<sp/>SCOLOR,<sp/>ZCOLOR</highlight></codeline>
+<codeline lineno="43"><highlight class="normal">}<sp/><ref refid="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1" kindref="member">x</ref>;</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="tetris_8h_1a5b7f6bd82860f8d734419c9789adaf31" refkind="member"><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GdkRGBA<sp/><ref refid="tetris_8h_1a5b7f6bd82860f8d734419c9789adaf31" kindref="member">IfigureColor</ref>;</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GdkRGBA<sp/>JfigureColor;</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GdkRGBA<sp/>LfigureColor;</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GdkRGBA<sp/>TfigureColor;</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GdkRGBA<sp/>OfigureColor;</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GdkRGBA<sp/>ZfigureColor;</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GdkRGBA<sp/>SfigureColor;</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GdkRGBA<sp/>blankColor;</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64" refid="tetris_8h_1ad71bdcb6985892927822653f496764a5" refkind="member"><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/><ref refid="tetris_8h_1ad71bdcb6985892927822653f496764a5" kindref="member">board</ref>[<ref refid="tetris_8h_1a1cd139e8d1f7ae83f54c8d477313d8ea" kindref="member">BOARD_WIDTH</ref>][<ref refid="tetris_8h_1a94ed08e31d2f3a38d35f0cb89c762f04" kindref="member">BOARD_HEIGHT</ref>];</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69" refid="tetris_8h_1af6c751d23bc78dcac27faaa5b44c0a45" refkind="member"><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" kindref="member">Long</ref><sp/><ref refid="tetris_8h_1af6c751d23bc78dcac27faaa5b44c0a45" kindref="member">playerPoints</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74" refid="tetris_8h_1a0de26b72f4bd6b3ef3d1e0a36eb3323a" refkind="member"><highlight class="keyword">static</highlight><highlight class="normal"><sp/>Short<sp/><ref refid="tetris_8h_1a0de26b72f4bd6b3ef3d1e0a36eb3323a" kindref="member">clearedLineCount</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79" refid="tetris_8h_1a7ab8a967b935304866633b4ce8a711a2" refkind="member"><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="types_8h_1a5d74787dedbc4e11c1ab15bf487e61f8" kindref="member">State</ref><sp/><ref refid="tetris_8h_1a7ab8a967b935304866633b4ce8a711a2" kindref="member">gameState</ref><sp/>=<sp/>NONE;</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84" refid="tetris_8h_1aac745801f72bdf3a370487d72417e184" refkind="member"><highlight class="normal">gint64<sp/><ref refid="tetris_8h_1aac745801f72bdf3a370487d72417e184" kindref="member">timer</ref>;</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight></codeline>
+<codeline lineno="89" refid="tetris_8h_1a04fd9113543ec724eb788dc79a73a395" refkind="member"><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1a04fd9113543ec724eb788dc79a73a395" kindref="member">gameSpeeds</ref>[]<sp/>=<sp/>{1000,<sp/>886,<sp/>785,<sp/>695,<sp/>616,<sp/>546,<sp/>483,<sp/>428,<sp/>379,<sp/>336,<sp/>298,</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>264,<sp/>234,<sp/>207,<sp/>183,<sp/>162,<sp/>144,<sp/>127,<sp/>113,<sp/>100};</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight></codeline>
+<codeline lineno="95" refid="tetris_8h_1a7ff7b3572008fdc1fc47c7e845f47b83" refkind="member"><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1a7ff7b3572008fdc1fc47c7e845f47b83" kindref="member">currentLevel</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100" refid="tetris_8h_1aa4fc486172e3d8183005045ec38420ce" refkind="member"><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="structBlock" kindref="compound">Block</ref><sp/><ref refid="tetris_8h_1aa4fc486172e3d8183005045ec38420ce" kindref="member">currentBlock</ref>;</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight></codeline>
+<codeline lineno="105" refid="tetris_8h_1a19873bdb46fc3b9ecce61278088ba215" refkind="member"><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="structBlock" kindref="compound">Block</ref><sp/><ref refid="tetris_8h_1a19873bdb46fc3b9ecce61278088ba215" kindref="member">nextBlock</ref>;</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1acf15165e08940e0b050e6c739de8d349" kindref="member">initBoard</ref>();</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/><ref refid="tetris_8h_1a340bab918bc83959c1c890ad3edccc78" kindref="member">getField</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1" kindref="member">x</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>y);</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1a253e4084dac069265a8ddf2b22e8e496" kindref="member">randInRange</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>min,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>max);</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1ab61ab40fbf6a0a04ab1d21caa0a5c181" kindref="member">setField</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1" kindref="member">x</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>y,<sp/><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>f);</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><ref refid="types_8h_1a5d74787dedbc4e11c1ab15bf487e61f8" kindref="member">State</ref><sp/><ref refid="tetris_8h_1a152dc616de78994a45ef436f72a5ced6" kindref="member">getState</ref>();</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1aacfa1f31a0db92ef443007827e45e6a3" kindref="member">setState</ref>(<ref refid="types_8h_1a5d74787dedbc4e11c1ab15bf487e61f8" kindref="member">State</ref><sp/>s);</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><ref refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" kindref="member">Long</ref><sp/><ref refid="tetris_8h_1aa573b7f128c3b0634795505b4ee8cfe8" kindref="member">getPlayerPoints</ref>();</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><ref refid="structBlock" kindref="compound">Block</ref><sp/><ref refid="tetris_8h_1a5d48a988faf9a47aa93bf033b388c997" kindref="member">getCurrentBlock</ref>();</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><ref refid="structBlock" kindref="compound">Block</ref><sp/><ref refid="tetris_8h_1a79a79db1369e93edfe09ab26bffcd91e" kindref="member">getNextBlock</ref>();</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"></highlight></codeline>
+<codeline lineno="155"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1a66c7477717ba251438227cb80c9e42f7" kindref="member">saveGame</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref><sp/>bufferSize);</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1a5c5810539a53919d65e4d1558fd5e9e3" kindref="member">loadGame</ref>(<ref refid="structSavedGame" kindref="compound">SavedGame</ref><sp/>s);</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"></highlight></codeline>
+<codeline lineno="165"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1a6cd280f004ea7011687b81c44196d4af" kindref="member">moveBlock</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1" kindref="member">x</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>y);</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight></codeline>
+<codeline lineno="170"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1a6a53493b838fa8f260277f2c0817afe1" kindref="member">rotateBlock</ref>();</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"></highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><ref refid="structBlock" kindref="compound">Block</ref><sp/><ref refid="tetris_8h_1affe8542db8012966464db5d2a4801074" kindref="member">generateNext</ref>();</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"></highlight></codeline>
+<codeline lineno="180"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1aa71a173090ff5f03819d73de8c56525e" kindref="member">validatePosition</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1" kindref="member">x</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>y);</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"></highlight></codeline>
+<codeline lineno="185"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1a07f4335a36f12ba3db49dd51b94be01f" kindref="member">validateBottom</ref>();</highlight></codeline>
+<codeline lineno="186"><highlight class="normal"></highlight></codeline>
+<codeline lineno="190"><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1a5d5c83036440965814d74a92aa99d270" kindref="member">drawBoardN</ref>();</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"></highlight></codeline>
+<codeline lineno="195"><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1a7eeed9023d47dc3a506d3a62b4c31493" kindref="member">drawCurrentBlock</ref>();</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"></highlight></codeline>
+<codeline lineno="200"><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1ac834eb9d61668a7748814487da70bea5" kindref="member">drawNextBlock</ref>();</highlight></codeline>
+<codeline lineno="201"><highlight class="normal"></highlight></codeline>
+<codeline lineno="205"><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1aaf852a7c203337ecf292d20208ca5c02" kindref="member">eraseCurrentBlock</ref>();</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"></highlight></codeline>
+<codeline lineno="210"><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="tetris_8h_1ae3fcb6ab83836a82d8ab58a853667cba" kindref="member">gameLoop</ref>();</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"></highlight></codeline>
+<codeline lineno="212"><highlight class="normal"></highlight><highlight class="comment">//<sp/>invisible<sp/>from<sp/>the<sp/>outside</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="213"><highlight class="normal"></highlight></codeline>
+<codeline lineno="214"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="215"><highlight class="comment"><sp/>*<sp/>Copies<sp/>data<sp/>from<sp/>board<sp/>array<sp/>one<sp/>row<sp/>down<sp/>-<sp/>from<sp/>(x,y)<sp/>to<sp/>(x,y+1)</highlight></codeline>
+<codeline lineno="216"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="217"><highlight class="normal"></highlight><highlight class="comment">//<sp/>void<sp/>moveDownARow();</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="218"><highlight class="normal"></highlight></codeline>
+<codeline lineno="222"><highlight class="comment">//<sp/>int<sp/>checkForClear();</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="223"><highlight class="normal"></highlight></codeline>
+<codeline lineno="227"><highlight class="comment">//<sp/>int<sp/>updateBottom();</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="228"><highlight class="normal"></highlight></codeline>
+<codeline lineno="232"><highlight class="comment">//<sp/>int<sp/>updateBoard();</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="233"><highlight class="normal"></highlight></codeline>
+<codeline lineno="237"><highlight class="comment">//<sp/>void<sp/>spawnBlock();</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="238"><highlight class="normal"></highlight></codeline>
+<codeline lineno="242"><highlight class="comment">//<sp/>GdkRGBA<sp/>getPixColor(int<sp/>x);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="243"><highlight class="normal"></highlight></codeline>
+<codeline lineno="247"><highlight class="comment">//<sp/>int<sp/>isNotEmpty(int<sp/>x);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="248"><highlight class="normal"></highlight></codeline>
+<codeline lineno="252"><highlight class="comment">//<sp/>int<sp/>isInside(int<sp/>x,<sp/>int<sp/>y);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="253"><highlight class="normal"></highlight></codeline>
+<codeline lineno="257"><highlight class="comment">//<sp/>int<sp/>canRotate();</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="258"><highlight class="normal"></highlight></codeline>
+<codeline lineno="262"><highlight class="comment">//<sp/>void<sp/>moveDown();</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="263"><highlight class="normal"></highlight></codeline>
+<codeline lineno="264"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="src/model/tetris.h"/>
+  </compounddef>
+</doxygen>

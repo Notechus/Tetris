@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="unionfloat__bits" kind="union" language="C++" prot="public">
+    <compoundname>float_bits</compoundname>
+    <includes refid="types_8h" local="no">types.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="unionfloat__bits_1ab49afae98c4378f2250e472c5d4063d9" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float float_bits::number</definition>
+        <argsstring></argsstring>
+        <name>number</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="56" column="1" bodyfile="src/type/types.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="unionfloat__bits_1a919379ff6f5fac0ec44761cb62b9e7fb" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int float_bits::mantisa</definition>
+        <argsstring></argsstring>
+        <name>mantisa</name>
+        <bitfield> 23</bitfield>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="59" column="1" bodyfile="src/type/types.h" bodystart="59" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="unionfloat__bits_1a59b830deac80f838d0371dbed7516a9c" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int float_bits::exponent</definition>
+        <argsstring></argsstring>
+        <name>exponent</name>
+        <bitfield> 8</bitfield>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="60" column="1" bodyfile="src/type/types.h" bodystart="60" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="unionfloat__bits_1ad96f1c6d828b84fcaba0782b13a164f7" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int float_bits::sign</definition>
+        <argsstring></argsstring>
+        <name>sign</name>
+        <bitfield> 1</bitfield>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="61" column="1" bodyfile="src/type/types.h" bodystart="61" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="unionfloat__bits_1ace6318728a2c91d1b66b03fffdef14ff" prot="public" static="no" mutable="no">
+        <type>struct float_bits::@0</type>
+        <definition>struct float_bits::@0  float_bits::float_parts</definition>
+        <argsstring></argsstring>
+        <name>float_parts</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="62" column="1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+<para>Structure which allows us to get mantissa,exponent and sign from float bits. </para>    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/type/types.h" line="54" column="1" bodyfile="src/type/types.h" bodystart="53" bodyend="63"/>
+    <listofallmembers>
+      <member refid="unionfloat__bits_1a59b830deac80f838d0371dbed7516a9c" prot="public" virt="non-virtual"><scope>float_bits</scope><name>exponent</name></member>
+      <member refid="unionfloat__bits_1ace6318728a2c91d1b66b03fffdef14ff" prot="public" virt="non-virtual"><scope>float_bits</scope><name>float_parts</name></member>
+      <member refid="unionfloat__bits_1a919379ff6f5fac0ec44761cb62b9e7fb" prot="public" virt="non-virtual"><scope>float_bits</scope><name>mantisa</name></member>
+      <member refid="unionfloat__bits_1ab49afae98c4378f2250e472c5d4063d9" prot="public" virt="non-virtual"><scope>float_bits</scope><name>number</name></member>
+      <member refid="unionfloat__bits_1ad96f1c6d828b84fcaba0782b13a164f7" prot="public" virt="non-virtual"><scope>float_bits</scope><name>sign</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

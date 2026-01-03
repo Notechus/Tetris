@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="serializer_8h" kind="file" language="C++">
+    <compoundname>serializer.h</compoundname>
+    <includes refid="serializationreader_8h" local="yes">serializationreader.h</includes>
+    <includes refid="serializationwriter_8h" local="yes">serializationwriter.h</includes>
+    <includedby refid="notche_8h" local="yes">src/notche.h</includedby>
+    <incdepgraph>
+      <node id="199">
+        <label>sys/stat.h</label>
+      </node>
+      <node id="188">
+        <label>src/serializer/serializer.h</label>
+        <link refid="serializer.h"/>
+        <childnode refid="189" relation="include">
+        </childnode>
+        <childnode refid="200" relation="include">
+        </childnode>
+      </node>
+      <node id="190">
+        <label>../notche.h</label>
+        <link refid="notche_8h_source"/>
+        <childnode refid="191" relation="include">
+        </childnode>
+        <childnode refid="188" relation="include">
+        </childnode>
+        <childnode refid="192" relation="include">
+        </childnode>
+        <childnode refid="197" relation="include">
+        </childnode>
+      </node>
+      <node id="192">
+        <label>../type/types.h</label>
+        <link refid="types_8h"/>
+        <childnode refid="193" relation="include">
+        </childnode>
+        <childnode refid="194" relation="include">
+        </childnode>
+      </node>
+      <node id="196">
+        <label>stdlib.h</label>
+      </node>
+      <node id="189">
+        <label>serializationreader.h</label>
+        <link refid="serializationreader_8h"/>
+        <childnode refid="190" relation="include">
+        </childnode>
+        <childnode refid="196" relation="include">
+        </childnode>
+        <childnode refid="199" relation="include">
+        </childnode>
+      </node>
+      <node id="197">
+        <label>gui/gui.h</label>
+        <link refid="gui_8h"/>
+        <childnode refid="198" relation="include">
+        </childnode>
+        <childnode refid="190" relation="include">
+        </childnode>
+      </node>
+      <node id="200">
+        <label>serializationwriter.h</label>
+        <link refid="serializationwriter_8h"/>
+        <childnode refid="192" relation="include">
+        </childnode>
+        <childnode refid="195" relation="include">
+        </childnode>
+      </node>
+      <node id="198">
+        <label>gtk/gtk.h</label>
+      </node>
+      <node id="195">
+        <label>string.h</label>
+      </node>
+      <node id="194">
+        <label>stdio.h</label>
+      </node>
+      <node id="193">
+        <label>inttypes.h</label>
+      </node>
+      <node id="191">
+        <label>file/filereader.h</label>
+        <link refid="filereader_8h"/>
+        <childnode refid="192" relation="include">
+        </childnode>
+        <childnode refid="195" relation="include">
+        </childnode>
+        <childnode refid="196" relation="include">
+        </childnode>
+        <childnode refid="194" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="201">
+        <label>src/serializer/serializer.h</label>
+        <link refid="serializer.h"/>
+        <childnode refid="202" relation="include">
+        </childnode>
+      </node>
+      <node id="202">
+        <label>src/notche.h</label>
+        <link refid="notche_8h_source"/>
+        <childnode refid="203" relation="include">
+        </childnode>
+        <childnode refid="205" relation="include">
+        </childnode>
+        <childnode refid="207" relation="include">
+        </childnode>
+      </node>
+      <node id="206">
+        <label>src/serializer/serializationreader.c</label>
+        <link refid="serializationreader_8c"/>
+      </node>
+      <node id="205">
+        <label>src/serializer/serializationreader.h</label>
+        <link refid="serializationreader_8h"/>
+        <childnode refid="201" relation="include">
+        </childnode>
+        <childnode refid="206" relation="include">
+        </childnode>
+      </node>
+      <node id="204">
+        <label>src/gui/gui.c</label>
+        <link refid="gui_8c"/>
+      </node>
+      <node id="203">
+        <label>src/gui/gui.h</label>
+        <link refid="gui_8h"/>
+        <childnode refid="204" relation="include">
+        </childnode>
+        <childnode refid="202" relation="include">
+        </childnode>
+      </node>
+      <node id="208">
+        <label>src/model/tetris.c</label>
+        <link refid="tetris_8c"/>
+      </node>
+      <node id="207">
+        <label>src/model/tetris.h</label>
+        <link refid="tetris_8h"/>
+        <childnode refid="208" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>SERIALIZER_H_INCLUDED</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SERIALIZER_H_INCLUDED</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="preprocessor">#include<sp/>&quot;<ref refid="serializationreader_8h" kindref="compound">serializationreader.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="serializationwriter_8h" kindref="compound">serializationwriter.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="src/serializer/serializer.h"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="structSavedGame" kind="struct" language="C++" prot="public">
+    <compoundname>SavedGame</compoundname>
+    <includes refid="types_8h" local="no">types.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structSavedGame_1a25add929071ddda305241746089cbecb" prot="public" static="no" mutable="no">
+        <type><ref refid="structDate" kindref="compound">Date</ref></type>
+        <definition>Date SavedGame::date</definition>
+        <argsstring></argsstring>
+        <name>date</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="177" column="1" bodyfile="src/type/types.h" bodystart="177" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structSavedGame_1af3b9e6cda0e00dd2a12168fe67229976" prot="public" static="no" mutable="no">
+        <type><ref refid="structTime" kindref="compound">Time</ref></type>
+        <definition>Time SavedGame::time</definition>
+        <argsstring></argsstring>
+        <name>time</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="178" column="1" bodyfile="src/type/types.h" bodystart="178" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structSavedGame_1a469b65bc35a4c273b2762b9a7fe0bfda" prot="public" static="no" mutable="no">
+        <type><ref refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" kindref="member">Long</ref></type>
+        <definition>Long SavedGame::points</definition>
+        <argsstring></argsstring>
+        <name>points</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="179" column="1" bodyfile="src/type/types.h" bodystart="179" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structSavedGame_1a744683a5dcdb5cfc4d4d68e54aa96d09" prot="public" static="no" mutable="no">
+        <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+        <definition>byte SavedGame::board[10][20]</definition>
+        <argsstring>[10][20]</argsstring>
+        <name>board</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="180" column="1" bodyfile="src/type/types.h" bodystart="180" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structSavedGame_1ad130b7f7715814defac4a03e0fb9f651" prot="public" static="no" mutable="no">
+        <type><ref refid="structBlock" kindref="compound">Block</ref></type>
+        <definition>Block SavedGame::currentBlock</definition>
+        <argsstring></argsstring>
+        <name>currentBlock</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="181" column="1" bodyfile="src/type/types.h" bodystart="181" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structSavedGame_1a3ae371fd6d0a86b5dc64385797d6e2dc" prot="public" static="no" mutable="no">
+        <type><ref refid="structBlock" kindref="compound">Block</ref></type>
+        <definition>Block SavedGame::nextBlock</definition>
+        <argsstring></argsstring>
+        <name>nextBlock</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="182" column="1" bodyfile="src/type/types.h" bodystart="182" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+<para>Saved Game data - necessary to validate and load game from file. </para>    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="19">
+        <label>Block</label>
+        <link refid="structBlock"/>
+        <childnode refid="20" relation="usage">
+          <edgelabel>origin</edgelabel>
+          <edgelabel>blocks</edgelabel>
+        </childnode>
+      </node>
+      <node id="20">
+        <label>pos</label>
+        <link refid="structpos"/>
+      </node>
+      <node id="18">
+        <label>SavedGame</label>
+        <link refid="structSavedGame"/>
+        <childnode refid="19" relation="usage">
+          <edgelabel>nextBlock</edgelabel>
+          <edgelabel>currentBlock</edgelabel>
+        </childnode>
+        <childnode refid="21" relation="usage">
+          <edgelabel>time</edgelabel>
+        </childnode>
+        <childnode refid="22" relation="usage">
+          <edgelabel>date</edgelabel>
+        </childnode>
+      </node>
+      <node id="21">
+        <label>Time</label>
+        <link refid="structTime"/>
+      </node>
+      <node id="22">
+        <label>Date</label>
+        <link refid="structDate"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/type/types.h" line="176" column="1" bodyfile="src/type/types.h" bodystart="175" bodyend="183"/>
+    <listofallmembers>
+      <member refid="structSavedGame_1a744683a5dcdb5cfc4d4d68e54aa96d09" prot="public" virt="non-virtual"><scope>SavedGame</scope><name>board</name></member>
+      <member refid="structSavedGame_1ad130b7f7715814defac4a03e0fb9f651" prot="public" virt="non-virtual"><scope>SavedGame</scope><name>currentBlock</name></member>
+      <member refid="structSavedGame_1a25add929071ddda305241746089cbecb" prot="public" virt="non-virtual"><scope>SavedGame</scope><name>date</name></member>
+      <member refid="structSavedGame_1a3ae371fd6d0a86b5dc64385797d6e2dc" prot="public" virt="non-virtual"><scope>SavedGame</scope><name>nextBlock</name></member>
+      <member refid="structSavedGame_1a469b65bc35a4c273b2762b9a7fe0bfda" prot="public" virt="non-virtual"><scope>SavedGame</scope><name>points</name></member>
+      <member refid="structSavedGame_1af3b9e6cda0e00dd2a12168fe67229976" prot="public" virt="non-virtual"><scope>SavedGame</scope><name>time</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

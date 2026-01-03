@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="structDate" kind="struct" language="C++" prot="public">
+    <compoundname>Date</compoundname>
+    <includes refid="types_8h" local="no">types.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structDate_1a8cd528c2b73e0989eb346975a82d752f" prot="public" static="no" mutable="no">
+        <type><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref></type>
+        <definition>Int Date::day</definition>
+        <argsstring></argsstring>
+        <name>day</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="122" column="1" bodyfile="src/type/types.h" bodystart="122" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structDate_1a9f0b3a4516a9261a5d612396e46e8cea" prot="public" static="no" mutable="no">
+        <type><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref></type>
+        <definition>Int Date::month</definition>
+        <argsstring></argsstring>
+        <name>month</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="123" column="1" bodyfile="src/type/types.h" bodystart="123" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structDate_1ad8443d2c3d65a732630783784cac6ecc" prot="public" static="no" mutable="no">
+        <type><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref></type>
+        <definition>Int Date::year</definition>
+        <argsstring></argsstring>
+        <name>year</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="124" column="1" bodyfile="src/type/types.h" bodystart="124" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+<para><ref refid="structDate" kindref="compound">Date</ref> structure. </para>    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/type/types.h" line="121" column="1" bodyfile="src/type/types.h" bodystart="120" bodyend="125"/>
+    <listofallmembers>
+      <member refid="structDate_1a8cd528c2b73e0989eb346975a82d752f" prot="public" virt="non-virtual"><scope>Date</scope><name>day</name></member>
+      <member refid="structDate_1a9f0b3a4516a9261a5d612396e46e8cea" prot="public" virt="non-virtual"><scope>Date</scope><name>month</name></member>
+      <member refid="structDate_1ad8443d2c3d65a732630783784cac6ecc" prot="public" virt="non-virtual"><scope>Date</scope><name>year</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

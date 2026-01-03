@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="dir_f17c642dae9e225ab953fe9c6da2e34a" kind="dir">
+    <compoundname>src/file</compoundname>
+    <innerfile refid="filereader_8c">filereader.c</innerfile>
+    <innerfile refid="filereader_8h">filereader.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/file/"/>
+  </compounddef>
+</doxygen>

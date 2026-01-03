@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="structpos" kind="struct" language="C++" prot="public">
+    <compoundname>pos</compoundname>
+    <includes refid="types_8h" local="no">types.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structpos_1a220544c478f92063f728e3d60cfc0124" prot="public" static="no" mutable="no">
+        <type><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref></type>
+        <definition>Int pos::x</definition>
+        <argsstring></argsstring>
+        <name>x</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="113" column="1" bodyfile="src/type/types.h" bodystart="113" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structpos_1adca15b1c12d9554f6b766ac1db090c5e" prot="public" static="no" mutable="no">
+        <type><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref></type>
+        <definition>Int pos::y</definition>
+        <argsstring></argsstring>
+        <name>y</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="114" column="1" bodyfile="src/type/types.h" bodystart="114" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+<para>Same as up but int. </para>    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/type/types.h" line="112" column="1" bodyfile="src/type/types.h" bodystart="111" bodyend="115"/>
+    <listofallmembers>
+      <member refid="structpos_1a220544c478f92063f728e3d60cfc0124" prot="public" virt="non-virtual"><scope>pos</scope><name>x</name></member>
+      <member refid="structpos_1adca15b1c12d9554f6b766ac1db090c5e" prot="public" virt="non-virtual"><scope>pos</scope><name>y</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

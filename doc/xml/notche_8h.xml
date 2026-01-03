@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="notche_8h" kind="file" language="C++">
+    <compoundname>notche.h</compoundname>
+    <includes refid="filereader_8h" local="yes">file/filereader.h</includes>
+    <includes refid="serializer_8h" local="yes">serializer/serializer.h</includes>
+    <includes refid="types_8h" local="yes">type/types.h</includes>
+    <includes refid="gui_8h" local="yes">gui/gui.h</includes>
+    <includedby refid="gui_8h" local="yes">src/gui/gui.h</includedby>
+    <includedby refid="serializationreader_8h" local="yes">src/serializer/serializationreader.h</includedby>
+    <includedby refid="main_8c" local="yes">src/main.c</includedby>
+    <includedby refid="tetris_8h" local="yes">src/model/tetris.h</includedby>
+    <incdepgraph>
+      <node id="118">
+        <label>sys/stat.h</label>
+      </node>
+      <node id="116">
+        <label>serializer/serializer.h</label>
+        <link refid="serializer_8h"/>
+        <childnode refid="117" relation="include">
+        </childnode>
+        <childnode refid="119" relation="include">
+        </childnode>
+      </node>
+      <node id="109">
+        <label>src/notche.h</label>
+        <link refid="notche.h"/>
+        <childnode refid="110" relation="include">
+        </childnode>
+        <childnode refid="116" relation="include">
+        </childnode>
+        <childnode refid="111" relation="include">
+        </childnode>
+        <childnode refid="120" relation="include">
+        </childnode>
+      </node>
+      <node id="111">
+        <label>../type/types.h</label>
+        <link refid="types_8h"/>
+        <childnode refid="112" relation="include">
+        </childnode>
+        <childnode refid="113" relation="include">
+        </childnode>
+      </node>
+      <node id="115">
+        <label>stdlib.h</label>
+      </node>
+      <node id="117">
+        <label>serializationreader.h</label>
+        <link refid="serializationreader_8h"/>
+        <childnode refid="109" relation="include">
+        </childnode>
+        <childnode refid="115" relation="include">
+        </childnode>
+        <childnode refid="118" relation="include">
+        </childnode>
+      </node>
+      <node id="120">
+        <label>gui/gui.h</label>
+        <link refid="gui_8h"/>
+        <childnode refid="121" relation="include">
+        </childnode>
+        <childnode refid="109" relation="include">
+        </childnode>
+      </node>
+      <node id="119">
+        <label>serializationwriter.h</label>
+        <link refid="serializationwriter_8h"/>
+        <childnode refid="111" relation="include">
+        </childnode>
+        <childnode refid="114" relation="include">
+        </childnode>
+      </node>
+      <node id="121">
+        <label>gtk/gtk.h</label>
+      </node>
+      <node id="114">
+        <label>string.h</label>
+      </node>
+      <node id="113">
+        <label>stdio.h</label>
+      </node>
+      <node id="112">
+        <label>inttypes.h</label>
+      </node>
+      <node id="110">
+        <label>file/filereader.h</label>
+        <link refid="filereader_8h"/>
+        <childnode refid="111" relation="include">
+        </childnode>
+        <childnode refid="114" relation="include">
+        </childnode>
+        <childnode refid="115" relation="include">
+        </childnode>
+        <childnode refid="113" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="126">
+        <label>src/serializer/serializer.h</label>
+        <link refid="serializer_8h"/>
+        <childnode refid="122" relation="include">
+        </childnode>
+      </node>
+      <node id="122">
+        <label>src/notche.h</label>
+        <link refid="notche.h"/>
+        <childnode refid="123" relation="include">
+        </childnode>
+        <childnode refid="125" relation="include">
+        </childnode>
+        <childnode refid="128" relation="include">
+        </childnode>
+      </node>
+      <node id="127">
+        <label>src/serializer/serializationreader.c</label>
+        <link refid="serializationreader_8c"/>
+      </node>
+      <node id="125">
+        <label>src/serializer/serializationreader.h</label>
+        <link refid="serializationreader_8h"/>
+        <childnode refid="126" relation="include">
+        </childnode>
+        <childnode refid="127" relation="include">
+        </childnode>
+      </node>
+      <node id="124">
+        <label>src/gui/gui.c</label>
+        <link refid="gui_8c"/>
+      </node>
+      <node id="123">
+        <label>src/gui/gui.h</label>
+        <link refid="gui_8h"/>
+        <childnode refid="124" relation="include">
+        </childnode>
+        <childnode refid="122" relation="include">
+        </childnode>
+      </node>
+      <node id="129">
+        <label>src/model/tetris.c</label>
+        <link refid="tetris_8c"/>
+      </node>
+      <node id="128">
+        <label>src/model/tetris.h</label>
+        <link refid="tetris_8h"/>
+        <childnode refid="129" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+      <sectiondef kind="define">
+      <memberdef kind="define" id="notche_8h_1ad755d5ecf6fb4c8da5be431cb44782e2" prot="public" static="no">
+        <name>SAVEGAME_SIZE</name>
+        <initializer>326</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/notche.h" line="14" column="9" bodyfile="src/notche.h" bodystart="14" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>NOTCHE_H_INCLUDED</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>NOTCHE_H_INCLUDED</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="preprocessor">#define<sp/>SAVEGAME_SIZE<sp/>326<sp/>//<sp/>size<sp/>of<sp/>savegame<sp/>in<sp/>bytes<sp/>-<sp/>it&apos;s<sp/>here<sp/>because<sp/>it&apos;s<sp/>usable<sp/>in<sp/>more<sp/>than<sp/>1<sp/>place</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="filereader_8h" kindref="compound">file/filereader.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="serializer_8h" kindref="compound">serializer/serializer.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="types_8h" kindref="compound">type/types.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="gui_8h" kindref="compound">gui/gui.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="src/notche.h"/>
+  </compounddef>
+</doxygen>

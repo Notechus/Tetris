@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="structString" kind="struct" language="C++" prot="public">
+    <compoundname>String</compoundname>
+    <includes refid="types_8h" local="no">types.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structString_1a4ef86926a69ac02f96b026db57f7f293" prot="public" static="no" mutable="no">
+        <type>Short</type>
+        <definition>Short String::size</definition>
+        <argsstring></argsstring>
+        <name>size</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="85" column="1" bodyfile="src/type/types.h" bodystart="85" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structString_1aa67bd9cb2892d7f566bad9308abe895f" prot="public" static="no" mutable="no">
+        <type>char *</type>
+        <definition>char* String::text</definition>
+        <argsstring></argsstring>
+        <name>text</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="86" column="1" bodyfile="src/type/types.h" bodystart="86" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+<para>C-style string with added length variable. </para>    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/type/types.h" line="84" column="1" bodyfile="src/type/types.h" bodystart="83" bodyend="87"/>
+    <listofallmembers>
+      <member refid="structString_1a4ef86926a69ac02f96b026db57f7f293" prot="public" virt="non-virtual"><scope>String</scope><name>size</name></member>
+      <member refid="structString_1aa67bd9cb2892d7f566bad9308abe895f" prot="public" virt="non-virtual"><scope>String</scope><name>text</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

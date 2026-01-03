@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="uniondouble__bits" kind="union" language="C++" prot="public">
+    <compoundname>double_bits</compoundname>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="uniondouble__bits_1af5190ee4f8f8d9adacd94bc19220ac70" prot="public" static="no" mutable="no">
+        <type>double</type>
+        <definition>double double_bits::number</definition>
+        <argsstring></argsstring>
+        <name>number</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="71" column="1" bodyfile="src/type/types.h" bodystart="71" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="uniondouble__bits_1a50358eb6016847a639aaebb7cdb9ae2c" prot="public" static="no" mutable="no">
+        <type>unsigned long long</type>
+        <definition>unsigned long long double_bits::mantisa</definition>
+        <argsstring></argsstring>
+        <name>mantisa</name>
+        <bitfield> 52</bitfield>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="74" column="1" bodyfile="src/type/types.h" bodystart="74" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="uniondouble__bits_1a0bff0b69c08f1d88d25c7e8e47c98e99" prot="public" static="no" mutable="no">
+        <type>unsigned long long</type>
+        <definition>unsigned long long double_bits::exponent</definition>
+        <argsstring></argsstring>
+        <name>exponent</name>
+        <bitfield> 11</bitfield>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="75" column="1" bodyfile="src/type/types.h" bodystart="75" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="uniondouble__bits_1a7557e00bb07776b4be80b0d13852fa6a" prot="public" static="no" mutable="no">
+        <type>unsigned long long</type>
+        <definition>unsigned long long double_bits::sign</definition>
+        <argsstring></argsstring>
+        <name>sign</name>
+        <bitfield> 1</bitfield>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="76" column="1" bodyfile="src/type/types.h" bodystart="76" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="uniondouble__bits_1ae953241d76a5dee2e2203b8e5ff69435" prot="public" static="no" mutable="no">
+        <type>struct double_bits::@1</type>
+        <definition>struct double_bits::@1  double_bits::double_parts</definition>
+        <argsstring></argsstring>
+        <name>double_parts</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="77" column="1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/type/types.h" line="69" column="1" bodyfile="src/type/types.h" bodystart="68" bodyend="78"/>
+    <listofallmembers>
+      <member refid="uniondouble__bits_1ae953241d76a5dee2e2203b8e5ff69435" prot="public" virt="non-virtual"><scope>double_bits</scope><name>double_parts</name></member>
+      <member refid="uniondouble__bits_1a0bff0b69c08f1d88d25c7e8e47c98e99" prot="public" virt="non-virtual"><scope>double_bits</scope><name>exponent</name></member>
+      <member refid="uniondouble__bits_1a50358eb6016847a639aaebb7cdb9ae2c" prot="public" virt="non-virtual"><scope>double_bits</scope><name>mantisa</name></member>
+      <member refid="uniondouble__bits_1af5190ee4f8f8d9adacd94bc19220ac70" prot="public" virt="non-virtual"><scope>double_bits</scope><name>number</name></member>
+      <member refid="uniondouble__bits_1a7557e00bb07776b4be80b0d13852fa6a" prot="public" virt="non-virtual"><scope>double_bits</scope><name>sign</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

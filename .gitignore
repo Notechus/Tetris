@@ -1,0 +1,7 @@
+*.log
+highscore
+
+.idea
+*.iml
+
+.DS_Store

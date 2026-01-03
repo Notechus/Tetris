@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="structTime" kind="struct" language="C++" prot="public">
+    <compoundname>Time</compoundname>
+    <includes refid="types_8h" local="no">types.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structTime_1a9db7f0200ff69379ec4f4a1e1de814b8" prot="public" static="no" mutable="no">
+        <type><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref></type>
+        <definition>Int Time::hour</definition>
+        <argsstring></argsstring>
+        <name>hour</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="132" column="1" bodyfile="src/type/types.h" bodystart="132" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structTime_1a6fcbe13ce419d6c4b664eabe566d798d" prot="public" static="no" mutable="no">
+        <type><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref></type>
+        <definition>Int Time::min</definition>
+        <argsstring></argsstring>
+        <name>min</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="133" column="1" bodyfile="src/type/types.h" bodystart="133" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structTime_1ae3e6a26113acde0980e189ecbcc36569" prot="public" static="no" mutable="no">
+        <type><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref></type>
+        <definition>Int Time::sec</definition>
+        <argsstring></argsstring>
+        <name>sec</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="134" column="1" bodyfile="src/type/types.h" bodystart="134" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+<para><ref refid="structTime" kindref="compound">Time</ref> structure. </para>    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/type/types.h" line="131" column="1" bodyfile="src/type/types.h" bodystart="130" bodyend="135"/>
+    <listofallmembers>
+      <member refid="structTime_1a9db7f0200ff69379ec4f4a1e1de814b8" prot="public" virt="non-virtual"><scope>Time</scope><name>hour</name></member>
+      <member refid="structTime_1a6fcbe13ce419d6c4b664eabe566d798d" prot="public" virt="non-virtual"><scope>Time</scope><name>min</name></member>
+      <member refid="structTime_1ae3e6a26113acde0980e189ecbcc36569" prot="public" virt="non-virtual"><scope>Time</scope><name>sec</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

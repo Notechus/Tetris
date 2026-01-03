@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="dir_f04612bd78c7ec8b54360954f711326e" kind="dir">
+    <compoundname>src/serializer</compoundname>
+    <innerfile refid="serializationreader_8c">serializationreader.c</innerfile>
+    <innerfile refid="serializationreader_8h">serializationreader.h</innerfile>
+    <innerfile refid="serializationwriter_8c">serializationwriter.c</innerfile>
+    <innerfile refid="serializationwriter_8h">serializationwriter.h</innerfile>
+    <innerfile refid="serializer_8h">serializer.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/serializer/"/>
+  </compounddef>
+</doxygen>

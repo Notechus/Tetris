@@ -1,0 +1,642 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="gui_8h" kind="file" language="C++">
+    <compoundname>gui.h</compoundname>
+    <includes local="no">gtk/gtk.h</includes>
+    <includes refid="notche_8h" local="yes">../notche.h</includes>
+    <includedby refid="gui_8c" local="yes">src/gui/gui.c</includedby>
+    <includedby refid="notche_8h" local="yes">src/notche.h</includedby>
+    <incdepgraph>
+      <node id="50">
+        <label>sys/stat.h</label>
+      </node>
+      <node id="48">
+        <label>serializer/serializer.h</label>
+        <link refid="serializer_8h"/>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+      </node>
+      <node id="41">
+        <label>../notche.h</label>
+        <link refid="notche_8h_source"/>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+      </node>
+      <node id="43">
+        <label>../type/types.h</label>
+        <link refid="types_8h"/>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+      </node>
+      <node id="47">
+        <label>stdlib.h</label>
+      </node>
+      <node id="49">
+        <label>serializationreader.h</label>
+        <link refid="serializationreader_8h"/>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+      </node>
+      <node id="39">
+        <label>src/gui/gui.h</label>
+        <link refid="gui.h"/>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+      </node>
+      <node id="51">
+        <label>serializationwriter.h</label>
+        <link refid="serializationwriter_8h"/>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+      </node>
+      <node id="40">
+        <label>gtk/gtk.h</label>
+      </node>
+      <node id="46">
+        <label>string.h</label>
+      </node>
+      <node id="45">
+        <label>stdio.h</label>
+      </node>
+      <node id="44">
+        <label>inttypes.h</label>
+      </node>
+      <node id="42">
+        <label>file/filereader.h</label>
+        <link refid="filereader_8h"/>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="56">
+        <label>src/serializer/serializer.h</label>
+        <link refid="serializer_8h"/>
+        <childnode refid="54" relation="include">
+        </childnode>
+      </node>
+      <node id="54">
+        <label>src/notche.h</label>
+        <link refid="notche_8h_source"/>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="55" relation="include">
+        </childnode>
+        <childnode refid="58" relation="include">
+        </childnode>
+      </node>
+      <node id="57">
+        <label>src/serializer/serializationreader.c</label>
+        <link refid="serializationreader_8c"/>
+      </node>
+      <node id="55">
+        <label>src/serializer/serializationreader.h</label>
+        <link refid="serializationreader_8h"/>
+        <childnode refid="56" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+      </node>
+      <node id="53">
+        <label>src/gui/gui.c</label>
+        <link refid="gui_8c"/>
+      </node>
+      <node id="52">
+        <label>src/gui/gui.h</label>
+        <link refid="gui.h"/>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+      </node>
+      <node id="59">
+        <label>src/model/tetris.c</label>
+        <link refid="tetris_8c"/>
+      </node>
+      <node id="58">
+        <label>src/model/tetris.h</label>
+        <link refid="tetris_8h"/>
+        <childnode refid="59" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+      <sectiondef kind="define">
+      <memberdef kind="define" id="gui_8h_1a061c11e9c85dc36a5266c2d9cc88c089" prot="public" static="no">
+        <name>GUI_H_INCLUDED</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="3" column="9" bodyfile="src/gui/gui.h" bodystart="3" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="gui_8h_1a241aeeb764887ae5e3de58b98f04b16d" prot="public" static="no">
+        <name>WIDTH</name>
+        <initializer>10</initializer>
+        <briefdescription>
+<para>Board grid width. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="13" column="9" bodyfile="src/gui/gui.h" bodystart="13" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="gui_8h_1aed89bd71aee8be823e8a20ec4e093c1e" prot="public" static="no">
+        <name>HEIGHT</name>
+        <initializer>20</initializer>
+        <briefdescription>
+<para>Board grid height. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="18" column="9" bodyfile="src/gui/gui.h" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="gui_8h_1a33174959bad92a505492f9b68838a793" prot="public" static="no">
+        <name>MAX_HIGHSCORE</name>
+        <initializer>10</initializer>
+        <briefdescription>
+<para>Maximum number of highscore items. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="23" column="9" bodyfile="src/gui/gui.h" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="var">
+      <memberdef kind="variable" id="gui_8h_1a9e32cf5ab494c238e3a5a8de90872fb4" prot="public" static="yes" mutable="no">
+        <type>GtkWidget *</type>
+        <definition>GtkWidget* grid</definition>
+        <argsstring></argsstring>
+        <name>grid</name>
+        <briefdescription>
+<para>GUI variables. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="28" column="1" bodyfile="src/gui/gui.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1af87d3d65938855eeaf72fff30853d452" prot="public" static="yes" mutable="no">
+        <type>GtkWidget *</type>
+        <definition>GtkWidget* pointsL</definition>
+        <argsstring></argsstring>
+        <name>pointsL</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="29" column="1" bodyfile="src/gui/gui.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1a93f3bb30661c226877026963cc059fe9" prot="public" static="yes" mutable="no">
+        <type>GtkWidget *</type>
+        <definition>GtkWidget* points</definition>
+        <argsstring></argsstring>
+        <name>points</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="30" column="1" bodyfile="src/gui/gui.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1aa521485815711836a91a0eae74415980" prot="public" static="yes" mutable="no">
+        <type>GtkWidget *</type>
+        <definition>GtkWidget* newButton</definition>
+        <argsstring></argsstring>
+        <name>newButton</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="31" column="1" bodyfile="src/gui/gui.h" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1a119f809cb832f3e370c60c75d766e473" prot="public" static="yes" mutable="no">
+        <type>GtkWidget *</type>
+        <definition>GtkWidget* pauseButton</definition>
+        <argsstring></argsstring>
+        <name>pauseButton</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="32" column="1" bodyfile="src/gui/gui.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1a87897bd6a191d9c3f411545a0d7c5b3f" prot="public" static="yes" mutable="no">
+        <type>GtkWidget *</type>
+        <definition>GtkWidget* saveButton</definition>
+        <argsstring></argsstring>
+        <name>saveButton</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="33" column="1" bodyfile="src/gui/gui.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1a7f57e8bc83ac6406168337d8d7af77ea" prot="public" static="yes" mutable="no">
+        <type>GtkWidget *</type>
+        <definition>GtkWidget* loadButton</definition>
+        <argsstring></argsstring>
+        <name>loadButton</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="34" column="1" bodyfile="src/gui/gui.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1adee80f9bc70513963f709c8248ed5290" prot="public" static="yes" mutable="no">
+        <type>GtkWidget *</type>
+        <definition>GtkWidget* hsButton</definition>
+        <argsstring></argsstring>
+        <name>hsButton</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="35" column="1" bodyfile="src/gui/gui.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1a773f135c2086e59f21f24c227e359215" prot="public" static="yes" mutable="no">
+        <type>GtkWidget *</type>
+        <definition>GtkWidget* exitButton</definition>
+        <argsstring></argsstring>
+        <name>exitButton</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="36" column="1" bodyfile="src/gui/gui.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1aa5d1a2730ba1af06554fad64d448208b" prot="public" static="no" mutable="no">
+        <type>GtkButton *</type>
+        <definition>GtkButton* boardButtons[WIDTH][HEIGHT]</definition>
+        <argsstring>[WIDTH][HEIGHT]</argsstring>
+        <name>boardButtons</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="37" column="1" bodyfile="src/gui/gui.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1a37e931d35382bbd99812c629786dce70" prot="public" static="no" mutable="no">
+        <type>GtkButton *</type>
+        <definition>GtkButton* cubeButtons[4][4]</definition>
+        <argsstring>[4][4]</argsstring>
+        <name>cubeButtons</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="38" column="1" bodyfile="src/gui/gui.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1a68f63cfb7c031af2bebf3b7b7fd6fde2" prot="public" static="yes" mutable="no">
+        <type>GtkWidget *</type>
+        <definition>GtkWidget* cubeGrid</definition>
+        <argsstring></argsstring>
+        <name>cubeGrid</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="39" column="1" bodyfile="src/gui/gui.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1aad203631656341219464da8a4c4d81f4" prot="public" static="yes" mutable="no">
+        <type>GtkWidget *</type>
+        <definition>GtkWidget* lossDialog</definition>
+        <argsstring></argsstring>
+        <name>lossDialog</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="40" column="1" bodyfile="src/gui/gui.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1afad5237cf9302c7715ab8af867a74238" prot="public" static="yes" mutable="no">
+        <type>GtkWidget *</type>
+        <definition>GtkWidget* highscoreDialog</definition>
+        <argsstring></argsstring>
+        <name>highscoreDialog</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="41" column="1" bodyfile="src/gui/gui.h" bodystart="41" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1a3d346c08cf2d67c388caabffb412b293" prot="public" static="yes" mutable="no">
+        <type>GtkWidget *</type>
+        <definition>GtkWidget* window</definition>
+        <argsstring></argsstring>
+        <name>window</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="42" column="1" bodyfile="src/gui/gui.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1ae14b1fe16ddbbc58142591a543c40f66" prot="public" static="yes" mutable="no">
+        <type>GtkWidget *</type>
+        <definition>GtkWidget* highscoreText</definition>
+        <argsstring></argsstring>
+        <name>highscoreText</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="43" column="1" bodyfile="src/gui/gui.h" bodystart="43" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1abe0de04b0c94fe5f3a90d3a9648f853a" prot="public" static="yes" mutable="no">
+        <type>GtkWidget *</type>
+        <definition>GtkWidget* highscoreTextView</definition>
+        <argsstring></argsstring>
+        <name>highscoreTextView</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="44" column="1" bodyfile="src/gui/gui.h" bodystart="44" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1a300da84ef6f6c26f76c676afabfc2f7e" prot="public" static="yes" mutable="no">
+        <type>const char *</type>
+        <definition>const char* highscoreFilePath</definition>
+        <argsstring></argsstring>
+        <name>highscoreFilePath</name>
+        <initializer>= &quot;highscore&quot;</initializer>
+        <briefdescription>
+<para>Path to highscore file. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="49" column="1" bodyfile="src/gui/gui.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1a6b092a692fe8d5beadab38a3d001dc89" prot="public" static="no" mutable="no">
+        <type><ref refid="structHighscoreItem" kindref="compound">HighscoreItem</ref></type>
+        <definition>HighscoreItem highscoreBuffer[MAX_HIGHSCORE]</definition>
+        <argsstring>[MAX_HIGHSCORE]</argsstring>
+        <name>highscoreBuffer</name>
+        <briefdescription>
+<para>Highscore items buffer, record contains: lp name points. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="54" column="1" bodyfile="src/gui/gui.h" bodystart="54" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="gui_8h_1a9ccf78a77f531d4146b08ffe89cff3ad" prot="public" static="yes" mutable="no">
+        <type><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref></type>
+        <definition>Int highscoreCount</definition>
+        <argsstring></argsstring>
+        <name>highscoreCount</name>
+        <initializer>= 0</initializer>
+        <briefdescription>
+<para>Actual number of highscore items(it might be &lt;= 10) </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="59" column="1" bodyfile="src/gui/gui.h" bodystart="59" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="func">
+      <memberdef kind="function" id="gui_8h_1abd1f8c83fcebf1f40bc3fec0f96fb2bb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void initColors</definition>
+        <argsstring>()</argsstring>
+        <name>initColors</name>
+        <briefdescription>
+<para>Initializes colors used in blocks painting. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="65" column="1" bodyfile="src/model/tetris.c" bodystart="20" bodyend="61"/>
+      </memberdef>
+      <memberdef kind="function" id="gui_8h_1ad6913f162342cab7274e792d45cde405" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void clearNextCube</definition>
+        <argsstring>(GdkRGBA col)</argsstring>
+        <name>clearNextCube</name>
+        <param>
+          <type>GdkRGBA</type>
+          <declname>col</declname>
+        </param>
+        <briefdescription>
+<para>Clears area occupied by next cube coordinates. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="70" column="1" bodyfile="src/gui/gui.c" bodystart="26" bodyend="35"/>
+      </memberdef>
+      <memberdef kind="function" id="gui_8h_1a60d0b640fbe01b2af1bfdbdc9dfadd90" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void onPoints</definition>
+        <argsstring>()</argsstring>
+        <name>onPoints</name>
+        <briefdescription>
+<para>Points callback - displays current amount of points. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="75" column="1" bodyfile="src/gui/gui.c" bodystart="37" bodyend="96"/>
+      </memberdef>
+      <memberdef kind="function" id="gui_8h_1a1336286e834bb73de84e7170ce497f01" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void onLoss</definition>
+        <argsstring>()</argsstring>
+        <name>onLoss</name>
+        <briefdescription>
+<para>Loss callback - displays dialog on loss. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="80" column="1" bodyfile="src/gui/gui.c" bodystart="345" bodyend="368"/>
+      </memberdef>
+      <memberdef kind="function" id="gui_8h_1a4a5b8b98b00c79a0e7c08a8eab576617" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void insertHighscore</definition>
+        <argsstring>(HighscoreItem item)</argsstring>
+        <name>insertHighscore</name>
+        <param>
+          <type><ref refid="structHighscoreItem" kindref="compound">HighscoreItem</ref></type>
+          <declname>item</declname>
+        </param>
+        <briefdescription>
+<para>Inserts highscoreitem to highscore buffer then sorts it. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="85" column="1" bodyfile="src/gui/gui.c" bodystart="333" bodyend="343"/>
+      </memberdef>
+      <memberdef kind="function" id="gui_8h_1abe3444d4037d305b70cc5c1554f7db46" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void createWindow</definition>
+        <argsstring>()</argsstring>
+        <name>createWindow</name>
+        <briefdescription>
+<para>Creates window. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="90" column="1" bodyfile="src/gui/gui.c" bodystart="370" bodyend="425"/>
+      </memberdef>
+      <memberdef kind="function" id="gui_8h_1a13a43e6d814de94978c515cb084873b1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void run</definition>
+        <argsstring>()</argsstring>
+        <name>run</name>
+        <briefdescription>
+<para>Runs gtk main app. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/gui/gui.h" line="95" column="1" bodyfile="src/gui/gui.c" bodystart="427" bodyend="433"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>GUI_H_INCLUDED</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>GUI_H_INCLUDED</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;gtk/gtk.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../notche.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13" refid="gui_8h_1a241aeeb764887ae5e3de58b98f04b16d" refkind="member"><highlight class="preprocessor">#define<sp/>WIDTH<sp/>10</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="18" refid="gui_8h_1aed89bd71aee8be823e8a20ec4e093c1e" refkind="member"><highlight class="preprocessor">#define<sp/>HEIGHT<sp/>20</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="gui_8h_1a33174959bad92a505492f9b68838a793" refkind="member"><highlight class="preprocessor">#define<sp/>MAX_HIGHSCORE<sp/>10</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="gui_8h_1a9e32cf5ab494c238e3a5a8de90872fb4" refkind="member"><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GtkWidget<sp/>*<ref refid="gui_8h_1a9e32cf5ab494c238e3a5a8de90872fb4" kindref="member">grid</ref>;<sp/></highlight><highlight class="comment">//<sp/>grid</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GtkWidget<sp/>*pointsL;<sp/></highlight><highlight class="comment">//<sp/>gtk<sp/>label<sp/>for<sp/>points(&quot;Points:&quot;)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GtkWidget<sp/>*points;<sp/></highlight><highlight class="comment">//<sp/>points<sp/>count<sp/>field</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GtkWidget<sp/>*newButton;<sp/></highlight><highlight class="comment">//<sp/>newgame</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GtkWidget<sp/>*pauseButton;<sp/></highlight><highlight class="comment">//<sp/>pause</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GtkWidget<sp/>*saveButton;<sp/></highlight><highlight class="comment">//<sp/>save</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GtkWidget<sp/>*loadButton;<sp/></highlight><highlight class="comment">//<sp/>load</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GtkWidget<sp/>*hsButton;<sp/></highlight><highlight class="comment">//<sp/>highscore</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GtkWidget<sp/>*exitButton;<sp/></highlight><highlight class="comment">//<sp/>exit</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal">GtkButton<sp/>*boardButtons[<ref refid="gui_8h_1a241aeeb764887ae5e3de58b98f04b16d" kindref="member">WIDTH</ref>][<ref refid="gui_8h_1aed89bd71aee8be823e8a20ec4e093c1e" kindref="member">HEIGHT</ref>];<sp/></highlight><highlight class="comment">//<sp/>references<sp/>to<sp/>board<sp/>buttons</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal">GtkButton<sp/>*cubeButtons[4][4];<sp/></highlight><highlight class="comment">//<sp/>references<sp/>to<sp/>next<sp/>cube<sp/>buttons</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GtkWidget<sp/>*cubeGrid;<sp/></highlight><highlight class="comment">//<sp/>grid<sp/>containing<sp/>cube<sp/>buttons</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GtkWidget<sp/>*lossDialog;<sp/></highlight><highlight class="comment">//<sp/>loss<sp/>dialog</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GtkWidget<sp/>*highscoreDialog;<sp/></highlight><highlight class="comment">//<sp/>highscore<sp/>dialog</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GtkWidget<sp/>*window;<sp/></highlight><highlight class="comment">//<sp/>parent<sp/>window</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GtkWidget<sp/>*highscoreText;</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>GtkWidget<sp/>*highscoreTextView;</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="gui_8h_1a300da84ef6f6c26f76c676afabfc2f7e" refkind="member"><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*<ref refid="gui_8h_1a300da84ef6f6c26f76c676afabfc2f7e" kindref="member">highscoreFilePath</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;highscore&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54" refid="gui_8h_1a6b092a692fe8d5beadab38a3d001dc89" refkind="member"><highlight class="normal"><ref refid="structHighscoreItem" kindref="compound">HighscoreItem</ref><sp/><ref refid="gui_8h_1a6b092a692fe8d5beadab38a3d001dc89" kindref="member">highscoreBuffer</ref>[<ref refid="gui_8h_1a33174959bad92a505492f9b68838a793" kindref="member">MAX_HIGHSCORE</ref>];</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="59" refid="gui_8h_1a9ccf78a77f531d4146b08ffe89cff3ad" refkind="member"><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref><sp/><ref refid="gui_8h_1a9ccf78a77f531d4146b08ffe89cff3ad" kindref="member">highscoreCount</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="gui_8h_1abd1f8c83fcebf1f40bc3fec0f96fb2bb" kindref="member">initColors</ref>();</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="gui_8h_1ad6913f162342cab7274e792d45cde405" kindref="member">clearNextCube</ref>(GdkRGBA<sp/>col);</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="gui_8h_1a60d0b640fbe01b2af1bfdbdc9dfadd90" kindref="member">onPoints</ref>();</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="gui_8h_1a1336286e834bb73de84e7170ce497f01" kindref="member">onLoss</ref>();</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="gui_8h_1a4a5b8b98b00c79a0e7c08a8eab576617" kindref="member">insertHighscore</ref>(<ref refid="structHighscoreItem" kindref="compound">HighscoreItem</ref><sp/>item);</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="gui_8h_1abe3444d4037d305b70cc5c1554f7db46" kindref="member">createWindow</ref>();</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="gui_8h_1a13a43e6d814de94978c515cb084873b1" kindref="member">run</ref>();</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight><highlight class="comment">//<sp/>invisible<sp/>from<sp/>the<sp/>outside</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="comment">//<sp/>static<sp/>void<sp/>openHighScoreFile();</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="comment">//<sp/>static<sp/>void<sp/>onNew(GtkWidget<sp/>*widget,<sp/>gpointer<sp/>data);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="comment">//<sp/>static<sp/>void<sp/>onPause();</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="comment">//<sp/>static<sp/>void<sp/>onSave(GtkWidget<sp/>*widget,<sp/>gpointer<sp/>data);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="comment">//<sp/>static<sp/>void<sp/>onLoad(GtkWidget<sp/>*widget,<sp/>gpointer<sp/>data);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="comment">//<sp/>static<sp/>void<sp/>onHighScore(GtkWidget<sp/>*widget,<sp/>gpointer<sp/>data);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="comment">//<sp/>static<sp/>void<sp/>onExit(GtkWidget<sp/>*widget,<sp/>gpointer<sp/>data);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="comment">//<sp/>static<sp/>gint<sp/>keyboardCallback(GtkWidget<sp/>*widget,<sp/>GdkEventKey<sp/>*event,<sp/>gpointer<sp/>data);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="comment">//<sp/>static<sp/>void<sp/>onButtonClick();</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight></codeline>
+<codeline lineno="147"><highlight class="comment">//<sp/>static<sp/>void<sp/>initMenu();</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal"></highlight></codeline>
+<codeline lineno="152"><highlight class="comment">//<sp/>static<sp/>void<sp/>initBoardGUI();</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="src/gui/gui.h"/>
+  </compounddef>
+</doxygen>

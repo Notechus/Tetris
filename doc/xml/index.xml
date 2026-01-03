@@ -1,0 +1,332 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygenindex xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="index.xsd" version="1.8.12">
+  <compound refid="structBlock" kind="struct"><name>Block</name>
+    <member refid="structBlock_1aba49f91a6941b517df550fecf6faf48f" kind="variable"><name>type</name></member>
+    <member refid="structBlock_1a66ccd2c4a3aa7af88acc668e60644b94" kind="variable"><name>blocks</name></member>
+    <member refid="structBlock_1ab38f93e2e1271de55585ec2fef6f6246" kind="variable"><name>origin</name></member>
+  </compound>
+  <compound refid="structDate" kind="struct"><name>Date</name>
+    <member refid="structDate_1a8cd528c2b73e0989eb346975a82d752f" kind="variable"><name>day</name></member>
+    <member refid="structDate_1a9f0b3a4516a9261a5d612396e46e8cea" kind="variable"><name>month</name></member>
+    <member refid="structDate_1ad8443d2c3d65a732630783784cac6ecc" kind="variable"><name>year</name></member>
+  </compound>
+  <compound refid="uniondouble__bits" kind="union"><name>double_bits</name>
+    <member refid="uniondouble__bits_1af5190ee4f8f8d9adacd94bc19220ac70" kind="variable"><name>number</name></member>
+    <member refid="uniondouble__bits_1a50358eb6016847a639aaebb7cdb9ae2c" kind="variable"><name>mantisa</name></member>
+    <member refid="uniondouble__bits_1a0bff0b69c08f1d88d25c7e8e47c98e99" kind="variable"><name>exponent</name></member>
+    <member refid="uniondouble__bits_1a7557e00bb07776b4be80b0d13852fa6a" kind="variable"><name>sign</name></member>
+    <member refid="uniondouble__bits_1ae953241d76a5dee2e2203b8e5ff69435" kind="variable"><name>double_parts</name></member>
+  </compound>
+  <compound refid="structFile" kind="struct"><name>File</name>
+    <member refid="structFile_1a15d4c3c06e4879681baf0c887e7d909e" kind="variable"><name>opened_file</name></member>
+    <member refid="structFile_1a0b4b2326b5ea25a1e9ec30c6d20581f8" kind="variable"><name>byte_count</name></member>
+  </compound>
+  <compound refid="unionfloat__bits" kind="union"><name>float_bits</name>
+    <member refid="unionfloat__bits_1ab49afae98c4378f2250e472c5d4063d9" kind="variable"><name>number</name></member>
+    <member refid="unionfloat__bits_1a919379ff6f5fac0ec44761cb62b9e7fb" kind="variable"><name>mantisa</name></member>
+    <member refid="unionfloat__bits_1a59b830deac80f838d0371dbed7516a9c" kind="variable"><name>exponent</name></member>
+    <member refid="unionfloat__bits_1ad96f1c6d828b84fcaba0782b13a164f7" kind="variable"><name>sign</name></member>
+    <member refid="unionfloat__bits_1ace6318728a2c91d1b66b03fffdef14ff" kind="variable"><name>float_parts</name></member>
+  </compound>
+  <compound refid="structHighscoreItem" kind="struct"><name>HighscoreItem</name>
+    <member refid="structHighscoreItem_1a6f1eaa46d968272a3b82122b92074a7d" kind="variable"><name>name</name></member>
+    <member refid="structHighscoreItem_1a29a700e09a82398ccb0d209157394b58" kind="variable"><name>points</name></member>
+  </compound>
+  <compound refid="structPoint" kind="struct"><name>Point</name>
+    <member refid="structPoint_1a05dfe2dfbde813ad234b514f30e662f1" kind="variable"><name>x</name></member>
+    <member refid="structPoint_1a6101960c8d2d4e8ea1d32c9234bbeb8d" kind="variable"><name>y</name></member>
+  </compound>
+  <compound refid="structpos" kind="struct"><name>pos</name>
+    <member refid="structpos_1a220544c478f92063f728e3d60cfc0124" kind="variable"><name>x</name></member>
+    <member refid="structpos_1adca15b1c12d9554f6b766ac1db090c5e" kind="variable"><name>y</name></member>
+  </compound>
+  <compound refid="structSavedGame" kind="struct"><name>SavedGame</name>
+    <member refid="structSavedGame_1a25add929071ddda305241746089cbecb" kind="variable"><name>date</name></member>
+    <member refid="structSavedGame_1af3b9e6cda0e00dd2a12168fe67229976" kind="variable"><name>time</name></member>
+    <member refid="structSavedGame_1a469b65bc35a4c273b2762b9a7fe0bfda" kind="variable"><name>points</name></member>
+    <member refid="structSavedGame_1a744683a5dcdb5cfc4d4d68e54aa96d09" kind="variable"><name>board</name></member>
+    <member refid="structSavedGame_1ad130b7f7715814defac4a03e0fb9f651" kind="variable"><name>currentBlock</name></member>
+    <member refid="structSavedGame_1a3ae371fd6d0a86b5dc64385797d6e2dc" kind="variable"><name>nextBlock</name></member>
+  </compound>
+  <compound refid="structString" kind="struct"><name>String</name>
+    <member refid="structString_1a4ef86926a69ac02f96b026db57f7f293" kind="variable"><name>size</name></member>
+    <member refid="structString_1aa67bd9cb2892d7f566bad9308abe895f" kind="variable"><name>text</name></member>
+  </compound>
+  <compound refid="structTime" kind="struct"><name>Time</name>
+    <member refid="structTime_1a9db7f0200ff69379ec4f4a1e1de814b8" kind="variable"><name>hour</name></member>
+    <member refid="structTime_1a6fcbe13ce419d6c4b664eabe566d798d" kind="variable"><name>min</name></member>
+    <member refid="structTime_1ae3e6a26113acde0980e189ecbcc36569" kind="variable"><name>sec</name></member>
+  </compound>
+  <compound refid="filereader_8c" kind="file"><name>filereader.c</name>
+    <member refid="filereader_8c_1a214af996972bc4a0bcae3bfa798d29a5" kind="function"><name>openFile</name></member>
+    <member refid="filereader_8c_1ab7d2ea5927ef9680257d2a41b4fd2750" kind="function"><name>openTextFile</name></member>
+    <member refid="filereader_8c_1a620a7c7f2014015d78076fe99e3bf467" kind="function"><name>createTextFile</name></member>
+    <member refid="filereader_8c_1a44c223f791f46aa74d0f7e9ef3e57fa9" kind="function"><name>createFile</name></member>
+    <member refid="filereader_8c_1a8c8e9a9663a1d6f90b8466539a42b326" kind="function"><name>writeToFile</name></member>
+    <member refid="filereader_8c_1aef1fd1eb121feb05453801d3f80e76ab" kind="function"><name>readFromFile</name></member>
+    <member refid="filereader_8c_1a3ae22eaa5127b097bd189ac8d5450839" kind="function"><name>readTextFile</name></member>
+    <member refid="filereader_8c_1a4b5bfed5a2b4b960fef192376f4652a5" kind="function"><name>writeTextFile</name></member>
+    <member refid="filereader_8c_1a75bbec7ce2b443ff6a4c6eb289589d22" kind="function"><name>compareTime</name></member>
+    <member refid="filereader_8c_1a117465cd65fbc51342df7bc749826e39" kind="function"><name>compareDate</name></member>
+    <member refid="filereader_8c_1a8412fc1aff24d965d0b1ea4e646c2ccd" kind="function"><name>closeFile</name></member>
+  </compound>
+  <compound refid="filereader_8h" kind="file"><name>filereader.h</name>
+    <member refid="filereader_8h_1a33174959bad92a505492f9b68838a793" kind="define"><name>MAX_HIGHSCORE</name></member>
+    <member refid="filereader_8h_1a214af996972bc4a0bcae3bfa798d29a5" kind="function"><name>openFile</name></member>
+    <member refid="filereader_8h_1ab7d2ea5927ef9680257d2a41b4fd2750" kind="function"><name>openTextFile</name></member>
+    <member refid="filereader_8h_1a620a7c7f2014015d78076fe99e3bf467" kind="function"><name>createTextFile</name></member>
+    <member refid="filereader_8h_1a44c223f791f46aa74d0f7e9ef3e57fa9" kind="function"><name>createFile</name></member>
+    <member refid="filereader_8h_1a8c8e9a9663a1d6f90b8466539a42b326" kind="function"><name>writeToFile</name></member>
+    <member refid="filereader_8h_1aef1fd1eb121feb05453801d3f80e76ab" kind="function"><name>readFromFile</name></member>
+    <member refid="filereader_8h_1a3ae22eaa5127b097bd189ac8d5450839" kind="function"><name>readTextFile</name></member>
+    <member refid="filereader_8h_1a4b5bfed5a2b4b960fef192376f4652a5" kind="function"><name>writeTextFile</name></member>
+    <member refid="filereader_8h_1a75bbec7ce2b443ff6a4c6eb289589d22" kind="function"><name>compareTime</name></member>
+    <member refid="filereader_8h_1a117465cd65fbc51342df7bc749826e39" kind="function"><name>compareDate</name></member>
+    <member refid="filereader_8h_1a8412fc1aff24d965d0b1ea4e646c2ccd" kind="function"><name>closeFile</name></member>
+  </compound>
+  <compound refid="gui_8c" kind="file"><name>gui.c</name>
+    <member refid="gui_8c_1ac0e9491ee84db232c727829159c91f58" kind="function"><name>openHighScoreFile</name></member>
+    <member refid="gui_8c_1ab5599e7a37d5573e113b04f59d25ec58" kind="function"><name>saveHighScoreFile</name></member>
+    <member refid="gui_8c_1ac527e721b4f56647a3ebbbe15f3faa47" kind="function"><name>qsort_compare</name></member>
+    <member refid="gui_8c_1ad6913f162342cab7274e792d45cde405" kind="function"><name>clearNextCube</name></member>
+    <member refid="gui_8c_1a60d0b640fbe01b2af1bfdbdc9dfadd90" kind="function"><name>onPoints</name></member>
+    <member refid="gui_8c_1a34bc59976c2eae9826cc5854264313ad" kind="function"><name>onNew</name></member>
+    <member refid="gui_8c_1a166275902d946308c61185207037bc82" kind="function"><name>onPause</name></member>
+    <member refid="gui_8c_1ac25ffd4a4542db7b81a82f8e7f8fa7b5" kind="function"><name>onSave</name></member>
+    <member refid="gui_8c_1aa713cefcb03e0f7ea4904d51bd163a54" kind="function"><name>onLoad</name></member>
+    <member refid="gui_8c_1afba5890910a182bd3f573879868e70ce" kind="function"><name>onHighScore</name></member>
+    <member refid="gui_8c_1a3f35e61158e7d263a6d0a54c423c3def" kind="function"><name>onExit</name></member>
+    <member refid="gui_8c_1a4035fb7468175b50b3cb09f36ef4f599" kind="function"><name>keyboardCallback</name></member>
+    <member refid="gui_8c_1a3d5b96b013bb24bdd48976d784f7f669" kind="function"><name>onButtonClick</name></member>
+    <member refid="gui_8c_1a7031dde20d0b47c2b60fb4832cf1590d" kind="function"><name>initMenu</name></member>
+    <member refid="gui_8c_1a401352182185d30ce907e980eaba4e1c" kind="function"><name>initBoardGUI</name></member>
+    <member refid="gui_8c_1a4a5b8b98b00c79a0e7c08a8eab576617" kind="function"><name>insertHighscore</name></member>
+    <member refid="gui_8c_1a1336286e834bb73de84e7170ce497f01" kind="function"><name>onLoss</name></member>
+    <member refid="gui_8c_1abe3444d4037d305b70cc5c1554f7db46" kind="function"><name>createWindow</name></member>
+    <member refid="gui_8c_1a13a43e6d814de94978c515cb084873b1" kind="function"><name>run</name></member>
+  </compound>
+  <compound refid="gui_8h" kind="file"><name>gui.h</name>
+    <member refid="gui_8h_1a061c11e9c85dc36a5266c2d9cc88c089" kind="define"><name>GUI_H_INCLUDED</name></member>
+    <member refid="gui_8h_1a241aeeb764887ae5e3de58b98f04b16d" kind="define"><name>WIDTH</name></member>
+    <member refid="gui_8h_1aed89bd71aee8be823e8a20ec4e093c1e" kind="define"><name>HEIGHT</name></member>
+    <member refid="gui_8h_1a33174959bad92a505492f9b68838a793" kind="define"><name>MAX_HIGHSCORE</name></member>
+    <member refid="gui_8h_1a9e32cf5ab494c238e3a5a8de90872fb4" kind="variable"><name>grid</name></member>
+    <member refid="gui_8h_1af87d3d65938855eeaf72fff30853d452" kind="variable"><name>pointsL</name></member>
+    <member refid="gui_8h_1a93f3bb30661c226877026963cc059fe9" kind="variable"><name>points</name></member>
+    <member refid="gui_8h_1aa521485815711836a91a0eae74415980" kind="variable"><name>newButton</name></member>
+    <member refid="gui_8h_1a119f809cb832f3e370c60c75d766e473" kind="variable"><name>pauseButton</name></member>
+    <member refid="gui_8h_1a87897bd6a191d9c3f411545a0d7c5b3f" kind="variable"><name>saveButton</name></member>
+    <member refid="gui_8h_1a7f57e8bc83ac6406168337d8d7af77ea" kind="variable"><name>loadButton</name></member>
+    <member refid="gui_8h_1adee80f9bc70513963f709c8248ed5290" kind="variable"><name>hsButton</name></member>
+    <member refid="gui_8h_1a773f135c2086e59f21f24c227e359215" kind="variable"><name>exitButton</name></member>
+    <member refid="gui_8h_1aa5d1a2730ba1af06554fad64d448208b" kind="variable"><name>boardButtons</name></member>
+    <member refid="gui_8h_1a37e931d35382bbd99812c629786dce70" kind="variable"><name>cubeButtons</name></member>
+    <member refid="gui_8h_1a68f63cfb7c031af2bebf3b7b7fd6fde2" kind="variable"><name>cubeGrid</name></member>
+    <member refid="gui_8h_1aad203631656341219464da8a4c4d81f4" kind="variable"><name>lossDialog</name></member>
+    <member refid="gui_8h_1afad5237cf9302c7715ab8af867a74238" kind="variable"><name>highscoreDialog</name></member>
+    <member refid="gui_8h_1a3d346c08cf2d67c388caabffb412b293" kind="variable"><name>window</name></member>
+    <member refid="gui_8h_1ae14b1fe16ddbbc58142591a543c40f66" kind="variable"><name>highscoreText</name></member>
+    <member refid="gui_8h_1abe0de04b0c94fe5f3a90d3a9648f853a" kind="variable"><name>highscoreTextView</name></member>
+    <member refid="gui_8h_1a300da84ef6f6c26f76c676afabfc2f7e" kind="variable"><name>highscoreFilePath</name></member>
+    <member refid="gui_8h_1a6b092a692fe8d5beadab38a3d001dc89" kind="variable"><name>highscoreBuffer</name></member>
+    <member refid="gui_8h_1a9ccf78a77f531d4146b08ffe89cff3ad" kind="variable"><name>highscoreCount</name></member>
+    <member refid="gui_8h_1abd1f8c83fcebf1f40bc3fec0f96fb2bb" kind="function"><name>initColors</name></member>
+    <member refid="gui_8h_1ad6913f162342cab7274e792d45cde405" kind="function"><name>clearNextCube</name></member>
+    <member refid="gui_8h_1a60d0b640fbe01b2af1bfdbdc9dfadd90" kind="function"><name>onPoints</name></member>
+    <member refid="gui_8h_1a1336286e834bb73de84e7170ce497f01" kind="function"><name>onLoss</name></member>
+    <member refid="gui_8h_1a4a5b8b98b00c79a0e7c08a8eab576617" kind="function"><name>insertHighscore</name></member>
+    <member refid="gui_8h_1abe3444d4037d305b70cc5c1554f7db46" kind="function"><name>createWindow</name></member>
+    <member refid="gui_8h_1a13a43e6d814de94978c515cb084873b1" kind="function"><name>run</name></member>
+  </compound>
+  <compound refid="main_8c" kind="file"><name>main.c</name>
+    <member refid="main_8c_1a0ddf1224851353fc92bfbff6f499fa97" kind="function"><name>main</name></member>
+  </compound>
+  <compound refid="tetris_8c" kind="file"><name>tetris.c</name>
+    <member refid="tetris_8c_1a253e4084dac069265a8ddf2b22e8e496" kind="function"><name>randInRange</name></member>
+    <member refid="tetris_8c_1a422abda39c3f4675dd68d57cdc2f213b" kind="function"><name>spawnBlock</name></member>
+    <member refid="tetris_8c_1abd1f8c83fcebf1f40bc3fec0f96fb2bb" kind="function"><name>initColors</name></member>
+    <member refid="tetris_8c_1acf15165e08940e0b050e6c739de8d349" kind="function"><name>initBoard</name></member>
+    <member refid="tetris_8c_1af95485b4ab4f189c0995b98de7c708a0" kind="function"><name>getPixColor</name></member>
+    <member refid="tetris_8c_1a152dc616de78994a45ef436f72a5ced6" kind="function"><name>getState</name></member>
+    <member refid="tetris_8c_1aacfa1f31a0db92ef443007827e45e6a3" kind="function"><name>setState</name></member>
+    <member refid="tetris_8c_1aa573b7f128c3b0634795505b4ee8cfe8" kind="function"><name>getPlayerPoints</name></member>
+    <member refid="tetris_8c_1a5d48a988faf9a47aa93bf033b388c997" kind="function"><name>getCurrentBlock</name></member>
+    <member refid="tetris_8c_1a79a79db1369e93edfe09ab26bffcd91e" kind="function"><name>getNextBlock</name></member>
+    <member refid="tetris_8c_1a66c7477717ba251438227cb80c9e42f7" kind="function"><name>saveGame</name></member>
+    <member refid="tetris_8c_1a5c5810539a53919d65e4d1558fd5e9e3" kind="function"><name>loadGame</name></member>
+    <member refid="tetris_8c_1a4db8e56233225eef55c2b3f175e5a7fe" kind="function"><name>moveDownARow</name></member>
+    <member refid="tetris_8c_1a149845a2b635d1e37b5e07df0b06b27d" kind="function"><name>isNotEmpty</name></member>
+    <member refid="tetris_8c_1ac7e57e98ff9731fc1e44be4537d188cf" kind="function"><name>checkForClear</name></member>
+    <member refid="tetris_8c_1aaf0c4f04fa3b89f6b0f53d0c589e5025" kind="function"><name>updateBottom</name></member>
+    <member refid="tetris_8c_1a5d5c83036440965814d74a92aa99d270" kind="function"><name>drawBoardN</name></member>
+    <member refid="tetris_8c_1a7eeed9023d47dc3a506d3a62b4c31493" kind="function"><name>drawCurrentBlock</name></member>
+    <member refid="tetris_8c_1ac834eb9d61668a7748814487da70bea5" kind="function"><name>drawNextBlock</name></member>
+    <member refid="tetris_8c_1aaf852a7c203337ecf292d20208ca5c02" kind="function"><name>eraseCurrentBlock</name></member>
+    <member refid="tetris_8c_1a2af592e9a8052e48773c6ebf891390bd" kind="function"><name>updateBoard</name></member>
+    <member refid="tetris_8c_1affe8542db8012966464db5d2a4801074" kind="function"><name>generateNext</name></member>
+    <member refid="tetris_8c_1a46e9e584cdd53dcfc5c6e2167c3e8ace" kind="function"><name>isInside</name></member>
+    <member refid="tetris_8c_1aa71a173090ff5f03819d73de8c56525e" kind="function"><name>validatePosition</name></member>
+    <member refid="tetris_8c_1a07f4335a36f12ba3db49dd51b94be01f" kind="function"><name>validateBottom</name></member>
+    <member refid="tetris_8c_1a6cd280f004ea7011687b81c44196d4af" kind="function"><name>moveBlock</name></member>
+    <member refid="tetris_8c_1a40b97098a57831b97f71a6457db24eb9" kind="function"><name>canRotate</name></member>
+    <member refid="tetris_8c_1a6a53493b838fa8f260277f2c0817afe1" kind="function"><name>rotateBlock</name></member>
+    <member refid="tetris_8c_1a486267210dfc8118e23e6b1bc6090286" kind="function"><name>moveDown</name></member>
+    <member refid="tetris_8c_1ae3fcb6ab83836a82d8ab58a853667cba" kind="function"><name>gameLoop</name></member>
+  </compound>
+  <compound refid="tetris_8h" kind="file"><name>tetris.h</name>
+    <member refid="tetris_8h_1a41d28a632f28ed8554e5b9c0a564bba3" kind="define"><name>TETRIS_H_INCLUDED</name></member>
+    <member refid="tetris_8h_1a1cd139e8d1f7ae83f54c8d477313d8ea" kind="define"><name>BOARD_WIDTH</name></member>
+    <member refid="tetris_8h_1a94ed08e31d2f3a38d35f0cb89c762f04" kind="define"><name>BOARD_HEIGHT</name></member>
+    <member refid="tetris_8h_1a150739ee522f62443fd68c6d8f94b0b9" kind="define"><name>POINTS_FOR_LINE</name></member>
+    <member refid="tetris_8h_1a2f9348309e17425567faa0c2795255c3" kind="define"><name>BONUS_POINTS</name></member>
+    <member refid="tetris_8h_1aeab1aec6a533c4a44f5697d0b7079188" kind="define"><name>LEVEL_COUNT</name></member>
+    <member refid="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1" kind="enum"><name>x</name></member>
+    <member refid="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1a2f0d18fc0d0fa4a6cd92dc328501874d" kind="enumvalue"><name>EMPTY</name></member>
+    <member refid="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1abe24db6adb3493d9d5b6b97a7194ec83" kind="enumvalue"><name>ICOLOR</name></member>
+    <member refid="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1a5d5c118566bfcff7cecc3bdc9a70d8bb" kind="enumvalue"><name>JCOLOR</name></member>
+    <member refid="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1a880104cbf0b667758b90a58b737d2cd5" kind="enumvalue"><name>LCOLOR</name></member>
+    <member refid="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1a61d3adfd12257b4d053e0620721bd3d6" kind="enumvalue"><name>OCOLOR</name></member>
+    <member refid="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1a488833a7828c5c916569e9ec8b24e8f7" kind="enumvalue"><name>TCOLOR</name></member>
+    <member refid="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1adeeaf5131f92907b1cbabd338fbab259" kind="enumvalue"><name>SCOLOR</name></member>
+    <member refid="tetris_8h_1a9336ebf25087d91c818ee6e9ec29f8c1a283144ebd6cb8c44b96c9adc0032f005" kind="enumvalue"><name>ZCOLOR</name></member>
+    <member refid="tetris_8h_1a5b7f6bd82860f8d734419c9789adaf31" kind="variable"><name>IfigureColor</name></member>
+    <member refid="tetris_8h_1a60eb6af813ce8cacf13c0f9dcd293b69" kind="variable"><name>JfigureColor</name></member>
+    <member refid="tetris_8h_1a704dccfc4aea11b5d79945ede00ea473" kind="variable"><name>LfigureColor</name></member>
+    <member refid="tetris_8h_1a16ef0393eb5a0daf9269cb026517faa8" kind="variable"><name>TfigureColor</name></member>
+    <member refid="tetris_8h_1ad06942c31970303db0600df6b7fce45e" kind="variable"><name>OfigureColor</name></member>
+    <member refid="tetris_8h_1a5df3216ebc6c2c88a6d9ace5d82f1fb4" kind="variable"><name>ZfigureColor</name></member>
+    <member refid="tetris_8h_1a0bf162c86d63ce5cb3e8ef2755f5cf45" kind="variable"><name>SfigureColor</name></member>
+    <member refid="tetris_8h_1abbc9b94aea6be24e044ca89898c6cc81" kind="variable"><name>blankColor</name></member>
+    <member refid="tetris_8h_1ad71bdcb6985892927822653f496764a5" kind="variable"><name>board</name></member>
+    <member refid="tetris_8h_1af6c751d23bc78dcac27faaa5b44c0a45" kind="variable"><name>playerPoints</name></member>
+    <member refid="tetris_8h_1a0de26b72f4bd6b3ef3d1e0a36eb3323a" kind="variable"><name>clearedLineCount</name></member>
+    <member refid="tetris_8h_1a7ab8a967b935304866633b4ce8a711a2" kind="variable"><name>gameState</name></member>
+    <member refid="tetris_8h_1aac745801f72bdf3a370487d72417e184" kind="variable"><name>timer</name></member>
+    <member refid="tetris_8h_1a04fd9113543ec724eb788dc79a73a395" kind="variable"><name>gameSpeeds</name></member>
+    <member refid="tetris_8h_1a7ff7b3572008fdc1fc47c7e845f47b83" kind="variable"><name>currentLevel</name></member>
+    <member refid="tetris_8h_1aa4fc486172e3d8183005045ec38420ce" kind="variable"><name>currentBlock</name></member>
+    <member refid="tetris_8h_1a19873bdb46fc3b9ecce61278088ba215" kind="variable"><name>nextBlock</name></member>
+    <member refid="tetris_8h_1acf15165e08940e0b050e6c739de8d349" kind="function"><name>initBoard</name></member>
+    <member refid="tetris_8h_1a340bab918bc83959c1c890ad3edccc78" kind="function"><name>getField</name></member>
+    <member refid="tetris_8h_1a253e4084dac069265a8ddf2b22e8e496" kind="function"><name>randInRange</name></member>
+    <member refid="tetris_8h_1ab61ab40fbf6a0a04ab1d21caa0a5c181" kind="function"><name>setField</name></member>
+    <member refid="tetris_8h_1a152dc616de78994a45ef436f72a5ced6" kind="function"><name>getState</name></member>
+    <member refid="tetris_8h_1aacfa1f31a0db92ef443007827e45e6a3" kind="function"><name>setState</name></member>
+    <member refid="tetris_8h_1aa573b7f128c3b0634795505b4ee8cfe8" kind="function"><name>getPlayerPoints</name></member>
+    <member refid="tetris_8h_1a5d48a988faf9a47aa93bf033b388c997" kind="function"><name>getCurrentBlock</name></member>
+    <member refid="tetris_8h_1a79a79db1369e93edfe09ab26bffcd91e" kind="function"><name>getNextBlock</name></member>
+    <member refid="tetris_8h_1a66c7477717ba251438227cb80c9e42f7" kind="function"><name>saveGame</name></member>
+    <member refid="tetris_8h_1a5c5810539a53919d65e4d1558fd5e9e3" kind="function"><name>loadGame</name></member>
+    <member refid="tetris_8h_1a6cd280f004ea7011687b81c44196d4af" kind="function"><name>moveBlock</name></member>
+    <member refid="tetris_8h_1a6a53493b838fa8f260277f2c0817afe1" kind="function"><name>rotateBlock</name></member>
+    <member refid="tetris_8h_1affe8542db8012966464db5d2a4801074" kind="function"><name>generateNext</name></member>
+    <member refid="tetris_8h_1aa71a173090ff5f03819d73de8c56525e" kind="function"><name>validatePosition</name></member>
+    <member refid="tetris_8h_1a07f4335a36f12ba3db49dd51b94be01f" kind="function"><name>validateBottom</name></member>
+    <member refid="tetris_8h_1a5d5c83036440965814d74a92aa99d270" kind="function"><name>drawBoardN</name></member>
+    <member refid="tetris_8h_1a7eeed9023d47dc3a506d3a62b4c31493" kind="function"><name>drawCurrentBlock</name></member>
+    <member refid="tetris_8h_1ac834eb9d61668a7748814487da70bea5" kind="function"><name>drawNextBlock</name></member>
+    <member refid="tetris_8h_1aaf852a7c203337ecf292d20208ca5c02" kind="function"><name>eraseCurrentBlock</name></member>
+    <member refid="tetris_8h_1ae3fcb6ab83836a82d8ab58a853667cba" kind="function"><name>gameLoop</name></member>
+  </compound>
+  <compound refid="notche_8h" kind="file"><name>notche.h</name>
+    <member refid="notche_8h_1ad755d5ecf6fb4c8da5be431cb44782e2" kind="define"><name>SAVEGAME_SIZE</name></member>
+  </compound>
+  <compound refid="serializationreader_8c" kind="file"><name>serializationreader.c</name>
+    <member refid="serializationreader_8c_1a52de02166504602ef6223fa14fecc58c" kind="function"><name>readByte</name></member>
+    <member refid="serializationreader_8c_1aab87ff0f9e87372f2cc8bd1281d1a9a2" kind="function"><name>readShort</name></member>
+    <member refid="serializationreader_8c_1a6da2371ad6f6d46e03a9c284ce4ec5f3" kind="function"><name>readInt</name></member>
+    <member refid="serializationreader_8c_1ad778cb1725ac2f7c6b8721a20f073a1e" kind="function"><name>readLong</name></member>
+    <member refid="serializationreader_8c_1a08fbd97968608b3313f585bd882018c9" kind="function"><name>readFloat</name></member>
+    <member refid="serializationreader_8c_1a8370a43cb6977e636b0646fe07ed8cd4" kind="function"><name>readDouble</name></member>
+    <member refid="serializationreader_8c_1a837369cb601ecd4f546fa544f09547d4" kind="function"><name>readChar</name></member>
+    <member refid="serializationreader_8c_1a0d3d978b013d92f05bcc5a055fa81734" kind="function"><name>readString</name></member>
+    <member refid="serializationreader_8c_1a6405ed147e46b4949448e5944dc6f3f6" kind="function"><name>readDate</name></member>
+    <member refid="serializationreader_8c_1adbc7c5ac2384c63b2bcd24685c05fb1d" kind="function"><name>readTime</name></member>
+    <member refid="serializationreader_8c_1a82f58a3bb27dc067b77e5a77491fc22f" kind="function"><name>readPos</name></member>
+    <member refid="serializationreader_8c_1af2c3c8fe29ec6128093697ee4cbcf3a9" kind="function"><name>readBlock</name></member>
+    <member refid="serializationreader_8c_1ae2c765827f2e8da16bc46472d6066797" kind="function"><name>readSavedGame</name></member>
+  </compound>
+  <compound refid="serializationreader_8h" kind="file"><name>serializationreader.h</name>
+    <member refid="serializationreader_8h_1a1c6d5de492ac61ad29aec7aa9a436bbf" kind="define"><name>VERSION</name></member>
+    <member refid="serializationreader_8h_1a52de02166504602ef6223fa14fecc58c" kind="function"><name>readByte</name></member>
+    <member refid="serializationreader_8h_1aab87ff0f9e87372f2cc8bd1281d1a9a2" kind="function"><name>readShort</name></member>
+    <member refid="serializationreader_8h_1a6da2371ad6f6d46e03a9c284ce4ec5f3" kind="function"><name>readInt</name></member>
+    <member refid="serializationreader_8h_1ad778cb1725ac2f7c6b8721a20f073a1e" kind="function"><name>readLong</name></member>
+    <member refid="serializationreader_8h_1a08fbd97968608b3313f585bd882018c9" kind="function"><name>readFloat</name></member>
+    <member refid="serializationreader_8h_1a8370a43cb6977e636b0646fe07ed8cd4" kind="function"><name>readDouble</name></member>
+    <member refid="serializationreader_8h_1a837369cb601ecd4f546fa544f09547d4" kind="function"><name>readChar</name></member>
+    <member refid="serializationreader_8h_1a0d3d978b013d92f05bcc5a055fa81734" kind="function"><name>readString</name></member>
+    <member refid="serializationreader_8h_1a6405ed147e46b4949448e5944dc6f3f6" kind="function"><name>readDate</name></member>
+    <member refid="serializationreader_8h_1adbc7c5ac2384c63b2bcd24685c05fb1d" kind="function"><name>readTime</name></member>
+    <member refid="serializationreader_8h_1af2c3c8fe29ec6128093697ee4cbcf3a9" kind="function"><name>readBlock</name></member>
+    <member refid="serializationreader_8h_1ae2c765827f2e8da16bc46472d6066797" kind="function"><name>readSavedGame</name></member>
+  </compound>
+  <compound refid="serializationwriter_8c" kind="file"><name>serializationwriter.c</name>
+    <member refid="serializationwriter_8c_1a517339e5a788fecdfd8e6c18e5e6cb26" kind="function"><name>writeByte</name></member>
+    <member refid="serializationwriter_8c_1a9c7c88b9e2534aaed06f03ca134882e1" kind="function"><name>writeShort</name></member>
+    <member refid="serializationwriter_8c_1a127928c4779a55698bfc5fd7cec99c16" kind="function"><name>writeInt</name></member>
+    <member refid="serializationwriter_8c_1ad9cec0a07d738895e43cdf6c8f75e41e" kind="function"><name>writeLong</name></member>
+    <member refid="serializationwriter_8c_1acbf368235e3bf90e3fd02872e48e7871" kind="function"><name>writeFloat</name></member>
+    <member refid="serializationwriter_8c_1aafee3b1eb91e89f5e298952dae3dde92" kind="function"><name>writeDouble</name></member>
+    <member refid="serializationwriter_8c_1a3a32cded17cb7d22065ebb3c83561f5c" kind="function"><name>writeChar</name></member>
+    <member refid="serializationwriter_8c_1a712d084b4344121c6b9c2162c6aa9613" kind="function"><name>writeString</name></member>
+    <member refid="serializationwriter_8c_1a81dbdfe5297f528c4ca15a9f1c9d682a" kind="function"><name>writePos</name></member>
+    <member refid="serializationwriter_8c_1a428985efac6086ec63c67d13731c4792" kind="function"><name>writeBlock</name></member>
+    <member refid="serializationwriter_8c_1a3c3797a35627e960eb9181c4f6092a69" kind="function"><name>writeDate</name></member>
+    <member refid="serializationwriter_8c_1a7c69327bb7a9b4c4e973cc453b430d67" kind="function"><name>writeTime</name></member>
+    <member refid="serializationwriter_8c_1a6b512eb1f2c24ce96e58bd5bd9fe1e5f" kind="function"><name>writeSave</name></member>
+  </compound>
+  <compound refid="serializationwriter_8h" kind="file"><name>serializationwriter.h</name>
+    <member refid="serializationwriter_8h_1a1c6d5de492ac61ad29aec7aa9a436bbf" kind="define"><name>VERSION</name></member>
+    <member refid="serializationwriter_8h_1a517339e5a788fecdfd8e6c18e5e6cb26" kind="function"><name>writeByte</name></member>
+    <member refid="serializationwriter_8h_1a9c7c88b9e2534aaed06f03ca134882e1" kind="function"><name>writeShort</name></member>
+    <member refid="serializationwriter_8h_1a127928c4779a55698bfc5fd7cec99c16" kind="function"><name>writeInt</name></member>
+    <member refid="serializationwriter_8h_1ad9cec0a07d738895e43cdf6c8f75e41e" kind="function"><name>writeLong</name></member>
+    <member refid="serializationwriter_8h_1acbf368235e3bf90e3fd02872e48e7871" kind="function"><name>writeFloat</name></member>
+    <member refid="serializationwriter_8h_1aafee3b1eb91e89f5e298952dae3dde92" kind="function"><name>writeDouble</name></member>
+    <member refid="serializationwriter_8h_1a3a32cded17cb7d22065ebb3c83561f5c" kind="function"><name>writeChar</name></member>
+    <member refid="serializationwriter_8h_1a712d084b4344121c6b9c2162c6aa9613" kind="function"><name>writeString</name></member>
+    <member refid="serializationwriter_8h_1a428985efac6086ec63c67d13731c4792" kind="function"><name>writeBlock</name></member>
+    <member refid="serializationwriter_8h_1a3c3797a35627e960eb9181c4f6092a69" kind="function"><name>writeDate</name></member>
+    <member refid="serializationwriter_8h_1a7c69327bb7a9b4c4e973cc453b430d67" kind="function"><name>writeTime</name></member>
+    <member refid="serializationwriter_8h_1a6b512eb1f2c24ce96e58bd5bd9fe1e5f" kind="function"><name>writeSave</name></member>
+  </compound>
+  <compound refid="serializer_8h" kind="file"><name>serializer.h</name>
+  </compound>
+  <compound refid="types_8h" kind="file"><name>types.h</name>
+    <member refid="types_8h_1af9f9ce852c38e0821e1222e17a4dc68f" kind="enum"><name>FigureType</name></member>
+    <member refid="types_8h_1af9f9ce852c38e0821e1222e17a4dc68fa689cc535161abbe148ef19df8cfe7ebb" kind="enumvalue"><name>IFigureE</name></member>
+    <member refid="types_8h_1af9f9ce852c38e0821e1222e17a4dc68faf892b96f907a109293b00638f2eaa44a" kind="enumvalue"><name>JFigureE</name></member>
+    <member refid="types_8h_1af9f9ce852c38e0821e1222e17a4dc68fa3b62c340efe0f62806a57e60feb08ba5" kind="enumvalue"><name>LFigureE</name></member>
+    <member refid="types_8h_1af9f9ce852c38e0821e1222e17a4dc68fabc83a4db8ad46eea7141b9aa73e95c10" kind="enumvalue"><name>OFigureE</name></member>
+    <member refid="types_8h_1af9f9ce852c38e0821e1222e17a4dc68fa109a6bcf60025de848bb9ec6fce1e34f" kind="enumvalue"><name>TFigureE</name></member>
+    <member refid="types_8h_1af9f9ce852c38e0821e1222e17a4dc68fa9f7b4745b28d4fa43dc5fa4b8400bbf3" kind="enumvalue"><name>SFigureE</name></member>
+    <member refid="types_8h_1af9f9ce852c38e0821e1222e17a4dc68faf197b2b2277e1461831bd65150c4b0c3" kind="enumvalue"><name>ZFigureE</name></member>
+    <member refid="types_8h_1a5d74787dedbc4e11c1ab15bf487e61f8" kind="enum"><name>State</name></member>
+    <member refid="types_8h_1a5d74787dedbc4e11c1ab15bf487e61f8a0352906d1ea1dfcd663c918f3a86755b" kind="enumvalue"><name>PLAY</name></member>
+    <member refid="types_8h_1a5d74787dedbc4e11c1ab15bf487e61f8a56b36d0d0bb01b339cf1041adc08e262" kind="enumvalue"><name>PAUSE</name></member>
+    <member refid="types_8h_1a5d74787dedbc4e11c1ab15bf487e61f8a5300ace057d3da135a1917854e61f83f" kind="enumvalue"><name>LOSS</name></member>
+    <member refid="types_8h_1a5d74787dedbc4e11c1ab15bf487e61f8ac157bdf0b85a40d2619cbc8bc1ae5fe2" kind="enumvalue"><name>NONE</name></member>
+    <member refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kind="typedef"><name>byte</name></member>
+    <member refid="types_8h_1a675fb2d2cfca20533cd959ec08ed9c7b" kind="typedef"><name>Short</name></member>
+    <member refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kind="typedef"><name>Int</name></member>
+    <member refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" kind="typedef"><name>Long</name></member>
+    <member refid="types_8h_1ae5207d95e62674a9314b505238ef1847" kind="typedef"><name>UShort</name></member>
+    <member refid="types_8h_1a11c112f01a7ad8f767fd48bc916463a3" kind="typedef"><name>UInt</name></member>
+    <member refid="types_8h_1ad0d80066f97c13dc3cbebba457865448" kind="typedef"><name>ULong</name></member>
+  </compound>
+  <compound refid="dir_f17c642dae9e225ab953fe9c6da2e34a" kind="dir"><name>src/file</name>
+  </compound>
+  <compound refid="dir_99d0482cf009f9d97a0877749b817f19" kind="dir"><name>src/gui</name>
+  </compound>
+  <compound refid="dir_5dd65160827af56e6353642206b80129" kind="dir"><name>src/model</name>
+  </compound>
+  <compound refid="dir_f04612bd78c7ec8b54360954f711326e" kind="dir"><name>src/serializer</name>
+  </compound>
+  <compound refid="dir_68267d1309a1af8e8297ef4c3efbcdba" kind="dir"><name>src</name>
+  </compound>
+  <compound refid="dir_372c2b9db8884546e49e64b9093f9351" kind="dir"><name>src/type</name>
+  </compound>
+  <compound refid="indexpage" kind="page"><name>index</name>
+  </compound>
+</doxygenindex>

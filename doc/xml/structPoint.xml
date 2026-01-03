@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="structPoint" kind="struct" language="C++" prot="public">
+    <compoundname>Point</compoundname>
+    <includes refid="types_8h" local="no">types.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structPoint_1a05dfe2dfbde813ad234b514f30e662f1" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float Point::x</definition>
+        <argsstring></argsstring>
+        <name>x</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="104" column="1" bodyfile="src/type/types.h" bodystart="104" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structPoint_1a6101960c8d2d4e8ea1d32c9234bbeb8d" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float Point::y</definition>
+        <argsstring></argsstring>
+        <name>y</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/type/types.h" line="105" column="1" bodyfile="src/type/types.h" bodystart="105" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+<para>Cartesian point structure. </para>    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/type/types.h" line="102" column="1" bodyfile="src/type/types.h" bodystart="101" bodyend="106"/>
+    <listofallmembers>
+      <member refid="structPoint_1a05dfe2dfbde813ad234b514f30e662f1" prot="public" virt="non-virtual"><scope>Point</scope><name>x</name></member>
+      <member refid="structPoint_1a6101960c8d2d4e8ea1d32c9234bbeb8d" prot="public" virt="non-virtual"><scope>Point</scope><name>y</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

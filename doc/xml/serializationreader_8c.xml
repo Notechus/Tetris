@@ -1,0 +1,647 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.12">
+  <compounddef id="serializationreader_8c" kind="file" language="C++">
+    <compoundname>serializationreader.c</compoundname>
+    <includes refid="serializationreader_8h" local="yes">serializationreader.h</includes>
+    <includes refid="types_8h" local="yes">../type/types.h</includes>
+    <incdepgraph>
+      <node id="143">
+        <label>sys/stat.h</label>
+      </node>
+      <node id="139">
+        <label>serializer/serializer.h</label>
+        <link refid="serializer_8h"/>
+        <childnode refid="131" relation="include">
+        </childnode>
+        <childnode refid="140" relation="include">
+        </childnode>
+      </node>
+      <node id="132">
+        <label>../notche.h</label>
+        <link refid="notche_8h_source"/>
+        <childnode refid="133" relation="include">
+        </childnode>
+        <childnode refid="139" relation="include">
+        </childnode>
+        <childnode refid="134" relation="include">
+        </childnode>
+        <childnode refid="141" relation="include">
+        </childnode>
+      </node>
+      <node id="134">
+        <label>../type/types.h</label>
+        <link refid="types_8h"/>
+        <childnode refid="135" relation="include">
+        </childnode>
+        <childnode refid="136" relation="include">
+        </childnode>
+      </node>
+      <node id="138">
+        <label>stdlib.h</label>
+      </node>
+      <node id="130">
+        <label>src/serializer/serializationreader.c</label>
+        <link refid="serializationreader.c"/>
+        <childnode refid="131" relation="include">
+        </childnode>
+        <childnode refid="134" relation="include">
+        </childnode>
+      </node>
+      <node id="131">
+        <label>serializationreader.h</label>
+        <link refid="serializationreader_8h"/>
+        <childnode refid="132" relation="include">
+        </childnode>
+        <childnode refid="138" relation="include">
+        </childnode>
+        <childnode refid="143" relation="include">
+        </childnode>
+      </node>
+      <node id="141">
+        <label>gui/gui.h</label>
+        <link refid="gui_8h"/>
+        <childnode refid="142" relation="include">
+        </childnode>
+        <childnode refid="132" relation="include">
+        </childnode>
+      </node>
+      <node id="140">
+        <label>serializationwriter.h</label>
+        <link refid="serializationwriter_8h"/>
+        <childnode refid="134" relation="include">
+        </childnode>
+        <childnode refid="137" relation="include">
+        </childnode>
+      </node>
+      <node id="142">
+        <label>gtk/gtk.h</label>
+      </node>
+      <node id="137">
+        <label>string.h</label>
+      </node>
+      <node id="136">
+        <label>stdio.h</label>
+      </node>
+      <node id="135">
+        <label>inttypes.h</label>
+      </node>
+      <node id="133">
+        <label>file/filereader.h</label>
+        <link refid="filereader_8h"/>
+        <childnode refid="134" relation="include">
+        </childnode>
+        <childnode refid="137" relation="include">
+        </childnode>
+        <childnode refid="138" relation="include">
+        </childnode>
+        <childnode refid="136" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+      <sectiondef kind="func">
+      <memberdef kind="function" id="serializationreader_8c_1a52de02166504602ef6223fa14fecc58c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+        <definition>byte readByte</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readByte</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads byte from byte buffer to array, at given pointer. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.c" line="6" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="6" bodyend="9"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8c_1aab87ff0f9e87372f2cc8bd1281d1a9a2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>Short</type>
+        <definition>Short readShort</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readShort</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads short from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.c" line="11" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="11" bodyend="15"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8c_1a6da2371ad6f6d46e03a9c284ce4ec5f3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref></type>
+        <definition>Int readInt</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readInt</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads int from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.c" line="17" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="17" bodyend="21"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8c_1ad778cb1725ac2f7c6b8721a20f073a1e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" kindref="member">Long</ref></type>
+        <definition>Long readLong</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readLong</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads long from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.c" line="23" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="23" bodyend="29"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8c_1a08fbd97968608b3313f585bd882018c9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float readFloat</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readFloat</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads float from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.c" line="31" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="31" bodyend="41"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8c_1a8370a43cb6977e636b0646fe07ed8cd4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double readDouble</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readDouble</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads double from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.c" line="43" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="43" bodyend="53"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8c_1a837369cb601ecd4f546fa544f09547d4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>char</type>
+        <definition>char readChar</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readChar</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads char from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.c" line="55" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="55" bodyend="59"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8c_1a0d3d978b013d92f05bcc5a055fa81734" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structString" kindref="compound">String</ref></type>
+        <definition>String readString</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readString</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads <ref refid="structString" kindref="compound">String</ref> from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.c" line="61" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="61" bodyend="74"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8c_1a6405ed147e46b4949448e5944dc6f3f6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structDate" kindref="compound">Date</ref></type>
+        <definition>Date readDate</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readDate</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads date from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.c" line="76" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="76" bodyend="83"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8c_1adbc7c5ac2384c63b2bcd24685c05fb1d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structTime" kindref="compound">Time</ref></type>
+        <definition>Time readTime</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readTime</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads time struct from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.c" line="85" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="85" bodyend="92"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8c_1a82f58a3bb27dc067b77e5a77491fc22f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structpos" kindref="compound">pos</ref></type>
+        <definition>pos readPos</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readPos</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.c" line="94" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="94" bodyend="100"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8c_1af2c3c8fe29ec6128093697ee4cbcf3a9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structBlock" kindref="compound">Block</ref></type>
+        <definition>Block readBlock</definition>
+        <argsstring>(byte buffer[], int size, int pointer)</argsstring>
+        <name>readBlock</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <briefdescription>
+<para>Reads block struct from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.c" line="102" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="102" bodyend="114"/>
+      </memberdef>
+      <memberdef kind="function" id="serializationreader_8c_1ae2c765827f2e8da16bc46472d6066797" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structSavedGame" kindref="compound">SavedGame</ref></type>
+        <definition>SavedGame readSavedGame</definition>
+        <argsstring>(byte buffer[], int size, int pointer, int *modified, char *filepath)</argsstring>
+        <name>readSavedGame</name>
+        <param>
+          <type><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref></type>
+          <declname>buffer</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>pointer</declname>
+        </param>
+        <param>
+          <type>int *</type>
+          <declname>modified</declname>
+        </param>
+        <param>
+          <type>char *</type>
+          <declname>filepath</declname>
+        </param>
+        <briefdescription>
+<para>Reads saved game struct from byte buffer to array. </para>        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/serializer/serializationreader.c" line="116" column="1" bodyfile="src/serializer/serializationreader.c" bodystart="116" bodyend="192"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#include<sp/>&quot;<ref refid="serializationreader_8h" kindref="compound">serializationreader.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../type/types.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/><ref refid="serializationreader_8c_1a52de02166504602ef6223fa14fecc58c" kindref="member">readByte</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer)</highlight></codeline>
+<codeline lineno="7"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>buffer[pointer];</highlight></codeline>
+<codeline lineno="9"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal">Short<sp/><ref refid="serializationreader_8c_1aab87ff0f9e87372f2cc8bd1281d1a9a2" kindref="member">readShort</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer)</highlight></codeline>
+<codeline lineno="12"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>(Short)<sp/>(buffer[pointer]<sp/>&lt;&lt;<sp/>8<sp/>|<sp/>buffer[pointer<sp/>+<sp/>1]);</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref><sp/><ref refid="serializationreader_8c_1a6da2371ad6f6d46e03a9c284ce4ec5f3" kindref="member">readInt</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer)</highlight></codeline>
+<codeline lineno="18"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>(<ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref>)<sp/>(buffer[pointer]<sp/>&lt;&lt;<sp/>24<sp/>|<sp/>buffer[pointer<sp/>+<sp/>1]<sp/>&lt;&lt;<sp/>16)<sp/>|</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(buffer[pointer<sp/>+<sp/>2]<sp/>&lt;&lt;<sp/>8<sp/>|<sp/>buffer[pointer<sp/>+<sp/>3]);</highlight></codeline>
+<codeline lineno="21"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><ref refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" kindref="member">Long</ref><sp/><ref refid="serializationreader_8c_1ad778cb1725ac2f7c6b8721a20f073a1e" kindref="member">readLong</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer)</highlight></codeline>
+<codeline lineno="24"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>(<ref refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" kindref="member">Long</ref>)<sp/>(buffer[pointer]<sp/>&lt;&lt;<sp/>56<sp/>|<sp/>buffer[pointer<sp/>+<sp/>1]<sp/>&lt;&lt;<sp/>48<sp/>|<sp/>buffer[pointer<sp/>+<sp/>2]<sp/>&lt;&lt;<sp/>40<sp/>|</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>buffer[pointer<sp/>+<sp/>3]<sp/>&lt;&lt;<sp/>32)<sp/>|</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(buffer[pointer<sp/>+<sp/>4]<sp/>&lt;&lt;<sp/>24<sp/>|<sp/>buffer[pointer<sp/>+<sp/>5]<sp/>&lt;&lt;<sp/>16<sp/>|<sp/>buffer[pointer<sp/>+<sp/>6]<sp/>&lt;&lt;<sp/>8<sp/>|</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>buffer[pointer<sp/>+<sp/>7]);</highlight></codeline>
+<codeline lineno="29"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="serializationreader_8c_1a08fbd97968608b3313f585bd882018c9" kindref="member">readFloat</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer)</highlight></codeline>
+<codeline lineno="32"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>1bit,<sp/>8bit,<sp/>23bit</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="unionfloat__bits" kindref="compound">float_bits</ref><sp/>f;</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="types_8h_1aac54f2ce6d21874872d23e0972ba7820" kindref="member">Int</ref><sp/>se<sp/>=<sp/><ref refid="serializationreader_8c_1a6da2371ad6f6d46e03a9c284ce4ec5f3" kindref="member">readInt</ref>(buffer,<sp/>size,<sp/>pointer);</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/>f.float_parts.sign<sp/>=<sp/>(se<sp/>&amp;<sp/>0x80000000)<sp/>&gt;&gt;<sp/>31;</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/>f.float_parts.exponent<sp/>=<sp/>(se<sp/>&amp;<sp/>0x7f800000)<sp/>&gt;&gt;<sp/>23;</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/>f.float_parts.mantisa<sp/>=<sp/>(se<sp/>&amp;<sp/>0x7fffff);</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>f.number;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/><ref refid="serializationreader_8c_1a8370a43cb6977e636b0646fe07ed8cd4" kindref="member">readDouble</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer)</highlight></codeline>
+<codeline lineno="44"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>1bit,<sp/>11bit,<sp/>52bit</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="uniondouble__bits" kindref="compound">double_bits</ref><sp/>d;</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" kindref="member">Long</ref><sp/>se<sp/>=<sp/><ref refid="serializationreader_8c_1ad778cb1725ac2f7c6b8721a20f073a1e" kindref="member">readLong</ref>(buffer,<sp/>size,<sp/>pointer);</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/>d.double_parts.sign<sp/>=<sp/>(se<sp/>&amp;<sp/>0x8000000000000000L)<sp/>&gt;&gt;<sp/>63;</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/>d.double_parts.exponent<sp/>=<sp/>(se<sp/>&amp;<sp/>0x7ff0000000000000L)<sp/>&gt;&gt;<sp/>52;</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/>d.double_parts.mantisa<sp/>=<sp/>(se<sp/>&amp;<sp/>0x3ffffffffffffL);</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>d.number;</highlight></codeline>
+<codeline lineno="53"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><ref refid="serializationreader_8c_1a837369cb601ecd4f546fa544f09547d4" kindref="member">readChar</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer)</highlight></codeline>
+<codeline lineno="56"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>value<sp/>=<sp/>(buffer[pointer]<sp/>&lt;&lt;<sp/>8<sp/>|<sp/>buffer[pointer<sp/>+<sp/>1]);</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>value;</highlight></codeline>
+<codeline lineno="59"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><ref refid="structString" kindref="compound">String</ref><sp/><ref refid="serializationreader_8c_1a0d3d978b013d92f05bcc5a055fa81734" kindref="member">readString</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer)</highlight></codeline>
+<codeline lineno="62"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structString" kindref="compound">String</ref><sp/>res;</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/>res.size<sp/>=<sp/><ref refid="serializationreader_8c_1aab87ff0f9e87372f2cc8bd1281d1a9a2" kindref="member">readShort</ref>(buffer,<sp/>size,<sp/>pointer);</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/>res.text<sp/>=<sp/>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*)<sp/>calloc(res.size<sp/>+<sp/>1,<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>tmp<sp/>=<sp/>pointer<sp/>+<sp/>2;</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>res.size;<sp/>i++)</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>res.text[i]<sp/>=<sp/><ref refid="serializationreader_8c_1a837369cb601ecd4f546fa544f09547d4" kindref="member">readChar</ref>(buffer,<sp/>size,<sp/>tmp);</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>tmp<sp/>+=<sp/>2;</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/>res.text[res.size]<sp/>=<sp/></highlight><highlight class="charliteral">&apos;\0&apos;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>res;</highlight></codeline>
+<codeline lineno="74"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><ref refid="structDate" kindref="compound">Date</ref><sp/><ref refid="serializationreader_8c_1a6405ed147e46b4949448e5944dc6f3f6" kindref="member">readDate</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer)</highlight></codeline>
+<codeline lineno="77"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structDate" kindref="compound">Date</ref><sp/>d;</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/>d.day<sp/>=<sp/><ref refid="serializationreader_8c_1a6da2371ad6f6d46e03a9c284ce4ec5f3" kindref="member">readInt</ref>(buffer,<sp/>size,<sp/>pointer);</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/>d.month<sp/>=<sp/><ref refid="serializationreader_8c_1a6da2371ad6f6d46e03a9c284ce4ec5f3" kindref="member">readInt</ref>(buffer,<sp/>size,<sp/>pointer<sp/>+<sp/>4);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/>d.year<sp/>=<sp/><ref refid="serializationreader_8c_1a6da2371ad6f6d46e03a9c284ce4ec5f3" kindref="member">readInt</ref>(buffer,<sp/>size,<sp/>pointer<sp/>+<sp/>8);</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>d;</highlight></codeline>
+<codeline lineno="83"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><ref refid="structTime" kindref="compound">Time</ref><sp/><ref refid="serializationreader_8c_1adbc7c5ac2384c63b2bcd24685c05fb1d" kindref="member">readTime</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer)</highlight></codeline>
+<codeline lineno="86"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structTime" kindref="compound">Time</ref><sp/>t;</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/>t.hour<sp/>=<sp/><ref refid="serializationreader_8c_1a6da2371ad6f6d46e03a9c284ce4ec5f3" kindref="member">readInt</ref>(buffer,<sp/>size,<sp/>pointer);</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/>t.min<sp/>=<sp/><ref refid="serializationreader_8c_1a6da2371ad6f6d46e03a9c284ce4ec5f3" kindref="member">readInt</ref>(buffer,<sp/>size,<sp/>pointer<sp/>+<sp/>4);</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/>t.sec<sp/>=<sp/><ref refid="serializationreader_8c_1a6da2371ad6f6d46e03a9c284ce4ec5f3" kindref="member">readInt</ref>(buffer,<sp/>size,<sp/>pointer<sp/>+<sp/>8);</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>t;</highlight></codeline>
+<codeline lineno="92"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><ref refid="structpos" kindref="compound">pos</ref><sp/>readPos(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer)</highlight></codeline>
+<codeline lineno="95"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structpos" kindref="compound">pos</ref><sp/>p;</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/>p.x<sp/>=<sp/><ref refid="serializationreader_8c_1a6da2371ad6f6d46e03a9c284ce4ec5f3" kindref="member">readInt</ref>(buffer,<sp/>size,<sp/>pointer);</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/>p.y<sp/>=<sp/><ref refid="serializationreader_8c_1a6da2371ad6f6d46e03a9c284ce4ec5f3" kindref="member">readInt</ref>(buffer,<sp/>size,<sp/>pointer<sp/>+<sp/>4);</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>p;</highlight></codeline>
+<codeline lineno="100"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><ref refid="structBlock" kindref="compound">Block</ref><sp/><ref refid="serializationreader_8c_1af2c3c8fe29ec6128093697ee4cbcf3a9" kindref="member">readBlock</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer)</highlight></codeline>
+<codeline lineno="103"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structBlock" kindref="compound">Block</ref><sp/>b;</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/>b.type<sp/>=<sp/><ref refid="serializationreader_8c_1aab87ff0f9e87372f2cc8bd1281d1a9a2" kindref="member">readShort</ref>(buffer,<sp/>size,<sp/>pointer);</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/>b.origin<sp/>=<sp/>readPos(buffer,<sp/>size,<sp/>pointer<sp/>+<sp/>2);</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>tmp<sp/>=<sp/>pointer<sp/>+<sp/>10;</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>4;<sp/>i++)</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>b.blocks[i]<sp/>=<sp/>readPos(buffer,<sp/>size,<sp/>tmp);</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>tmp<sp/>+=<sp/>8;</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>b;</highlight></codeline>
+<codeline lineno="114"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><ref refid="structSavedGame" kindref="compound">SavedGame</ref><sp/><ref refid="serializationreader_8c_1ae2c765827f2e8da16bc46472d6066797" kindref="member">readSavedGame</ref>(<ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/>buffer[],<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pointer,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>*modified,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*filepath)</highlight></codeline>
+<codeline lineno="117"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structSavedGame" kindref="compound">SavedGame</ref><sp/>s;</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/>Short<sp/>versionH;</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>header[2],<sp/>footer[2];</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>check<sp/>header</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/>versionH<sp/>=<sp/><ref refid="serializationreader_8c_1aab87ff0f9e87372f2cc8bd1281d1a9a2" kindref="member">readShort</ref>(buffer,<sp/>size,<sp/>pointer);</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/>header[0]<sp/>=<sp/><ref refid="serializationreader_8c_1a837369cb601ecd4f546fa544f09547d4" kindref="member">readChar</ref>(buffer,<sp/>size,<sp/>pointer<sp/>+<sp/>2);</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/>header[1]<sp/>=<sp/><ref refid="serializationreader_8c_1a837369cb601ecd4f546fa544f09547d4" kindref="member">readChar</ref>(buffer,<sp/>size,<sp/>pointer<sp/>+<sp/>4);</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(versionH<sp/>!=<sp/><ref refid="serializationreader_8h_1a1c6d5de492ac61ad29aec7aa9a436bbf" kindref="member">VERSION</ref><sp/>||<sp/>(header[0]<sp/>!=<sp/></highlight><highlight class="charliteral">&apos;S&apos;</highlight><highlight class="normal"><sp/>&amp;&amp;<sp/>header[1]<sp/>!=<sp/></highlight><highlight class="charliteral">&apos;G&apos;</highlight><highlight class="normal">))</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>printf(</highlight><highlight class="stringliteral">&quot;Error<sp/>loading<sp/>saved<sp/>game:<sp/>wrong<sp/>header\n&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>s;</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//get<sp/>data</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structDate" kindref="compound">Date</ref><sp/>d<sp/>=<sp/><ref refid="serializationreader_8c_1a6405ed147e46b4949448e5944dc6f3f6" kindref="member">readDate</ref>(buffer,<sp/>size,<sp/>pointer<sp/>+<sp/>6);</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structTime" kindref="compound">Time</ref><sp/>t<sp/>=<sp/><ref refid="serializationreader_8c_1adbc7c5ac2384c63b2bcd24685c05fb1d" kindref="member">readTime</ref>(buffer,<sp/>size,<sp/>pointer<sp/>+<sp/>18);</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>check<sp/>if<sp/>save<sp/>wasn&apos;t<sp/>tampered</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">stat<sp/>attribs;</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/>stat(filepath,<sp/>&amp;attribs);</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">tm<sp/>*timeinfo;</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/>timeinfo<sp/>=<sp/>localtime(&amp;attribs.st_mtime);</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structDate" kindref="compound">Date</ref><sp/>attrDate;</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/>attrDate.day<sp/>=<sp/>timeinfo-&gt;tm_mday;</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/>attrDate.month<sp/>=<sp/>timeinfo-&gt;tm_mon;</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/>attrDate.year<sp/>=<sp/>timeinfo-&gt;tm_year;</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structTime" kindref="compound">Time</ref><sp/>attrTime;</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/>attrTime.hour<sp/>=<sp/>timeinfo-&gt;tm_hour;</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/>attrTime.min<sp/>=<sp/>timeinfo-&gt;tm_min;</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/>attrTime.sec<sp/>=<sp/>timeinfo-&gt;tm_sec;</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="filereader_8c_1a117465cd65fbc51342df7bc749826e39" kindref="member">compareDate</ref>(d,<sp/>attrDate)<sp/>==<sp/>-1)</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*modified<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>s;</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="filereader_8c_1a75bbec7ce2b443ff6a4c6eb289589d22" kindref="member">compareTime</ref>(t,<sp/>attrTime)<sp/>==<sp/>-1)</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*modified<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>s;</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/>d.month<sp/>+=<sp/>1;</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/>d.year<sp/>+=<sp/>1900;</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="types_8h_1a57ba1b89723b1138a6c560e57422acd5" kindref="member">Long</ref><sp/>points<sp/>=<sp/><ref refid="serializationreader_8c_1ad778cb1725ac2f7c6b8721a20f073a1e" kindref="member">readLong</ref>(buffer,<sp/>size,<sp/>pointer<sp/>+<sp/>30);</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="types_8h_1ab8ef12fab634c171394422d0ee8baf94" kindref="member">byte</ref><sp/><ref refid="tetris_8h_1ad71bdcb6985892927822653f496764a5" kindref="member">board</ref>[10][20];</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>tmp<sp/>=<sp/>pointer<sp/>+<sp/>38;</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>10;<sp/>i++)</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>j<sp/>=<sp/>0;<sp/>j<sp/>&lt;<sp/>20;<sp/>j++)</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>board[i][j]<sp/>=<sp/><ref refid="serializationreader_8c_1a52de02166504602ef6223fa14fecc58c" kindref="member">readByte</ref>(buffer,<sp/>size,<sp/>tmp);</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>tmp++;</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structBlock" kindref="compound">Block</ref><sp/>b<sp/>=<sp/><ref refid="serializationreader_8c_1af2c3c8fe29ec6128093697ee4cbcf3a9" kindref="member">readBlock</ref>(buffer,<sp/>size,<sp/>tmp);</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structBlock" kindref="compound">Block</ref><sp/>b1<sp/>=<sp/><ref refid="serializationreader_8c_1af2c3c8fe29ec6128093697ee4cbcf3a9" kindref="member">readBlock</ref>(buffer,<sp/>size,<sp/>tmp<sp/>+<sp/>42);</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>check<sp/>footer</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/>footer[0]<sp/>=<sp/><ref refid="serializationreader_8c_1a837369cb601ecd4f546fa544f09547d4" kindref="member">readChar</ref>(buffer,<sp/>size,<sp/>tmp<sp/>+<sp/>84);</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/>footer[1]<sp/>=<sp/><ref refid="serializationreader_8c_1a837369cb601ecd4f546fa544f09547d4" kindref="member">readChar</ref>(buffer,<sp/>size,<sp/>tmp<sp/>+<sp/>86);</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(footer[0]<sp/>!=<sp/></highlight><highlight class="charliteral">&apos;S&apos;</highlight><highlight class="normal"><sp/>&amp;&amp;<sp/>footer[1]<sp/>!=<sp/></highlight><highlight class="charliteral">&apos;G&apos;</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>printf(</highlight><highlight class="stringliteral">&quot;Error<sp/>loading<sp/>saved<sp/>game:<sp/>wrong<sp/>footer\n&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>s;</highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><sp/><sp/><sp/><sp/>s.date<sp/>=<sp/>d;</highlight></codeline>
+<codeline lineno="180"><highlight class="normal"><sp/><sp/><sp/><sp/>s.time<sp/>=<sp/>t;</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/>s.points<sp/>=<sp/>points;</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>10;<sp/>i++)</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>j<sp/>=<sp/>0;<sp/>j<sp/>&lt;<sp/>20;<sp/>j++)</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="186"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>s.board[i][j]<sp/>=<sp/>board[i][j];</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/><sp/><sp/>s.currentBlock<sp/>=<sp/>b;</highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/>s.nextBlock<sp/>=<sp/>b1;</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>s;</highlight></codeline>
+<codeline lineno="192"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="src/serializer/serializationreader.c"/>
+  </compounddef>
+</doxygen>
